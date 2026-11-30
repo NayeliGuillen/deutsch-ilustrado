@@ -82,6 +82,26 @@
   /* ==========================================================
      Validación de un ejercicio (la usan las pruebas)
      ========================================================== */
+  /** Corrige un texto libre: devuelve {ok, lineas:[{ok, txt}], fallos:[…]}. */
+  function revisarTexto(ex, texto) {
+    var t = String(texto || '').trim(), lineas = [];
+    var n = t.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss');
+    var frases = t.split(/(?<=[.!?])\s+/).filter(function (x) { return x.trim(); });
+    var palabras = t.split(/\s+/).filter(Boolean).length;
+    function pon(ok, txt) { lineas.push({ ok: ok, txt: txt }); }
+    pon(frases.length >= ex.min.frases, 'Al menos ' + ex.min.frases + ' frases (llevas ' + frases.length + ').');
+    if (ex.min.palabras) pon(palabras >= ex.min.palabras, 'Al menos ' + ex.min.palabras + ' palabras (llevas ' + palabras + ').');
+    pon(frases.length > 0 && frases.every(function (f) { return /^[A-ZÄÖÜ¿¡]/.test(f.trim()); }), 'Cada frase empieza con mayúscula.');
+    pon(/[.!?]$/.test(t), 'El texto termina con punto (o ? / !).');
+    (ex.debe || []).forEach(function (c) { pon(c.re.test(n), c.etq); });
+    (ex.mayus || []).forEach(function (w) {
+      var minus = new RegExp('(^|[^A-Za-zÄÖÜäöüß])' + w.charAt(0).toLowerCase() + w.slice(1) + '([^A-Za-zÄÖÜäöüß]|$)');
+      if (minus.test(t)) pon(false, 'El sustantivo "' + w + '" lleva mayúscula inicial.');
+    });
+    var fallos = lineas.filter(function (l) { return !l.ok; }).map(function (l) { return l.txt; });
+    return { ok: !fallos.length, lineas: lineas, fallos: fallos };
+  }
+
   function validar(ex) {
     if (!ex || !ex.t) return 'sin tipo';
     var i;
@@ -133,6 +153,16 @@
           if (!huecos[i].ok || !huecos[i].ok.length) return 'completar: hueco sin respuesta ' + i;
           if (huecos[i].ops && huecos[i].ops.indexOf(huecos[i].ok[0]) === -1) return 'completar: la respuesta no está en las opciones ' + i;
         }
+        return null;
+      case 'redactar':
+        if (!ex.p || !ex.modelo || !ex.why) return 'redactar: faltan datos';
+        if (!ex.min || !ex.min.frases) return 'redactar: falta min.frases';
+        if (!Array.isArray(ex.debe) || !ex.debe.length) return 'redactar: sin comprobaciones';
+        for (i = 0; i < ex.debe.length; i++) {
+          if (!ex.debe[i].etq || !(ex.debe[i].re instanceof RegExp)) return 'redactar: comprobacion ' + i + ' mal formada';
+        }
+        var rev = revisarTexto(ex, ex.modelo);
+        if (!rev.ok) return 'redactar: el modelo no pasa sus propias comprobaciones (' + rev.fallos.join('; ') + ')';
         return null;
       case 'mapa':
         var r = DE.mapa.simular(ex);
@@ -417,7 +447,8 @@
       var dibujar = {
         opcion: dibujarOpcion, escribir: dibujarEscribir,
         ordenar: dibujarOrdenar, mapa: dibujarMapa,
-        clasificar: dibujarClasificar, unir: dibujarUnir, completar: dibujarCompletar
+        clasificar: dibujarClasificar, unir: dibujarUnir, completar: dibujarCompletar,
+        redactar: dibujarRedactar
       }[ex.t];
       dibujar(zona, ex, finalizar);
       DE.fotos.aplicar(marco);
@@ -498,6 +529,37 @@
       btn.addEventListener('click', comprobar);
       inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') comprobar(); });
       inp.focus({ preventScroll: true });
+    }
+
+    /* ---- redactar: texto libre con corrección automática ---- */
+    function dibujarRedactar(zona, ex, fin) {
+      zona.innerHTML = enunciado(ex, ex.p) +
+        '<textarea class="ent-input ent-redactar" rows="6" autocomplete="off" autocapitalize="sentences" spellcheck="false" ' +
+          'aria-label="Tu texto" placeholder="Escribe tu texto en alemán…"></textarea>' +
+        '<div class="ent-escribir"><button type="button" class="btn">Comprobar</button>' +
+        '<button type="button" class="btn btn-ghost" data-modelo>Ver un modelo y seguir</button></div>' +
+        '<div class="ent-revision" aria-live="polite"></div>' +
+        '<p class="ent-nota">Puedes usar ae, oe, ue en lugar de ä, ö, ü, y ss en lugar de ß. Lo corrijo con reglas: ' +
+          'si todo sale en verde, tu texto cumple lo pedido. Puedes corregir y comprobar de nuevo.</p>';
+      var ta = zona.querySelector('textarea'), btn = zona.querySelector('.btn'), rev = zona.querySelector('.ent-revision');
+      var hecho = false;
+      btn.addEventListener('click', function () {
+        if (hecho || !ta.value.trim()) return;
+        var r = revisarTexto(ex, ta.value);
+        rev.innerHTML = '<ul class="ent-lista-rev">' + r.lineas.map(function (l) {
+          return '<li class="' + (l.ok ? 'ok' : 'no') + '">' + (l.ok ? '✓ ' : '✗ ') + d.esc(l.txt) + '</li>';
+        }).join('') + '</ul>';
+        if (r.ok) {
+          hecho = true; ta.disabled = true; btn.disabled = true;
+          fin(true, null, { aviso: 'Modelo para comparar (el tuyo puede ser distinto y estar bien): ' + ex.modelo, hablar: ex.modelo });
+        }
+      });
+      zona.querySelector('[data-modelo]').addEventListener('click', function () {
+        if (hecho) return;
+        hecho = true; ta.disabled = true; btn.disabled = true;
+        fin(false, null, { respuesta: ex.modelo, hablar: ex.modelo });
+      });
+      ta.focus({ preventScroll: true });
     }
 
     /* ---- ordenar ---- */
@@ -993,6 +1055,7 @@
     comparar: comparar,
     fichas: fichas,
     validar: validar,
+    revisarTexto: revisarTexto,
     generar: generar,
     distractores: distractores
   };

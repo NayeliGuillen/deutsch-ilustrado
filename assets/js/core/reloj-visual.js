@@ -124,6 +124,33 @@
       '<p class="rz-nota">Mueve las barras y mira cómo cambia el reloj y la frase. Prueba el 7:29 y el 7:30.</p></div>';
   }
 
+
+  /* ---------------------------------------------- partes del reloj */
+  var PARTES = [
+    { n: 1, de: 'das Zifferblatt', es: 'la esfera', x: 35, y: 91, fon: 'TSI-fea-blat', ff: 'TSI-fa-blat' },
+    { n: 2, de: 'der Stundenzeiger', es: 'la aguja de las horas (corta)', x: 40, y: 43, fon: 'SHTUN-den-tsai-gea', ff: 'SHTUN-den-TSAI-ga' },
+    { n: 3, de: 'der Minutenzeiger', es: 'la aguja de los minutos (larga)', x: 65, y: 41, fon: 'mi-NUU-ten-tsai-gea', ff: 'mi-NU-ten-TSAI-ga' },
+    { n: 4, de: 'der Sekundenzeiger', es: 'el segundero (fina)', x: 60, y: 67, fon: 'ze-KUN-den-tsai-gea', ff: 'ze-KUN-den-TSAI-ga' },
+    { n: 5, de: 'die Ziffern', es: 'los números del reloj', x: 24, y: 57, fon: 'TSI-fan', ff: 'TSI-fan' }
+  ];
+
+  function partes() {
+    var svg = DE.reloj.svg(10, 10, { tam: 260 }).replace('<circle class="rj-centro"',
+      '<line class="rp-seg" x1="60" y1="60" x2="83" y2="99.8"/><circle class="rj-centro"');
+    var badges = PARTES.map(function (p) {
+      return '<span class="rp-badge" style="left:' + p.x + '%;top:' + p.y + '%">' + p.n + '</span>';
+    }).join('');
+    var filas = PARTES.map(function (p) {
+      return '<li class="rp-item"><span class="rp-n">' + p.n + '</span><div>' +
+        '<div class="rp-de">' + d.de(p.de) + '</div>' +
+        '<div class="rp-es">' + d.esc(p.es) + '</div>' +
+        '<div class="rp-fon"><span class="fonetica">' + d.esc(p.fon) + '</span> · <span class="rp-ff">fácil: ' + d.esc(p.ff) + '</span></div></div></li>';
+    }).join('');
+    return '<div class="info-caja"><div class="rp"><div class="rp-reloj">' + svg + badges + '</div>' +
+      '<ul class="rp-lista">' + filas + '</ul></div></div>';
+  }
+  DE.bloquesExtra['reloj-partes'] = partes;
+
   DE.bloquesExtra['reloj-zonas'] = zonas;
   DE.bloquesExtra['reloj-galeria'] = galeria;
   DE.bloquesExtra['reloj-lab'] = lab;

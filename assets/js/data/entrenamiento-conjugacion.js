@@ -17,6 +17,16 @@
   var base = function (p) { return ['sein', 'haben', 'wissen'].indexOf(p.de) > -1 || p.clase === 'modal'; };
   var sinSep = function (p) { return p.clase !== 'separable'; };
 
+  /** Verbos que aparecen en cada capítulo del libro. */
+  function de(lista) { return function (p) { return lista.indexOf(p.de) > -1; }; }
+  var K3 = de(['fahren', 'gehen', 'laufen', 'einsteigen', 'aussteigen', 'umsteigen', 'suchen', 'finden', 'fragen', 'warten', 'ankommen', 'abfahren', 'fliegen', 'sagen']);
+  var K4 = de(['essen', 'trinken', 'kaufen', 'nehmen', 'kochen', 'schmecken', 'bezahlen', 'bestellen', 'brauchen', 'mögen', 'möchten', 'einkaufen', 'kosten']);
+  var K5 = de(['lesen', 'fahren', 'treffen', 'besuchen', 'lernen', 'schlafen', 'aufstehen', 'fernsehen', 'telefonieren', 'arbeiten', 'spielen', 'sehen']);
+  function porLibro(n, f) {
+    return { tipo: 'mixto', n: n, mezcla: [{ tipo: 'conj-opcion', n: Math.round(n * 0.3), filtro: f }, { tipo: 'conj-escribir', n: Math.round(n * 0.4), filtro: f },
+      { tipo: 'conj-frase', n: Math.round(n * 0.3), filtro: f }] };
+  }
+
   function elige(p, ops, ok, why) {
     return { t: 'opcion', fijo: false, p: p, ops: ops, ok: ops.indexOf(ok), why: why };
   }
@@ -29,9 +39,9 @@
     id: 'entrena-conjugacion',
     titulo: 'Entrenamiento: conjugación',
     icono: 'jugar',
-    grupo: 'Verbos',
+    grupo: 'Entrenamiento',
     color: 'verde',
-    resumen: 'Diez niveles que se abren de uno en uno: de las terminaciones regulares a tablas completas y oraciones con separables y modales.',
+    resumen: 'Catorce niveles que se abren de uno en uno: de las terminaciones regulares a tablas completas, oraciones con separables y modales, y los verbos de los capítulos 3, 4 y 5 del libro.',
     vista: 'entrenador',
 
     datos: {
@@ -138,7 +148,28 @@
             auto: { tipo: 'mixto', n: 16, mezcla: [{ tipo: 'conj-opcion', n: 8 }, { tipo: 'conj-frase', n: 8 }] } },
           { id: 'n10', dificultad: 'Experto', titulo: 'Maestro de la conjugación',
             descripcion: 'Formas, frases y tablas completas mezcladas.',
-            auto: { tipo: 'mixto', n: 22, mezcla: [{ tipo: 'conj-escribir', n: 10 }, { tipo: 'conj-frase', n: 8 }, { tipo: 'conj-tabla', n: 4 }] } }
+            auto: { tipo: 'mixto', n: 22, mezcla: [{ tipo: 'conj-escribir', n: 10 }, { tipo: 'conj-frase', n: 8 }, { tipo: 'conj-tabla', n: 4 }] } },
+
+          { id: 'n11', dificultad: 'Medio', titulo: 'Verbos del Kapitel 3',
+            descripcion: 'Ciudad y transporte: fahren, gehen, suchen, finden, einsteigen, aussteigen…',
+            auto: porLibro(12, K3) },
+          { id: 'n12', dificultad: 'Medio', titulo: 'Verbos del Kapitel 4',
+            descripcion: 'Comida y compras: essen, trinken, kaufen, nehmen, bestellen, mögen, möchten…',
+            auto: porLibro(12, K4) },
+          { id: 'n13', dificultad: 'Medio', titulo: 'Verbos del Kapitel 5',
+            descripcion: 'El día de Kaan: duschen, frühstücken, lesen, fahren, treffen, besuchen…',
+            ejercicios: [
+              elige('Kaan ___ am Morgen. (duschen)', ['duscht', 'duschst', 'dusche', 'duschen'], 'duscht', 'er → -t. duschen es regular.'),
+              elige('Ich ___ um sieben Uhr. (frühstücken)', ['frühstücke', 'frühstückst', 'frühstückt', 'frühstücken'], 'frühstücke', 'ich → -e.'),
+              elige('Du ___ Nachrichten. (lesen)', ['lese', 'liest', 'lest', 'lesen'], 'liest', 'lesen: e → ie en du y er.'),
+              elige('Er ___ in die Uni. (fahren)', ['fahre', 'fährst', 'fährt', 'fahrt'], 'fährt', 'fahren: a → ä en du y er.'),
+              { t: 'escribir', p: 'Escribe: er + treffen (Kaan ___ Marie).', ok: ['trifft'], why: 'treffen: e → i en du (triffst) y er (trifft).' },
+              { t: 'escribir', p: 'Escribe: ihr + besuchen (Ihr ___ eure Oma).', ok: ['besucht'], why: 'ihr → -t.' }
+            ],
+            auto: porLibro(8, K5) },
+          { id: 'n14', dificultad: 'Experto', titulo: 'Maestro de los verbos del libro',
+            descripcion: 'Verbos de los capítulos 3, 4 y 5 mezclados.',
+            auto: { tipo: 'mixto', n: 22, mezcla: [{ tipo: 'conj-escribir', n: 8, filtro: K3 }, { tipo: 'conj-escribir', n: 8, filtro: K4 }, { tipo: 'conj-escribir', n: 6, filtro: K5 }] } }
       ])
     }
   });

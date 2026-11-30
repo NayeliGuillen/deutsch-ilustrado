@@ -353,3 +353,7 @@ en MAYÚSCULAS.
 ## Clases (páginas sueltas)
 
 Las páginas de `clases/` salen en el menú, sección "Clases", desde `assets/js/data/clases.js`: al subir una clase nueva, añade ahí una línea.
+
+## Sección Entrenamiento
+
+Grupo "Entrenamiento" del menú: vocabulario (16 niveles, todo el vocabulario + por capítulo), oraciones, **de palabras a párrafos** (`entrena-escritura`, usa el tipo `redactar`: texto libre corregido con reglas: `min`, `debe:[{etq,re}]`, `mayus`, `modelo`) y conjugación (14 niveles, incluye los verbos de los capítulos 3 a 5).

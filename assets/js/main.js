@@ -20,6 +20,7 @@
     'Libro · Kapitel 4',
     'Libro · Kapitel 5',
     'Clases',
+    'Entrenamiento',
     'Vocabulario y uso',
     'Domina el tema',
     'Examen de la semana',

@@ -86,6 +86,24 @@
             op('"Wie viel Uhr ist es?" significa lo mismo que…', 'Wie spät ist es?', ['Wann beginnt der Kurs?', 'Wie lange dauert es?', 'Um wie viel Uhr?'], 'Las dos preguntan la hora ahora.')
           ],
           auto: mix(6, [{ tipo: 'hora-oficial', n: 3 }, { tipo: 'hora-convertir', n: 3 }]) },
+        { id: 'n13', dificultad: 'Fácil', titulo: 'Las partes del reloj', descripcion: 'Zifferblatt, Stundenzeiger, Minutenzeiger, Wecker…',
+          ejercicios: [
+            { t: 'unir', p: 'Une cada palabra con su significado.',
+              pares: [['das Zifferblatt', 'la esfera'], ['der Stundenzeiger', 'la aguja de las horas'], ['der Minutenzeiger', 'la aguja de los minutos'],
+                ['die Ziffer', 'el número del reloj'], ['der Wecker', 'el despertador'], ['die Armbanduhr', 'el reloj de pulsera']],
+              why: 'Zeiger = aguja (de zeigen, señalar). Stunden = de las horas; Minuten = de los minutos.' },
+            { t: 'clasificar', p: 'Arrastra cada palabra a su artículo: der (rojo) · die (azul) · das (verde).',
+              cajas: [{ etiqueta: 'der', color: 'rojo' }, { etiqueta: 'die', color: 'azul' }, { etiqueta: 'das', color: 'verde' }],
+              items: [{ t: 'Zeiger', c: 0 }, { t: 'Stundenzeiger', c: 0 }, { t: 'Minutenzeiger', c: 0 }, { t: 'Wecker', c: 0 },
+                { t: 'Uhr', c: 1 }, { t: 'Ziffer', c: 1 }, { t: 'Armbanduhr', c: 1 }, { t: 'Zifferblatt', c: 2 }],
+              why: 'Una palabra compuesta toma el artículo de su ÚLTIMA parte: der Zeiger → der Stundenzeiger; die Uhr → die Armbanduhr; das Blatt → das Zifferblatt.' },
+            op('¿Qué significa "Stundenzeiger"?', 'la aguja de las horas', ['la aguja de los minutos', 'el segundero', 'el despertador'], 'Stunde (hora) + Zeiger (aguja).', { audio: 'Stundenzeiger' }),
+            op('¿Cuál es la aguja LARGA?', 'der Minutenzeiger', ['der Stundenzeiger', 'der Sekundenzeiger', 'das Zifferblatt'], 'La larga marca los minutos: Minutenzeiger.'),
+            op('Der Stundenzeiger steht auf der Sieben, der Minutenzeiger auf der Zwölf. ¿Qué hora es?', 'Sieben Uhr', ['Halb sieben', 'Zwölf Uhr', 'Sieben nach zwölf'], 'La corta en el 7 y la larga en el 12 = 7:00.'),
+            op('Der große Zeiger steht auf der Sechs. ¿Qué es?', 'halb (:30)', ['en punto (:00)', 'Viertel nach (:15)', 'Viertel vor (:45)'], 'La aguja grande en el 6 = 30 minutos = halb.'),
+            esc('Escribe en alemán (con artículo): la aguja de los minutos.', ['der Minutenzeiger'], 'der + Minuten + Zeiger.'),
+            esc('Escribe el plural de "die Ziffer".', ['die Ziffern'], 'Ziffer → Ziffern (+n).')
+          ] },
         { id: 'n11', dificultad: 'Maestro', titulo: 'Práctica ilimitada', descripcion: 'Relojes y horas al azar, sin límite.',
           partida: 10,
           auto: mix(30, [{ tipo: 'hora-leer', n: 6 }, { tipo: 'hora-reloj', n: 6 }, { tipo: 'hora-kurz', n: 6 }, { tipo: 'hora-halb', n: 6 }, { tipo: 'hora-despues', n: 3 }, { tipo: 'hora-digital', n: 3 }]) }

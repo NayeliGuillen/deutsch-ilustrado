@@ -816,3 +816,10 @@ details.conj > summary { cursor: pointer; font-weight: 600; font-size: .85rem; c
 .conj-tabla td.conj-irr { color: var(--art-der); font-weight: 800; }
 .conj-tabla .conj-es { color: var(--txt-tenue); font-weight: 400; font-size: .8rem; }
 .conj-aviso { font-size: .78rem; color: var(--txt-tenue); margin: 4px 0 0; }
+
+/* ---- Redactar (texto libre) ---- */
+.ent-redactar { width: 100%; min-height: 9rem; resize: vertical; font-family: inherit; line-height: 1.5; display: block; margin-bottom: 8px; }
+.ent-revision { margin-top: 10px; }
+.ent-lista-rev { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: .92rem; }
+.ent-lista-rev li.ok { color: var(--ok); font-weight: 700; }
+.ent-lista-rev li.no { color: var(--c-rojo); font-weight: 700; }

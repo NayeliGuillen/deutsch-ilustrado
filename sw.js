@@ -10,7 +10,7 @@
    los navegadores seguirían sirviendo la versión antigua.
    ============================================================ */
 
-const VERSION = 'deutsch-ilustrado-v15';
+const VERSION = 'deutsch-ilustrado-v16';
 
 const RECURSOS = [
   './',
@@ -78,6 +78,7 @@ const RECURSOS = [
   'assets/js/data/libro-kap5-hora.js',
   'assets/js/data/entrenamiento-kap5-hora.js',
   'assets/js/data/libro-kap5-termine.js',
+  'assets/js/data/entrenamiento-escritura.js',
   'assets/js/data/clases.js',
   'assets/js/data/entrenamiento-kap5-termine.js',
   'assets/js/data/quiz.js',

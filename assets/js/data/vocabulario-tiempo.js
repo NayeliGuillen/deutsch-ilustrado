@@ -25,7 +25,7 @@
     icono: 'calendario',
     grupo: 'Vocabulario y uso',
     color: 'naranja',
-    resumen: 'Días, meses, estaciones, partes del día, hora y ordinales con audio y pronunciación fácil.',
+    resumen: 'Días, meses, estaciones, partes del día, hora, partes del reloj y ordinales con audio y pronunciación fácil.',
     vista: 'vocabulario-pron',
 
     datos: {
@@ -134,6 +134,28 @@
               ['Zehn vor acht.', 'Las ocho menos diez.', 'tseen foa ajt', 'TSEN FOR acht']),
             W('nach', 'después de (minutos pasados)', null, 'NAAJ', 'NACH (ch áspera)', 'flecha',
               ['Zehn nach acht.', 'Las ocho y diez.', 'tseen naaj ajt', 'TSEN NACH acht'])
+          ]
+        },
+
+        {
+          id: 'partes-reloj', titulo: 'Las partes del reloj', icono: 'reloj', color: 'turquesa',
+          descripcion: 'Zeiger viene de zeigen (señalar): el reloj tiene "señaladores". Stunde + Zeiger = Stundenzeiger (el alemán pega las palabras).',
+          palabras: [
+            W('das Zifferblatt', 'la esfera (la cara del reloj)', 'das', 'TSI-fea-blat', 'TSI-fa-blat (z = "ts"; -er final = "a")', 'reloj',
+              ['Das Zifferblatt ist rund.', 'La esfera es redonda.', 'das TSI-fea-blat ist runt', 'das TSI-fa-blat ist RUNT (d final = "t")']),
+            W('der Zeiger', 'la aguja', 'der', 'TSAI-gea', 'TSAI-ga (z = "ts"; ei = "ai")', 'reloj',
+              null, 'Plural igual: die Zeiger. En el habla: der kleine Zeiger = horas, der große Zeiger = minutos.'),
+            W('der Stundenzeiger', 'la aguja de las horas (la corta)', 'der', 'SHTUN-den-tsai-gea', 'SHTUN-den-TSAI-ga (st = "sht")', 'reloj',
+              ['Der Stundenzeiger steht auf der Sieben.', 'La aguja de las horas está en el siete.', 'dea SHTUN-den-tsai-gea shteet auf dea SII-ben', 'der SHTUN-den-TSAI-ga SHTET auf der SI-ben']),
+            W('der Minutenzeiger', 'la aguja de los minutos (la larga)', 'der', 'mi-NUU-ten-tsai-gea', 'mi-NU-ten-TSAI-ga (u larga)', 'reloj',
+              ['Der Minutenzeiger steht auf der Sechs.', 'La aguja de los minutos está en el seis.', 'dea mi-NUU-ten-tsai-gea shteet auf dea zeks', 'der mi-NU-ten-TSAI-ga SHTET auf der SEKS']),
+            W('der Sekundenzeiger', 'el segundero', 'der', 'ze-KUN-den-tsai-gea', 'ze-KUN-den-TSAI-ga (s inicial sonora)', 'reloj'),
+            Object.assign(W('die Ziffer', 'el número, la cifra (del reloj)', 'die', 'TSI-fea', 'TSI-fa (z = "ts")', 'reloj',
+              ['Die Zahl Zwölf steht oben.', 'El doce está arriba.', 'dii tsaal tsvoelf shteet OO-ben', 'di TSAL TSVÖLF shtet O-ben']), { plural: 'die Ziffern' }),
+            W('der Wecker', 'el despertador', 'der', 'VE-kea', 'VE-ka (w = "v"; -er final = "a")', 'reloj',
+              ['Mein Wecker klingelt um sieben Uhr.', 'Mi despertador suena a las siete.', 'main VE-kea KLIN-gelt um SII-ben UUA', 'main VE-ka KLIN-gelt um SI-ben UR']),
+            Object.assign(W('die Armbanduhr', 'el reloj de pulsera', 'die', 'ARM-bant-uua', 'ARM-bant-ur (d final = "t")', 'reloj'), { plural: 'die Armbanduhren' }),
+            Object.assign(W('die Wanduhr', 'el reloj de pared', 'die', 'VANT-uua', 'VANT-ur (w = "v"; d = "t")', 'reloj'), { plural: 'die Wanduhren' })
           ]
         },
 

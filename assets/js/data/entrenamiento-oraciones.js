@@ -26,7 +26,7 @@
     id: 'entrena-oraciones',
     titulo: 'Entrenamiento: formar oraciones',
     icono: 'jugar',
-    grupo: 'Hablar y escribir',
+    grupo: 'Entrenamiento',
     color: 'naranja',
     resumen: 'Nueve niveles que se abren de uno en uno: ordena, traduce, corrige y responde oraciones con verbo en 2ª posición, Akkusativ y kein.',
     vista: 'entrenador',

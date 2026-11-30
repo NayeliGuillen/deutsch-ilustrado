@@ -353,3 +353,16 @@
 .fc-pt { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin: 0 4px 0 8px; }
 .fc-pt:first-child { margin-left: 0; }
 .fc-pt.nom { background: var(--c-verde); } .fc-pt.akk { background: var(--c-azul); } .fc-pt.verbo { background: var(--c-rojo); }
+
+/* ---- Partes del reloj ---- */
+.rp-reloj { position: relative; width: 260px; max-width: 100%; margin: 0 auto 10px; }
+.rp-reloj svg { width: 100%; height: auto; display: block; }
+.rp-seg { stroke: var(--c-azul); stroke-width: 1.4; stroke-linecap: round; }
+.rp-badge { position: absolute; transform: translate(-50%, -50%); width: 22px; height: 22px; border-radius: 50%; background: var(--c-turquesa); color: #fff; font: 800 .8rem var(--f-titulo); display: grid; place-items: center; box-shadow: 0 0 0 2px var(--bg-elev); }
+.rp-ff { font-size: .74rem; color: var(--txt-tenue); }
+.rp-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.rp-item { display: flex; gap: 10px; align-items: flex-start; }
+.rp-n { flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--c-turquesa); color: #fff; font: 800 .8rem var(--f-titulo); display: grid; place-items: center; margin-top: 2px; }
+.rp-de { font-weight: 800; }
+.rp-es { font-size: .9rem; }
+.rp-fon { font-size: .82rem; color: var(--txt-tenue); }

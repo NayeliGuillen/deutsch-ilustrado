@@ -10,7 +10,7 @@
    los navegadores seguirían sirviendo la versión antigua.
    ============================================================ */
 
-const VERSION = 'deutsch-ilustrado-v11';
+const VERSION = 'deutsch-ilustrado-v12';
 
 const RECURSOS = [
   './',
@@ -38,6 +38,7 @@ const RECURSOS = [
   'assets/js/core/reloj.js',
   'assets/js/core/generadores.js',
   'assets/js/core/generadores-vocab.js',
+  'assets/js/core/generadores-hora.js',
   'assets/js/core/router.js',
 
   'assets/js/data/pronunciacion.js',
@@ -69,6 +70,8 @@ const RECURSOS = [
   'assets/js/data/libro-kap5-vocabulario.js',
   'assets/js/data/libro-kap5-libro.js',
   'assets/js/data/entrenamiento-kap5.js',
+  'assets/js/data/libro-kap5-hora.js',
+  'assets/js/data/entrenamiento-kap5-hora.js',
   'assets/js/data/quiz.js',
   'assets/js/data/vocabulario-tiempo.js',
   'assets/js/data/verbos-a1.js',

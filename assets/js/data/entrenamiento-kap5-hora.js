@@ -1,0 +1,84 @@
+/* ============================================================
+   data/entrenamiento-kap5-hora.js — La hora a fondo (entrenador)
+   ------------------------------------------------------------
+   Once niveles que se abren de uno en uno; 90 % o más.
+   Los relojes y horas son al azar: cada intento es distinto.
+   ============================================================ */
+
+(function () {
+  'use strict';
+
+  function op(p, ok, otros, why, extra) {
+    var e = { t: 'opcion', p: p, ops: [ok].concat(otros), ok: 0, why: why };
+    if (extra) for (var k in extra) e[k] = extra[k];
+    return e;
+  }
+  function esc(p, ok, why) { return { t: 'escribir', p: p, ok: ok, why: why }; }
+  function mix(n, mezcla) { return { tipo: 'mixto', n: n, mezcla: mezcla }; }
+
+  DE.registrarLeccion({
+    id: 'k5-hora-entrenamiento',
+    titulo: 'Kap. 5 · La hora · Entrenamiento',
+    icono: 'jugar',
+    grupo: 'Libro · Kapitel 5',
+    color: 'turquesa',
+    resumen: 'Once niveles que se abren de uno en uno: en punto, Viertel, halb, nach/vor, kurz, oficial, um/gegen y práctica ilimitada.',
+    vista: 'entrenador',
+
+    datos: {
+      intro: 'Entrena la hora con relojes al azar. Supera cada nivel con 90 % o más para abrir el siguiente.',
+
+      niveles: [
+        { id: 'n1', dificultad: 'Fácil', titulo: 'Horas en punto', descripcion: 'Lee el reloj y escucha: sieben Uhr, acht Uhr…',
+          auto: mix(8, [{ tipo: 'hora-leer', n: 4, enPunto: true }, { tipo: 'hora-reloj', n: 4, enPunto: true }]),
+          ejercicios: [
+            op('¿Qué significa "Uhr"?', 'hora / reloj', ['día', 'minuto', 'tarde'], 'die Uhr = el reloj, y tras la cifra "…Uhr" = "…en punto".', { audio: 'die Uhr' }),
+            op('¿Cómo se dice "Son las tres" en punto?', 'Es ist drei Uhr.', ['Es ist drei Viertel.', 'Es ist halb drei.', 'Es ist drei nach.'], 'En punto: Es ist + hora + Uhr.')
+          ] },
+        { id: 'n2', dificultad: 'Fácil', titulo: 'Viertel nach / Viertel vor', descripcion: 'Los :15 y :45.',
+          auto: mix(8, [{ tipo: 'hora-leer', n: 4, minutos: [15, 45] }, { tipo: 'hora-reloj', n: 4, minutos: [15, 45] }]),
+          ejercicios: [
+            op('¿Cómo se dice 7:15?', 'Viertel nach sieben', ['Viertel vor sieben', 'Viertel nach acht', 'halb acht'], ':15 = Viertel nach + la hora que pasó.'),
+            op('¿Cómo se dice 7:45?', 'Viertel vor acht', ['Viertel nach acht', 'Viertel vor sieben', 'halb acht'], ':45 = Viertel vor + la hora SIGUIENTE.')
+          ] },
+        { id: 'n3', dificultad: 'Fácil', titulo: 'nach y vor', descripcion: ':05, :10, :20 y :40, :50, :55.',
+          auto: mix(10, [{ tipo: 'hora-leer', n: 5, minutos: [5, 10, 20, 40, 50, 55] }, { tipo: 'hora-reloj', n: 5, minutos: [5, 10, 20, 40, 50, 55] }]),
+          ejercicios: [
+            esc('Escribe en alemán 7:10 (forma de calle).', ['zehn nach sieben', 'es ist zehn nach sieben'], 'Hasta :20 → nach + la hora que pasó.'),
+            esc('Escribe en alemán 7:50.', ['zehn vor acht', 'es ist zehn vor acht'], 'Desde :40 → vor + la hora SIGUIENTE.')
+          ] },
+        { id: 'n4', dificultad: 'Medio', titulo: 'La trampa de halb', descripcion: 'halb acht = 7:30.',
+          auto: mix(10, [{ tipo: 'hora-halb', n: 6 }, { tipo: 'hora-leer', n: 4, minutos: [25, 30, 35] }]),
+          ejercicios: [
+            op('¿Qué hora es "halb neun"?', '8:30', ['9:30', '9:00', '8:00'], 'halb cuenta hacia la hora siguiente: 9:00 − media hora = 8:30.'),
+            esc('Escribe en alemán 6:30.', ['halb sieben', 'es ist halb sieben'], 'Nombras la hora SIGUIENTE (sieben).')
+          ] },
+        { id: 'n5', dificultad: 'Medio', titulo: 'fünf vor halb / fünf nach halb', descripcion: ':25 y :35 con relojes y cifras.',
+          auto: mix(10, [{ tipo: 'hora-leer', n: 4, minutos: [25, 35] }, { tipo: 'hora-reloj', n: 3, minutos: [25, 35] }, { tipo: 'hora-halb', n: 3 }]),
+          ejercicios: [
+            op('¿Cómo se dice 7:25?', 'fünf vor halb acht', ['fünf vor halb sieben', 'fünf nach halb acht', 'fünf nach sieben'], ':25 = cinco antes de la media hacia las ocho.')
+          ] },
+        { id: 'n6', dificultad: 'Medio', titulo: 'Todo el reloj', descripcion: 'Mezcla de todas las posiciones, leyendo y oyendo.',
+          auto: mix(12, [{ tipo: 'hora-leer', n: 4 }, { tipo: 'hora-reloj', n: 4 }, { tipo: 'hora-oir', n: 4 }]) },
+        { id: 'n7', dificultad: 'Medio', titulo: 'Escribir la hora', descripcion: 'Escribe la hora en alemán.',
+          auto: mix(8, [{ tipo: 'hora-escribir', n: 8 }]) },
+        { id: 'n8', dificultad: 'Difícil', titulo: 'kurz vor / kurz nach', descripcion: 'Minutos sueltos: 6:58, 7:02, 7:28…',
+          auto: mix(8, [{ tipo: 'hora-kurz', n: 8 }]),
+          ejercicios: [
+            op('"kurz vor acht" es…', 'poco antes de las 8', ['poco después de las 8', 'las 8 y media', 'las 8 en punto'], 'kurz = un ratito; vor = antes.')
+          ] },
+        { id: 'n9', dificultad: 'Difícil', titulo: 'Oficial: de 0 a 24', descripcion: 'dreizehn Uhr zehn, neunzehn Uhr fünfzehn…',
+          auto: mix(10, [{ tipo: 'hora-oficial', n: 4 }, { tipo: 'hora-convertir', n: 3 }, { tipo: 'hora-digital', n: 3 }]) },
+        { id: 'n10', dificultad: 'Difícil', titulo: 'Dentro de… y um', descripcion: 'Calcula la hora que será y usa um / gegen.',
+          auto: mix(8, [{ tipo: 'hora-despues', n: 4 }, { tipo: 'hora-um', n: 4 }]),
+          ejercicios: [
+            op('"Ich komme gegen acht" significa…', 'Llego hacia las ocho', ['Llego a las ocho exactas', 'Llego después de las ocho', 'Me voy a las ocho'], 'gegen = aproximadamente; um = hora exacta.'),
+            op('Para decir "a las ocho" usas…', 'um acht Uhr', ['in acht Uhr', 'an acht Uhr', 'zu acht Uhr'], '"A las" + hora = um.')
+          ] },
+        { id: 'n11', dificultad: 'Maestro', titulo: 'Práctica ilimitada', descripcion: 'Relojes y horas al azar, sin límite.',
+          partida: 10,
+          auto: mix(30, [{ tipo: 'hora-leer', n: 6 }, { tipo: 'hora-reloj', n: 6 }, { tipo: 'hora-kurz', n: 6 }, { tipo: 'hora-halb', n: 6 }, { tipo: 'hora-despues', n: 3 }, { tipo: 'hora-digital', n: 3 }]) }
+      ]
+    }
+  });
+})();

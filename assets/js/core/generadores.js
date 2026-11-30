@@ -32,8 +32,10 @@ DE.gen = (function () {
      ========================================================== */
   var MIN5 = [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55];
 
-  function horaAzar(soloEnPunto) {
-    return { h: entre(1, 23), m: soloEnPunto ? 0 : azar(MIN5) };
+  /** Hora al azar. cfg.enPunto → solo en punto; cfg.minutos → solo esos minutos (p. ej. [15, 45]). */
+  function horaAzar(cfg) {
+    cfg = cfg || {};
+    return { h: entre(1, 23), m: cfg.enPunto ? 0 : azar(cfg.minutos || MIN5) };
   }
 
   function normH(h) { return ((h % 24) + 24) % 24; }
@@ -70,7 +72,7 @@ DE.gen = (function () {
   function leerReloj(n, cfg) {
     var res = [];
     while (res.length < n) {
-      var t = horaAzar(cfg && cfg.enPunto), x = N.hora(t.h, t.m);
+      var t = horaAzar(cfg), x = N.hora(t.h, t.m);
       var o = opciones(x.inoff, trampasHora(t));
       if (o.ops.length < 3) continue;
       res.push({ t: 'opcion', fijo: true, reloj: [t.h, t.m], p: '¿Qué hora marca el reloj? (forma inoficial, la de todos los días)',
@@ -79,10 +81,10 @@ DE.gen = (function () {
     return res;
   }
 
-  function elegirReloj(n) {
+  function elegirReloj(n, cfg) {
     var res = [];
     while (res.length < n) {
-      var t = horaAzar(), x = N.hora(t.h, t.m), malos = [];
+      var t = horaAzar(cfg), x = N.hora(t.h, t.m), malos = [];
       [[t.h, 60 - t.m], [t.h + 1, t.m], [t.h - 1, t.m], [t.h, t.m + 5], [t.h + 6, t.m], [t.h, t.m + 30]].forEach(function (c) {
         malos.push(normH(c[0]) % 12 * 100 + (c[1] % 60));
       });
@@ -103,10 +105,10 @@ DE.gen = (function () {
     return res;
   }
 
-  function escribirReloj(n) {
+  function escribirReloj(n, cfg) {
     var res = [];
     while (res.length < n) {
-      var t = horaAzar(), x = N.hora(t.h, t.m);
+      var t = horaAzar(cfg), x = N.hora(t.h, t.m);
       res.push({ t: 'escribir', sinMayus: true, reloj: [t.h, t.m],
         p: 'Escribe la hora en alemán (forma inoficial).', ok: x.inoffTodas, why: porQueHora(t),
         pista: 'Aguja larga: ¿hasta 20 → nach; 25–35 → halb; desde 40 → vor? Recuerda la hora SIGUIENTE con halb y vor.', audio: x.inoff });
@@ -126,10 +128,10 @@ DE.gen = (function () {
     return res;
   }
 
-  function convertirHora(n) {
+  function convertirHora(n, cfg) {
     var res = [];
     while (res.length < n) {
-      var t = horaAzar(), x = N.hora(t.h, t.m);
+      var t = horaAzar(cfg), x = N.hora(t.h, t.m);
       var haciaOficial = Math.random() < 0.5;
       if (haciaOficial) {
         var malosO = [N.hora(normH(t.h + 12), t.m).off, N.hora(t.h, (t.m + 30) % 60).off, N.hora(normH(t.h + 1), t.m).off, N.hora(t.h, (t.m + 15) % 60).off];
@@ -147,14 +149,14 @@ DE.gen = (function () {
     return res;
   }
 
-  function horaUm(n) {
+  function horaUm(n, cfg) {
     var eventos = [['der Film beginnt', 'Wann beginnt der Film?'], ['der Unterricht beginnt', 'Wann beginnt der Unterricht?'],
       ['du frühstückst', 'Wann frühstückst du?'], ['das Konzert beginnt', 'Wann beginnt das Konzert?'],
       ['der Zug fährt', 'Wann fährt der Zug?'], ['du gehst ins Büro', 'Wann gehst du ins Büro?'],
       ['der Supermarkt schließt', 'Wann schließt der Supermarkt?']];
     var res = [];
     while (res.length < n) {
-      var t = horaAzar(), x = N.hora(t.h, t.m), e = azar(eventos);
+      var t = horaAzar(cfg), x = N.hora(t.h, t.m), e = azar(eventos);
       res.push({ t: 'escribir', sinMayus: true,
         p: e[1] + ' → (' + x.dig + ') Responde con "Um …" (forma inoficial).',
         ok: x.inoffTodas.map(function (f) { return 'Um ' + f; }),

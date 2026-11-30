@@ -1,0 +1,1359 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alltag und Familie · Clase 23 nov</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 dark:bg-stone-900 dark:text-stone-200 antialiased">
+
+<!-- Barra superior -->
+<header class="sticky top-0 z-20 border-b border-stone-200 dark:border-stone-700 bg-stone-50/95 dark:bg-stone-900/95 backdrop-blur">
+  <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+    <a href="../index.html" class="text-sm text-stone-500 hover:underline">← Deutsch Ilustrado</a>
+    <div class="font-bold">Alemán A1.2 · <span class="text-red-700 dark:text-red-400">Alltag und Familie</span></div>
+    <label class="flex items-center gap-2 text-sm text-stone-500" title="Velocidad de la voz">
+      <span>Voz</span>
+      <input type="range" id="velocidad-voz" min="0.5" max="1.2" step="0.05" value="0.9" class="w-24 accent-red-700">
+    </label>
+    <nav class="flex flex-wrap gap-1 text-sm">
+      <a href="#vocab" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Vocabulario</a>
+      <a href="#kaan" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">El domingo de Kaan</a>
+      <a href="#posicion" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Verbo en posición 2</a>
+      <a href="#mitag" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Mi día</a>
+      <a href="#uhr" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">La hora</a>
+      <a href="#errores" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Correcciones</a>
+      <a href="#practica" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Práctica</a>
+      <a href="#transcripcion" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Transcripción</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Aviso de audio: solo aparece si falta la voz alemana -->
+<div id="aviso-voz" hidden class="max-w-5xl mx-auto px-4 pt-4">
+  <div class="p-4 rounded-lg border text-sm bg-red-50 border-red-200 text-red-900 dark:bg-red-900/20 dark:border-red-800 dark:text-red-200">
+    <b>No hay voz alemana en este equipo.</b> El audio sonaría con acento inglés, así que está pausado.
+    En Windows 11: <i>Configuración → Hora e idioma → Idioma y región → Agregar idioma → Deutsch (Deutschland)</i>, marcando <b>Voz</b>; después cerrá el navegador por completo y volvé a abrirlo.
+    En Chrome o Edge con internet también funciona sin instalar nada.
+    <button id="permitir-voz" class="mt-2 block underline">Oír igual (sonará en inglés)</button>
+  </div>
+</div>
+
+<main class="max-w-5xl mx-auto px-4 py-8 space-y-14">
+
+<!-- Resumen -->
+<section class="space-y-4">
+  <div class="flex flex-wrap items-center justify-between gap-2 text-sm text-stone-500">
+    <p>Clase del 23 nov 2026 · Zoom · 2 h · Libro: Netzwerk neu A1, Kapitel 5 "Alltag und Familie" (págs. 52–56)</p>
+    <a href="2026-11-16-guten-appetit.html" class="hover:underline">← Clase anterior: Guten Appetit</a>
+  </div>
+  <h1 class="text-3xl sm:text-4xl font-bold tracking-tight">El día a día de Kaan, el verbo en posición 2 y la hora</h1>
+  <div class="grid sm:grid-cols-3 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Vocabulario</b><br>Rutina diaria, lugares, actividades del domingo, días y momentos del día.</div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Gramática</b><br>El verbo siempre en posición 2: <i>Am Sonntag schläft Kaan lange.</i> Conectar con dann y danach.</div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Para hablar</b><br>Contar tu día (morgens / am Morgen) y decir la hora de forma oficial y coloquial.</div>
+  </div>
+  <div class="flex flex-wrap items-center gap-2 text-sm">
+    <span class="text-stone-500">Colores de género (los mismos de la guía):</span>
+    <span class="px-2 py-0.5 rounded bg-red-100 text-red-800 dark:bg-red-900/50 dark:text-red-200">der · masculino</span>
+    <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-200">die · femenino</span>
+    <span class="px-2 py-0.5 rounded bg-green-100 text-green-800 dark:bg-green-900/50 dark:text-green-200">das · neutro</span>
+    <span class="px-2 py-0.5 rounded bg-purple-100 text-purple-800 dark:bg-purple-900/50 dark:text-purple-200">die · plural</span>
+  </div>
+
+  <details class="rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800">
+    <summary class="cursor-pointer px-4 py-3 font-medium">Avisos del curso (plataforma, horario, reglas)</summary>
+    <div class="px-4 pb-4 text-sm grid sm:grid-cols-2 gap-4">
+      <ul class="list-disc pl-5 space-y-1">
+        <li><b>Horario:</b> el grupo del jueves se unió al <b>lunes</b> (no había suficientes personas).</li>
+        <li><b>Link de la clase:</b> siempre en la descripción del grupo de WhatsApp "4-2026 Alemán".</li>
+        <li><b>WhatsApp:</b> poné tu nombre en el perfil; si no, la profe no sabe quién escribe.</li>
+        <li><b>Grabaciones:</b> se suben a la plataforma (la de esta clase, al día siguiente).</li>
+        <li><b>Reglas:</b> cámara encendida = participación, que es el 50% de cada parcial.</li>
+      </ul>
+      <ul class="list-disc pl-5 space-y-1">
+        <li><b>Plataforma:</b> mismo usuario y contraseña del módulo anterior. Buscar <b>Periodo 4 · 2026</b> y el curso <b>A1.2 lunes</b>.</li>
+        <li>Si no entra: probar el usuario con <b>svp.com en minúscula</b> (algunos lo tienen en mayúscula).</li>
+        <li>En el teléfono puede no aparecer el curso: probar desde la computadora.</li>
+        <li>Quien tenía usuario con la maestra anterior (con su correo) ve el curso viejo: la profe lo reportó.</li>
+        <li>Pendiente para otra clase: <i>Mein Tag</i> (5 fotos de tu día, una frase por foto).</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<!-- VOCABULARIO -->
+<section id="vocab" class="space-y-5 scroll-mt-24">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <h2 class="text-2xl font-bold">1. Vocabulario de la clase</h2>
+      <p class="text-sm text-stone-500">Los verbos van en infinitivo; al lado, cómo cambian con <i>er</i> (él), que es lo que más se usó en clase.</p>
+    </div>
+    <button id="toggleEs" class="text-sm px-3 py-1.5 rounded border border-stone-300 dark:border-stone-600 hover:bg-stone-200 dark:hover:bg-stone-700">Ocultar español (modo repaso)</button>
+  </div>
+  <div id="leyendaPron" class="p-3 rounded-lg bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-xs text-stone-600 dark:text-stone-300 space-y-1"></div>
+  <div id="vocabGrid" class="grid md:grid-cols-2 gap-4"></div>
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Tip: fahren o gehen</b><br>
+      <i>gehen</i> = ir a pie. <i>fahren</i> = ir con algo que tiene ruedas (bici, bus, carro), aunque no seas quien maneja: <span class="font-mono" data-voz>Er fährt mit dem Bus in die Uni.</span>
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Tip: die Mensa o die Kantine</b><br>
+      Las dos son comedores. <i>die Mensa</i> es el de la <b>universidad</b> y <i>die Kantine</i> el del <b>trabajo</b> (lo vimos en "Guten Appetit").
+    </div>
+  </div>
+</section>
+
+<!-- KAAN -->
+<section id="kaan" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">2. Was macht Kaan? <span class="text-base font-normal text-stone-500">(¿Qué hace Kaan?)</span></h2>
+  <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3 text-sm">
+    <h3 class="font-bold">Las 7 fotos del libro (ejercicio 1a)</h3>
+    <ol class="grid sm:grid-cols-2 gap-x-6 gap-y-1.5 font-mono">
+      <li><span class="font-sans text-stone-500">A</span> <span data-voz>Er besucht seine Oma.</span> <span class="es font-sans text-stone-500">Visita a su abuela.</span></li>
+      <li><span class="font-sans text-stone-500">B</span> <span data-voz>Kaan geht in die Mensa.</span> <span class="es font-sans text-stone-500">Va al comedor.</span></li>
+      <li><span class="font-sans text-stone-500">C</span> <span data-voz>Kaan frühstückt und liest Nachrichten.</span> <span class="es font-sans text-stone-500">Desayuna y lee las noticias.</span></li>
+      <li><span class="font-sans text-stone-500">D</span> <span data-voz>Kaan trifft Marie.</span> <span class="es font-sans text-stone-500">Se encuentra con Marie.</span></li>
+      <li><span class="font-sans text-stone-500">E</span> <span data-voz>Er fährt in die Uni.</span> <span class="es font-sans text-stone-500">Va (en bici) a la universidad.</span></li>
+      <li><span class="font-sans text-stone-500">F</span> <span data-voz>Kaan duscht.</span> <span class="es font-sans text-stone-500">Se ducha.</span></li>
+      <li><span class="font-sans text-stone-500">G</span> <span data-voz>Er lernt in der Bibliothek.</span> <span class="es font-sans text-stone-500">Estudia en la biblioteca.</span></li>
+    </ol>
+  </div>
+
+  <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3 text-sm">
+    <h3 class="font-bold">Audio: Tobi llama a Kaan (ejercicio 2a)</h3>
+    <div class="grid md:grid-cols-2 gap-x-6 gap-y-2">
+      <div class="font-mono space-y-1.5" data-voz>
+        <p><b class="font-sans">Tobi:</b> Hey Kaan, hier ist Tobi. Sag mal, was machst du am Sonntag? Treffen wir uns? Hast du Zeit?</p>
+        <p><b class="font-sans">Kaan:</b> Also, warte mal. Am Sonntag, da will ich erst mal lange schlafen.</p>
+        <p><b class="font-sans">Tobi:</b> Okay. Dann vielleicht so um zwölf?</p>
+        <p><b class="font-sans">Kaan:</b> Nee, am Sonntagmittag esse ich immer mit meiner Familie. Und dann spiele ich mit ein paar Freunden im Park Fußball.</p>
+        <p><b class="font-sans">Tobi:</b> Und am Nachmittag?</p>
+        <p><b class="font-sans">Kaan:</b> Um drei treffe ich Felix und Sarah im Café Centro.</p>
+        <p><b class="font-sans">Tobi:</b> Gut. Dann vielleicht um vier?</p>
+        <p><b class="font-sans">Kaan:</b> Also, da gehe ich mit Marie spazieren. Und danach gehen wir noch ins Kino. Hoffentlich.</p>
+        <p><b class="font-sans">Tobi:</b> Aha. Ja, schade. Dann vielleicht nächstes Wochenende.</p>
+        <p><b class="font-sans">Kaan:</b> Ja, tut mir leid. Wir telefonieren, ja? Also, bis dann.</p>
+      </div>
+      <div class="es text-stone-500 space-y-1.5">
+        <p>Oye Kaan, soy Tobi. Decime, ¿qué hacés el domingo? ¿Nos vemos? ¿Tenés tiempo?</p>
+        <p>A ver, esperá. El domingo primero quiero dormir hasta tarde.</p>
+        <p>Bueno. ¿Entonces tal vez a eso de las doce?</p>
+        <p>No, el domingo al mediodía siempre como con mi familia. Y después juego al fútbol en el parque con unos amigos.</p>
+        <p>¿Y en la tarde?</p>
+        <p>A las tres me veo con Felix y Sarah en el Café Centro.</p>
+        <p>Bien. ¿Entonces tal vez a las cuatro?</p>
+        <p>Es que salgo a pasear con Marie. Y después vamos al cine. Ojalá.</p>
+        <p>Ah. Qué lástima. Entonces quizá el próximo fin de semana.</p>
+        <p>Sí, lo siento. Hablamos por teléfono, ¿sí? Bueno, ¡nos vemos!</p>
+      </div>
+    </div>
+    <p class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><b>Resultado:</b> no se ven el domingo, quedan para <i>nächstes Wochenende</i> (el próximo fin de semana). Lo que Kaan hace el domingo está marcado con ✓ en el vocabulario.</p>
+    <div class="grid sm:grid-cols-3 gap-3">
+      <div class="p-3 rounded border border-stone-200 dark:border-stone-600"><b>Frases útiles</b><br><span class="font-mono" data-voz>Hast du Zeit?</span> <span class="es text-stone-500">¿Tenés tiempo?</span></div>
+      <div class="p-3 rounded border border-stone-200 dark:border-stone-600"><span class="font-mono" data-voz>Ja, schade.</span> <span class="es text-stone-500">Qué lástima.</span><br><span class="font-mono" data-voz>Tut mir leid.</span> <span class="es text-stone-500">Lo siento.</span></div>
+      <div class="p-3 rounded border border-stone-200 dark:border-stone-600"><span class="font-mono" data-voz>Bis dann!</span> <span class="es text-stone-500">¡Hasta luego!</span><br><span class="font-mono" data-voz>Hoffentlich.</span> <span class="es text-stone-500">Ojalá.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- POSICIÓN 2 -->
+<section id="posicion" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">3. La regla de oro: el verbo va en la posición 2</h2>
+  <p>En una oración normal el orden es <b>sujeto → verbo → resto</b>. Si empezás con <b>cualquier otra cosa</b> (un día, una hora, <i>dann</i>, <i>danach</i>, un lugar…), el verbo <b>se queda en el lugar 2</b> y el sujeto pasa <b>detrás del verbo</b>. Es el mismo contenido; solo cambian de lugar sujeto y verbo.</p>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[560px] text-sm bg-white dark:bg-stone-800 rounded-lg overflow-hidden">
+      <thead><tr class="text-left bg-stone-100 dark:bg-stone-700/50">
+        <th class="p-2">Posición 1</th><th class="p-2 bg-amber-100 dark:bg-amber-900/40">Posición 2 · verbo</th><th class="p-2">Sujeto</th><th class="p-2">Resto</th><th class="p-2"></th>
+      </tr></thead>
+      <tbody class="font-mono">
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-bold">Kaan</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">liest</td><td class="p-2 text-stone-400">—</td><td class="p-2">am Sonntag Zeitung.</td><td class="p-2" data-voz="Kaan liest am Sonntag Zeitung."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Am Sonntag</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">liest</td><td class="p-2 font-bold">Kaan</td><td class="p-2">Zeitung.</td><td class="p-2" data-voz="Am Sonntag liest Kaan Zeitung."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Am Sonntag</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">schläft</td><td class="p-2 font-bold">Kaan</td><td class="p-2">lange.</td><td class="p-2" data-voz="Am Sonntag schläft Kaan lange."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Dann</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">duscht</td><td class="p-2 font-bold">er.</td><td class="p-2"></td><td class="p-2" data-voz="Dann duscht er."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Morgens</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">trinke</td><td class="p-2 font-bold">ich</td><td class="p-2">einen Kaffee.</td><td class="p-2" data-voz="Morgens trinke ich einen Kaffee."></td></tr>
+        <tr><td class="p-2">Um drei</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">trifft</td><td class="p-2 font-bold">er</td><td class="p-2">Felix und Sarah.</td><td class="p-2" data-voz="Um drei trifft er Felix und Sarah."></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>1. Buscá el verbo y conjugalo</b><br>
+      En <i>Zeitung lesen</i>, el verbo es <i>lesen</i> (Zeitung es lo que se lee). Con Kaan (er) se conjuga: <span class="font-mono" data-voz>Am Sonntag liest Kaan Zeitung.</span>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>2. Nombre una vez, después "er"</b><br>
+      La primera vez se dice <i>Kaan</i> (si no, no se sabe de quién hablamos). Después se usa <i>er</i>: <span class="font-mono" data-voz>Am Morgen schläft Kaan lange. Dann duscht er.</span>
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Tip: und, aber, oder no cuentan</b><br>
+      Estas palabras unen dos frases pero <b>no ocupan</b> la posición 1, así que no mueven el verbo: <span class="font-mono" data-voz>Ich trinke Kaffee und ich esse Müsli.</span> Si el sujeto es el mismo, se puede omitir: <span class="font-mono" data-voz>Morgens trinke ich einen Kaffee und esse Müsli.</span>
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Verbos que cambian la vocal con du y er</b> <span class="text-stone-500">(el error más común de la clase)</span>
+      <table class="w-full font-mono mt-2">
+        <tr class="border-b border-stone-200 dark:border-stone-700 font-sans text-stone-500"><td class="py-1">infinitivo</td><td>ich</td><td>du</td><td>er / sie / es</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1">schlafen</td><td>schlafe</td><td>schl<b>ä</b>fst</td><td data-voz="er schläft">schl<b>ä</b>ft</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1">fahren</td><td>fahre</td><td>f<b>ä</b>hrst</td><td data-voz="er fährt">f<b>ä</b>hrt</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1">essen</td><td>esse</td><td><b>i</b>sst</td><td data-voz="er isst"><b>i</b>sst</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1">treffen</td><td>treffe</td><td>tr<b>i</b>ffst</td><td data-voz="er trifft">tr<b>i</b>fft</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1">lesen</td><td>lese</td><td>l<b>ie</b>st</td><td data-voz="er liest">l<b>ie</b>st</td></tr>
+        <tr><td class="py-1">sehen</td><td>sehe</td><td>s<b>ie</b>hst</td><td data-voz="er sieht">s<b>ie</b>ht</td></tr>
+      </table>
+      <p class="mt-2 text-stone-500">Con <i>ich, wir, ihr, sie/Sie</i> la vocal <b>no</b> cambia: <i>ich lese, wir lesen</i>.</p>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 space-y-2">
+      <b>El domingo de Kaan en un párrafo</b> <span class="text-stone-500">(con dann y danach = después)</span>
+      <p class="font-mono leading-relaxed" data-voz>Am Morgen schläft Kaan lange. Dann isst er mit der Familie zu Mittag. Danach spielt er mit Freunden im Park Fußball. Um drei trifft er Felix und Sarah im Café Centro. Dann geht er mit Marie spazieren und danach gehen sie ins Kino.</p>
+      <p class="es text-stone-500">En la mañana Kaan duerme hasta tarde. Después almuerza con la familia. Luego juega al fútbol con amigos en el parque. A las tres se ve con Felix y Sarah en el Café Centro. Después pasea con Marie y luego van al cine.</p>
+      <p class="text-stone-500"><b>Más conectores:</b> <i>zuerst</i> (primero) · <i>dann / danach</i> (después) · <i>später</i> (más tarde) · <i>am Ende</i> (al final). Todos ocupan la posición 1: el verbo va justo detrás.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MI DÍA -->
+<section id="mitag" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">4. Contar mi día: morgens o am Morgen</h2>
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <table class="w-full">
+        <thead class="text-left text-stone-500"><tr><th class="py-1 font-normal">Una vez (ese día)</th><th class="py-1 font-normal">Siempre (todos los días)</th><th></th></tr></thead>
+        <tbody class="font-mono">
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1" data-voz>am Morgen</td><td data-voz>morgens</td><td class="font-sans text-stone-500 es">en la mañana</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1" data-voz>am Mittag</td><td data-voz>mittags</td><td class="font-sans text-stone-500 es">al mediodía</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1" data-voz>am Nachmittag</td><td data-voz>nachmittags</td><td class="font-sans text-stone-500 es">en la tarde</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1" data-voz>am Abend</td><td data-voz>abends</td><td class="font-sans text-stone-500 es">en la noche</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1" data-voz>in der Nacht</td><td data-voz>nachts</td><td class="font-sans text-stone-500 es">de madrugada</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1" data-voz>am Montag</td><td data-voz>montags</td><td class="font-sans text-stone-500 es">el lunes / los lunes</td></tr>
+        </tbody>
+      </table>
+      <p class="mt-2">La forma de "siempre" va <b>en minúscula, con -s y sin "am"</b>. Por eso <i>"Am morgens"</i> está mal: es <i>Morgens</i> o <i>Am Morgen</i>.</p>
+    </div>
+    <div class="space-y-3">
+      <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+        <b>Ejemplo del libro</b>
+        <p class="font-mono mt-1" data-voz>Morgens trinke ich einen Kaffee und esse Müsli mit Obst. Dann gehe ich ins Büro.</p>
+        <p class="es text-stone-500">En las mañanas tomo un café y como cereal con fruta. Después voy a la oficina.</p>
+      </div>
+      <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+        <b>Frases buenas de la clase</b> <span class="text-stone-500">(ya corregidas)</span>
+        <ul class="font-mono mt-1 space-y-1">
+          <li data-voz>Morgens gehe ich ins Fitnessstudio, danach gehe ich ins Krankenhaus.</li>
+          <li data-voz>Am Nachmittag gehe ich zur Universität und am Abend komme ich nach Hause.</li>
+          <li data-voz>Morgens höre ich Nachrichten und trinke einen Kaffee.</li>
+          <li data-voz>Abends esse ich Eier und trinke Kaffee. Dann sehe ich einen Film.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Adelanto: verbos separables</b> (salieron en preguntas de la clase y se ven pronto)<br>
+      Tienen un prefijo que, al conjugar, <b>se va al final</b> de la frase:
+      <ul class="font-mono mt-1 space-y-1">
+        <li><span data-voz>Ich räume den Schreibtisch auf.</span> <span class="font-sans text-stone-500 es">(aufräumen · ordeno el escritorio)</span></li>
+        <li><span data-voz>Ich rufe meine Mutter an.</span> <span class="font-sans text-stone-500 es">(anrufen · llamo a mi mamá)</span></li>
+        <li><span data-voz>Ich stehe um sechs Uhr auf.</span> <span class="font-sans text-stone-500 es">(aufstehen · me levanto a las seis)</span></li>
+      </ul>
+      <p class="mt-1">Mientras tanto, usá verbos normales: <i>putzen</i> (limpiar): <span class="font-mono" data-voz>Ich putze die Küche.</span></p>
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>in o auf</b> <span class="text-stone-500">(pregunta de clase)</span><br>
+      <i>in</i> = entrar a un lugar cerrado: <span class="font-mono" data-voz>Ich gehe ins Büro.</span> <span class="font-mono" data-voz>Er fährt in die Uni.</span><br>
+      <i>auf</i> = estar sobre una superficie abierta: <span class="font-mono" data-voz>Wir spielen auf dem Fußballplatz.</span><br>
+      Muy común también: <span class="font-mono" data-voz>Ich gehe zur Uni.</span> (zu + der = zur)
+    </div>
+  </div>
+</section>
+
+<!-- LA HORA -->
+<section id="uhr" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">5. Die Uhrzeit: ¿qué hora es?</h2>
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 space-y-2">
+      <p><span class="font-mono" data-voz>Wie spät ist es?</span> = <span class="font-mono" data-voz>Wie viel Uhr ist es?</span> <span class="es text-stone-500">¿Qué hora es?</span></p>
+      <p><span class="font-mono" data-voz>Es ist halb acht.</span> <span class="es text-stone-500">Son las siete y media.</span></p>
+      <p><span class="font-mono" data-voz>Wann beginnt der Film?</span> – <span class="font-mono" data-voz>Um acht Uhr.</span> <span class="es text-stone-500">¿Cuándo empieza? – A las ocho.</span></p>
+      <p class="text-stone-500"><b>Las agujas:</b> <i>der Minutenzeiger</i> (la grande, minutos) y <i>der Stundenzeiger</i> (la pequeña, horas). <i>die Minute</i> = minuto, <i>die Stunde</i> = hora (duración).</p>
+      <div class="p-3 rounded bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 text-red-900 dark:text-red-200"><b>La trampa:</b> <i>halb acht</i> = <b>7:30</b>, no 8:30. En alemán se dice "media hora <b>hacia</b> las ocho".</div>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Las dos formas de decir la hora</b>
+      <table class="w-full mt-2">
+        <thead class="text-left text-stone-500"><tr><th class="py-1 font-normal"></th><th class="py-1 font-normal">Oficial (24 h)</th><th class="py-1 font-normal">Coloquial (12 h)</th></tr></thead>
+        <tbody class="font-mono tabular-nums">
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">13:10</td><td data-voz>dreizehn Uhr zehn</td><td data-voz>zehn nach eins</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">16:45</td><td data-voz>sechzehn Uhr fünfundvierzig</td><td data-voz>Viertel vor fünf</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">18:30</td><td data-voz>achtzehn Uhr dreißig</td><td data-voz>halb sieben</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">20:15</td><td data-voz>zwanzig Uhr fünfzehn</td><td data-voz>Viertel nach acht</td></tr>
+        </tbody>
+      </table>
+      <p class="mt-2 text-stone-500">Los 4 ejercicios de la clase (estación, consultorio, curso, tele). La <b>oficial</b> se usa en trenes, citas, radio y TV; la <b>coloquial</b>, al hablar.</p>
+    </div>
+  </div>
+
+  <!-- Reloj interactivo -->
+  <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5">
+    <div class="grid md:grid-cols-[220px_1fr] gap-6 items-center">
+      <svg id="reloj" viewBox="0 0 200 200" class="w-48 h-48 mx-auto" role="img" aria-label="Reloj"></svg>
+      <div class="space-y-3 min-w-0">
+        <div class="flex flex-wrap items-center gap-3">
+          <label for="hora" class="font-bold">Probá una hora:</label>
+          <input id="hora" type="time" value="08:36" class="px-2 py-1 rounded border border-stone-300 dark:border-stone-600 bg-stone-50 dark:bg-stone-900 font-mono">
+          <button id="horaAzar" type="button" class="text-sm px-3 py-1 rounded border border-stone-300 dark:border-stone-600 hover:bg-stone-200 dark:hover:bg-stone-700">Hora al azar</button>
+        </div>
+        <p><span class="text-xs uppercase tracking-wide text-stone-500">Coloquial</span><br><span id="horaInf" class="font-mono text-lg" data-voz=""></span></p>
+        <p><span class="text-xs uppercase tracking-wide text-stone-500">Oficial</span><br><span id="horaOf" class="font-mono text-lg" data-voz=""></span></p>
+        <p id="horaNota" class="text-sm text-stone-500"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 md:col-span-2">
+      <b>Cómo funciona el reloj coloquial</b>
+      <ul class="list-disc pl-5 mt-1 space-y-1">
+        <li>Mitad derecha (hasta :20) = <b>nach</b> la hora: <i>fünf / zehn / Viertel / zwanzig nach sieben</i>.</li>
+        <li>Mitad izquierda (desde :40) = <b>vor</b> la hora siguiente: <i>zwanzig / Viertel / zehn / fünf vor acht</i>.</li>
+        <li>Entre :25 y :35 la referencia es <b>halb</b>: <i>fünf vor halb acht</i> (7:25), <i>halb acht</i> (7:30), <i>fünf nach halb acht</i> (7:35).</li>
+        <li>Uno o dos minutos de diferencia = <b>kurz</b>: <i>kurz vor sieben</i> (6:58), <i>kurz nach sieben</i> (7:02).</li>
+      </ul>
+    </div>
+    <div class="p-4 rounded-lg bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Uhr o Stunde</b><br>
+      <span class="font-mono" data-voz>Es ist drei Uhr.</span> <span class="es text-stone-500">Son las tres (en el reloj).</span><br>
+      <span class="font-mono" data-voz>Der Kurs dauert drei Stunden.</span> <span class="es text-stone-500">El curso dura tres horas.</span>
+    </div>
+  </div>
+
+  <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3 text-sm">
+    <h3 class="font-bold">Audios de la hora (ejercicio 4)</h3>
+    <div class="grid md:grid-cols-2 gap-3">
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><div class="text-xs uppercase tracking-wide text-stone-500 mb-1">1 · ¡A levantarse!</div>
+        <p class="font-mono" data-voz>– Julian, aufstehen!<br>– Oh nee, wie spät ist es denn?<br>– Halb sieben.<br>– Na gut, ich komme gleich.</p>
+        <p class="es text-stone-500 mt-1">¡Julian, levantate! · ¿Qué hora es? · Las seis y media. · Bueno, ya voy.</p></div>
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><div class="text-xs uppercase tracking-wide text-stone-500 mb-1">2 · La reunión con el jefe</div>
+        <p class="font-mono" data-voz>– Sag mal, wie spät ist es denn? Wir haben doch um halb vier den Termin mit dem Chef.<br>– Kein Stress. Es ist jetzt erst fünf vor zwei. Wir haben noch genug Zeit.</p>
+        <p class="es text-stone-500 mt-1">¿Qué hora es? A las 3:30 tenemos la cita con el jefe. · Tranquilo, apenas son las 1:55. Hay tiempo.</p></div>
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><div class="text-xs uppercase tracking-wide text-stone-500 mb-1">3 · El seminario</div>
+        <p class="font-mono" data-voz>– Wann beginnt denn das Seminar?<br>– Um Viertel nach neun. Wie spät ist es denn jetzt?<br>– Zehn nach neun.<br>– Was? Oh Gott, jetzt aber schnell!</p>
+        <p class="es text-stone-500 mt-1">¿Cuándo empieza el seminario? · A las 9:15. ¿Qué hora es? · Las 9:10. · ¡Ay, rápido!</p></div>
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><div class="text-xs uppercase tracking-wide text-stone-500 mb-1">4 · ¿Dónde está Moritz?</div>
+        <p class="font-mono" data-voz>– Wo bleibt Moritz nur? Es ist schon zwanzig vor acht.<br>– Ich weiß auch nicht. Wann beginnt denn der Film?<br>– In fünf Minuten. Ach, sieh mal, da kommt er ja.</p>
+        <p class="es text-stone-500 mt-1">¿Dónde se mete Moritz? Ya son las 7:40. · No sé. ¿Cuándo empieza la película? · En cinco minutos. ¡Mirá, ahí viene!</p></div>
+    </div>
+    <p><b>Anuncio en la estación:</b> <span class="font-mono" data-voz>Willkommen in Köln Hauptbahnhof. Intercity nach München, um dreizehn Uhr zehn, auf Gleis drei.</span> <span class="es text-stone-500">(Gleis = andén)</span></p>
+  </div>
+</section>
+
+<!-- CORRECCIONES -->
+<section id="errores" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">6. Correcciones <span class="text-base font-normal text-stone-500">errores que aparecieron en clase</span></h2>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[640px] text-sm bg-white dark:bg-stone-800 rounded-lg overflow-hidden">
+      <thead><tr class="text-left bg-stone-100 dark:bg-stone-700/50"><th class="p-2">Se dijo</th><th class="p-2">Correcto</th><th class="p-2">Por qué</th></tr></thead>
+      <tbody>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Am Sonntag schlaft Kaan lange</td><td class="p-2 font-mono font-bold" data-voz>Am Sonntag schläft Kaan lange.</td><td class="p-2">schlafen cambia a → ä con er.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Am Morgen er schlaft lange</td><td class="p-2 font-mono font-bold" data-voz>Am Morgen schläft er lange.</td><td class="p-2">Empieza con "Am Morgen": el verbo va 2.º y el sujeto después.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Am Sonntag gehen Kaan ins Kino</td><td class="p-2 font-mono font-bold" data-voz>Am Sonntag geht Kaan ins Kino.</td><td class="p-2">Kaan = er → geht.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Am Sonntag besuchen Oma</td><td class="p-2 font-mono font-bold" data-voz>Am Sonntag besucht Kaan seine Oma.</td><td class="p-2">Falta el sujeto y conjugar.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">danach treffen er Marie</td><td class="p-2 font-mono font-bold" data-voz>Danach trifft er Marie.</td><td class="p-2">treffen cambia e → i con er.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Am Sonntag is Kaan zu Mittag</td><td class="p-2 font-mono font-bold" data-voz>Am Sonntag isst Kaan mit der Familie zu Mittag.</td><td class="p-2">essen → er <b>isst</b> (con dos s; <i>ist</i> es "es/está"). En clase se dijo que hay que quitar el "zu" porque significa "para", pero <i>zu Mittag essen</i> es una expresión fija (= almorzar) y se queda igual, como en el audio. Sin "zu" también se oye en el habla.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Er lernt in die Bibliothek</td><td class="p-2 font-mono font-bold" data-voz>Er lernt in der Bibliothek.</td><td class="p-2">¿Dónde está? → <i>in der</i>. ¿A dónde va? → <i>in die</i> (Er geht in die Bibliothek).</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Am morgens esse ich drei Ei</td><td class="p-2 font-mono font-bold" data-voz>Morgens esse ich drei Eier.</td><td class="p-2">"morgens" va sin "am"; plural de das Ei = die Eier.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Morgens höre Nachrichten</td><td class="p-2 font-mono font-bold" data-voz>Morgens höre ich Nachrichten.</td><td class="p-2">Falta el sujeto (ich) detrás del verbo.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">trinke ich eine Kaffee</td><td class="p-2 font-mono font-bold" data-voz>trinke ich einen Kaffee</td><td class="p-2"><i>der</i> Kaffee + Akkusativ → <b>einen</b> (lo de la clase anterior).</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">dann liest ich eine Buch</td><td class="p-2 font-mono font-bold" data-voz>dann lese ich ein Buch</td><td class="p-2">ich → lese (la vocal solo cambia con du/er). <i>das</i> Buch → ein.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">dann essen ich abends</td><td class="p-2 font-mono font-bold" data-voz>Abends esse ich.</td><td class="p-2">ich → esse.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Abends ich esse Ei</td><td class="p-2 font-mono font-bold" data-voz>Abends esse ich Eier.</td><td class="p-2">Verbo en posición 2.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Dann ich sehe ein Film</td><td class="p-2 font-mono font-bold" data-voz>Dann sehe ich einen Film.</td><td class="p-2">Verbo en posición 2, y <i>der</i> Film en Akkusativ = <b>einen</b> (en clase se aceptó "ein Film").</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">gehe ich auf die Universität</td><td class="p-2 font-mono font-bold" data-voz>gehe ich in die Universität / zur Uni</td><td class="p-2">Se entra al edificio → in. Muy usado: zur Uni.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">dusche ich mit Heißwasser</td><td class="p-2 font-mono font-bold" data-voz>Ich dusche heiß.</td><td class="p-2">Más simple y natural. "con agua caliente" = mit heißem Wasser (Dativ, se ve más adelante).</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">die Minutenzeige</td><td class="p-2 font-mono font-bold" data-voz>der Minutenzeiger · der Stundenzeiger</td><td class="p-2">Terminan en -er y son masculinos (der Zeiger = la aguja).</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">8:36 = vierundzwanzig vor neun</td><td class="p-2 font-mono font-bold" data-voz>kurz nach halb neun · acht Uhr sechsunddreißig</td><td class="p-2">Se entiende, pero ningún alemán lo dice así. Con minutos "raros" se redondea con <i>kurz</i>, o se usa la forma oficial.</td></tr>
+        <tr><td class="p-2 font-mono line-through decoration-red-500">Guten Nacht</td><td class="p-2 font-mono font-bold" data-voz>Gute Nacht!</td><td class="p-2"><i>die</i> Nacht es femenino → gute. (Guten Morgen / Guten Abend sí llevan -n: son masculinos.)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- PRÁCTICA -->
+<section id="practica" class="space-y-4 scroll-mt-24">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <h2 class="text-2xl font-bold">7. Práctica</h2>
+      <p class="text-sm text-stone-500">Escribí la palabra que falta y presioná Enter o "Revisar". Sin teclado alemán podés escribir ae, oe, ue.</p>
+    </div>
+    <div class="text-sm">Aciertos: <b id="score" class="tabular-nums">0</b> / <span id="total" class="tabular-nums">0</span></div>
+  </div>
+  <div id="ejercicios" class="grid md:grid-cols-2 gap-3"></div>
+  <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-sm">
+    <b>Para escribir (Mein Tag)</b>
+    <ul class="list-disc pl-5 mt-1 space-y-1">
+      <li>Contá tu mañana con 4 frases: <span class="font-mono">Morgens … Dann … Danach … Um … Uhr …</span> Revisá que el verbo quede siempre en el lugar 2.</li>
+      <li>Contá un domingo tuyo como el de Kaan: <span class="font-mono">Am Sonntag schlafe ich lange. Dann …</span></li>
+      <li>Escribí 3 horas de tu día en las dos formas: <span class="font-mono">Ich stehe um 6:30 auf → halb sieben</span>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- TRANSCRIPCIÓN -->
+<section id="transcripcion" class="space-y-3 scroll-mt-24">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <h2 class="text-2xl font-bold">Transcripción completa</h2>
+      <p class="text-sm text-stone-500">Automática (Whisper). Las líneas marcadas <span class="text-teal-700 dark:text-teal-300">AUDIO</span> son los audios del libro, transcritos en alemán. Puede tener errores.</p>
+    </div>
+    <input id="buscar" type="search" placeholder="Buscar (ej. Kaan, halb, Plattform)…" class="w-full sm:w-72 px-3 py-2 rounded border border-stone-300 dark:border-stone-600 bg-white dark:bg-stone-800 text-sm">
+  </div>
+  <p id="conteo" class="text-xs text-stone-500"></p>
+  <div id="tx" class="max-h-[70vh] overflow-y-auto rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 divide-y divide-stone-100 dark:divide-stone-700 text-sm"></div>
+</section>
+
+</main>
+
+<footer class="max-w-5xl mx-auto px-4 py-8 text-xs text-stone-500 flex flex-wrap justify-between gap-2">
+  <span>Resumen hecho a partir de la grabación y la transcripción de la clase del 23 nov 2026.</span>
+  <a href="2026-11-16-guten-appetit.html" class="hover:underline">← Clase anterior: Guten Appetit</a>
+</footer>
+
+<script type="text/plain" id="txData">
+Transcripción — clase de alemán (Zoom 2026-11-23)
+Generada automáticamente con Whisper large-v3; puede tener errores.
+
+[00:00:53] Guten Abend.
+[00:00:54] Guten Abend.
+[00:01:11] Vamos a esperar que todos terminen de conectar y después comenzamos.
+[00:03:04] Vamos a comenzar.
+[00:03:13] Ok.
+[00:03:47] Momento, por favor.
+[00:04:24] Ok, solo un momento, no sé por qué no puedo.
+[00:04:44] ¿Ven mi pantalla ahora?
+[00:04:51] Sí, sí se ve.
+[00:04:54] Entonces el tema que vamos a comenzar hoy es Alltag und Familie.
+[00:04:59] Familia y Alltag es como el día a día.
+[00:05:01] Entonces, por ejemplo, aquí vemos unas fotos.
+[00:05:14] Aquí vemos unas fotos, entonces solo vamos a observar.
+[00:05:27] Ahorita vamos a hablar sobre ellos.
+[00:05:36] Entonces esta persona se llama Kaan. Entonces aquí hay varias cosas que él está haciendo.
+[00:05:48] Por ejemplo, Kaan get in the... Vamos primero a traducir estas oraciones y más tarde vamos
+[00:05:56] Vamos a ver otra vez las fotos, ya vamos a tener una idea más clara de cuál puede ir con cuál, ¿ok?
+[00:06:03] Pero Kaan geht in die Mensa. El Mensa es como la cafetería. Es lo mismo que cantine, solo que Mensa es un poco más grande.
+[00:06:20] Kaan trifft Marie. Kaan se encuentra con Marie.
+[00:06:30] Entonces, er fährt in die Uni, él va a la universidad, fährt, puede ser por medio de él manejando un carro o cuando uno va en un bus, también uno dice que usa fahren, que normalmente es conducir, aunque uno no es el que está conduciendo el bus, pero también se dice porque uno va como sobre las ruedas.
+[00:06:56] Ruedas, ¿no? No va caminando.
+[00:07:00] Kaan duscht.
+[00:07:03] Kaan se duscha.
+[00:07:06] Er lernt in die Bibliothek.
+[00:07:09] Él está aprendiendo en la Bibliotheca.
+[00:07:13] Er besucht seine Oma.
+[00:07:15] Él visita a su abuela.
+[00:07:18] Kaan frühstückt und liest Nachrichten.
+[00:07:22] Él desayuna y lee noticias.
+[00:07:27] Entonces, por ejemplo, vamos a ver este primero.
+[00:07:34] ¿Cuál puede ser?
+[00:07:40] Er besucht seine Oma.
+[00:07:42] Er besucht seine Oma. Muy bien.
+[00:07:48] Y este, el B?
+[00:07:51] Kaan geht in die Mensa.
+[00:07:54] Kaan geht in die Mensa. Die Mensa es esta cafetería, ok?
+[00:08:01] Después este otro, el C.
+[00:08:06] Kaan frühstückt und liest Nachrichten.
+[00:08:10] Frühstückt, está desayunando y está leyendo las noticias en el teléfono.
+[00:08:18] Y el D.
+[00:08:24] Creo que así no lo pueden ver, si está muy pequeño no se lee esto, ¿no?
+[00:08:28] Kaan trifft Marie.
+[00:08:32] Y el siguiente, ¿este?
+[00:08:37] Er fährt in die Uni.
+[00:08:41] Fährt in die Uni. En este caso es con una bicicleta.
+[00:08:44] Pero fahren puede ser en cualquier medio de transporte que usa ruedas.
+[00:08:50] Y después tenemos el, este, el, creo que es, que aquí les coloco otra vez.
+[00:09:05] Kaan duscht. Kaan duscht, ok. Y el último, aquí les coloco otra vez las opciones.
+[00:09:16] Kaan leant in the Bibliothek. Kaan leant in the Bibliothek. Muy bien.
+[00:09:23] Ok, entonces, ahora ya que sabemos qué es lo que está haciendo, vamos a escuchar cuándo está
+[00:09:33] haciendo todas estas cosas. Ok, entonces ahorita voy a, vamos a escucharlo.
+[00:10:01] ¿Cuánto tiempo?
+[00:10:01] A ver, ya tengo dos minutos.
+[00:10:01] ¿Qué pasa?
+[00:10:02] ¿Qué pasa?
+[00:10:02] ¿Qué pasa?
+[00:10:31] Zwei.
+[00:10:32] Okay. Vamos a ver si el otro tal vez dice algo.
+[00:10:37] Zwei.
+[00:10:55] Ok, vamos a escuchar.
+[00:11:16] Vier.
+[00:11:46] Tal vez es este.
+[00:11:54] Hallo? Hey Kaan, hier ist Tobi. Sag mal, was machst du am Sonntag? Treffen wir uns? Hast du Zeit?
+[00:12:04] Also, warte mal. Am Sonntag, da will ich erst mal lange schlafen.
+[00:12:11] Okay. Dann vielleicht so um zwölf? Nee, am Sonntagmittag esse ich immer mit meiner Familie. Und dann spiele ich mit ein paar Freunden im Park Fußball.
+[00:12:23] Und am Nachmittag? Um drei treffe ich Felix und Sarah im Café Centro.
+[00:12:29] Gut. Dann vielleicht um vier? Also, da gehe ich mit Marie spazieren. Und
+[00:12:35] danach gehen wir noch ins Kino. Hoffentlich. Aha. Ja, schade. Dann vielleicht nächstes
+[00:12:42] Wochenende. Ja, tut mir leid. Wir telefonieren, ja?
+[00:12:47] ¿Ya? Ok, also, bis dann.
+[00:12:53] Ok, ¿entendimos la conversación?
+[00:12:59] ¿Un poco? Ok, vamos a escuchar otra vez. Están hablando sobre... quieren... vamos a escuchar. Después vamos a discutir la...
+[00:13:16] Hallo? Hey Kaan, hier ist Tobi. Sag mal, was machst du am Sonntag? Treffen wir uns? Hast du Zeit?
+[00:13:26] Also, warte mal. Am Sonntag, da will ich erst mal lange schlafen.
+[00:13:33] Okay, dann vielleicht so um zwölf? Nee, am Sonntagmittag esse ich immer mit meiner Familie und dann spiele ich mit ein paar Freunden im Park Fußball.
+[00:13:44] Fußball. Und am Nachmittag? Um drei treffe ich Felix und Sarah im Café Centro.
+[00:13:51] Gut. Dann vielleicht um vier? Also, da gehe ich mit Marie spazieren. Und danach
+[00:13:57] gehen wir noch ins Kino. Hoffentlich. Aha. Ja, schade. Dann vielleicht nächstes
+[00:14:04] Wochenende. Ja, tut mir leid. Wir telefonieren, ja?
+[00:14:08] ¿Sí?
+[00:14:09] Ok.
+[00:14:10] Hasta luego.
+[00:14:12] Ok.
+[00:14:13] Entonces, se van a encontrar am Sonntag o cuándo?
+[00:14:20] El otro fin de, el next Wochenende.
+[00:14:27] ¿Qué significa el next Wochenende?
+[00:14:30] El siguiente fin de semana.
+[00:14:32] El siguiente fin de semana.
+[00:14:35] Ok.
+[00:14:36] Ok, ok, entonces, am Sonntag, ya vamos a escuchar otra vez esta conversación, ok, pero estas son algunas actividades y vamos a decir cuáles son las que él va a hacer am Sonntag, ok?
+[00:14:57] Zeitung lesen es leer el periódico, ok?
+[00:15:01] Freunde treffen, encontrarse con amigos, mit der Familie, zu Mittag essen, almorzar con la familia, lernen, aprender, in den Supermarkt gehen, ir al supermercado, Oma besuchen, visitar a la abuela, lange schlafen, dormir bastante tiempo, pizza essen, comer pizza, ins Kino gehen,
+[00:15:31] Ir al cine, am Computer arbeiten, trabajar en la computadora, Marie treffen, encontrarse con Marie, y Fußball spielen, jugar fútbol.
+[00:15:47] ¿Ok? Entonces lo que vamos a hacer es, vamos a escuchar otra vez la conversación y vamos a ver cuáles de estos tres son los que él va a hacer am Sonntag.
+[00:16:05] [audio del libro] Hallo? Hey, Kaan, hier ist Tobi. Sag mal, was machst
+[00:16:14] [audio del libro] du am Sonntag? Treffen wir uns? Hast du Zeit? Also, warte mal. Am Sonntag, da will ich erst
+[00:16:23] [audio del libro] mal lange schlafen. Okay, dann vielleicht so um zwölf?
+[00:16:28] [audio del libro] Nee. Am Sonntagmittag esse ich immer mit meiner Familie. Und dann spiele ich mit ein paar
+[00:16:35] [audio del libro] Freunden im Park Fußball. Und am Nachmittag?
+[00:16:38] [audio del libro] Um drei treffe ich Felix und Sarah im Café Centro.
+[00:16:43] [audio del libro] Gut. Dann vielleicht um vier? Also, da gehe ich mit Marie spazieren. Und
+[00:16:49] [audio del libro] danach gehen wir noch ins Kino. Hoffentlich. Aha. Ja, schade. Dann vielleicht
+[00:16:56] [audio del libro] nächstes Wochenende. Ja, tut mir leid. Wir telefonieren, ja?
+[00:17:02] [audio del libro] Okay, also bis dann. Okay, entonces …
+[00:17:11] ¿Cuáles de estos va a ser am Sonntag?
+[00:17:16] Lange schlafen, schlafen.
+[00:17:18] Primero, lange schlafen, después?
+[00:17:21] Ins Kino gehen, creo.
+[00:17:23] Ins Kino gehen, sí, más tarde, ok.
+[00:17:26] Mit der Familie zu Mittag essen.
+[00:17:29] Aha, mit der Familie zu Mittag essen.
+[00:17:32] Marie treffen.
+[00:17:35] Marie treffen, ok.
+[00:17:40] Fußball spielen.
+[00:17:41] Fußball spielen.
+[00:17:44] Muy bien.
+[00:17:45] Muy bien. ¿Tenemos alguna pregunta con esto? ¿No? Ok, muy bien.
+[00:17:56] Entonces, vamos a hacer oraciones, ¿ok? ¿Cómo vamos a hacer oraciones? Las vamos a hacer así, ¿ok?
+[00:18:07] Cuando usamos, por ejemplo, normalmente decimos Kaan schläft lange am Sonntag, Kaan duerme hasta tarde el domingo, pero cuando comenzamos con el adverbio de tiempo, como cuándo va a pasar esta acción, entonces tenemos que hacer la estructura de la oración diferente, en lugar de sujeto
+[00:18:37] Verbo en el segundo lugar y el resto de la oración va primero el adverbio de tiempo,
+[00:18:46] después el verbo, después el sujeto y después el resto de la oración, ¿ok?
+[00:18:55] Por ejemplo, am Sonntag schläft Kaan lange, ¿ok?
+[00:19:03] ¿Cómo haríamos el otro?
+[00:19:05] Otro, por ejemplo. Am Sonntag spielt Kaan Fussball.
+[00:19:15] ¿Entienden?
+[00:19:18] Entonces, con las que selección... creo que así los ven todos.
+[00:19:28] Ustedes dijeron, o las que escuchamos, que él va a ser el domingo.
+[00:19:35] Entonces vamos a hacer oraciones, ¿ok? Todas van a comenzar con Am Sonntag, el domingo.
+[00:19:45] Pregunta, esto es para cualquier tiempo. Siempre se va a empezar como am son am son tag o puede ser. Ajá. Am fiel o o o. Sí, puede ser cualquiera. Normalmente una oración comienza con un sujeto, ¿no? Sujeto, verbo, y el objeto. Pero cuando usted comienza con un adverbio de tiempo o con cualquier otra cosa que no
+[00:20:15] Entonces, hay que cambiar el verbo, iría directamente después de eso que va al comienzo, que puede ser, en este caso, es un adverbio de tiempo para decir el día, puede ser la hora, puede ser el mes, después va directamente el verbo, ¿ok? No iría el sujeto. Después va el sujeto después del verbo y después el resto.
+[00:20:39] Miss, ¿nos podría hacer algún ejemplo, por favor?
+[00:20:43] Ok, sí.
+[00:20:50] Ok, entonces lo voy a escribir aquí. Podemos decir, en este caso como estamos usando el
+[00:20:58] don Am Sonntag, porque eso es cuando Kaan va a hacer estas cosas. Am Sonntag.
+[00:21:05] Voy a usar uno que él no va a hacer, ok, por ejemplo este. Si en caso que él va a leer el
+[00:21:13] Entonces, de estas dos palabras tengo que identificar primero cuál es el verbo.
+[00:21:18] ¿Es Zeitung un verbo? No.
+[00:21:21] ¿Es lesen un verbo? Sí. Lesen es un verbo y Zeitung es el que se va a leer, ¿no?
+[00:21:28] Entonces, am Sonntag liest...
+[00:21:39] Kaan die Zeitung, o Zeitung.
+[00:21:48] Ok? Entonces, am Sonntag liest Kaan Zeitung.
+[00:21:54] Ok? O por ejemplo aquí, am Morgen duscht Kaan...
+[00:21:59] Ok?
+[00:22:01] Eh, profe?
+[00:22:03] Diga.
+[00:22:05] Esa regla de gramática, ¿en qué casos deja de ser válida? ¿O en qué casos en
+[00:22:11] croaciones podría cambiar? ¿O siempre va a ser así en alemán?
+[00:22:17] No, ok. Normalmente nosotros escribimos cuando hacemos una oración, por ejemplo, voy a hacer
+[00:22:25] ¿Cómo se hace esta oración? La forma como sujeto, verbo y objeto, ¿no? Entonces, el sujeto o quien está haciendo la acción en este caso es Kaan, ¿ok?
+[00:22:37] Kaan, esta misma oración la voy a hacer aquí, pero en la forma como normalmente lo hacemos.
+[00:22:43] List. Am Sonntag. Zeitung.
+[00:22:56] Así es normalmente esta oración.
+[00:22:59] Kaan lee el domingo el periódico.
+[00:23:04] Aquí tenemos el sujeto, este es el verbo y este es el resto de la oración.
+[00:23:13] Tenemos, por ejemplo, el adverbio de tiempo y qué es lo que se está leyendo.
+[00:23:19] En este caso, siempre sigue el orden porque esta es una oración, no es una pregunta,
+[00:23:25] entonces sujeto, verbo y el resto en este caso es un adverbio de tiempo y el objeto, ¿no?
+[00:23:34] Pero si usted quiere colocar, si usted comienza la oración con cualquier cosa,
+[00:23:40] Y esto no solamente es un adverbio de tiempo. Usted comienza la oración con cualquier cosa que no sea el sujeto, entonces usted tiene que colocar el verbo después de eso que colocó primero. En este caso es el adverbio de tiempo.
+[00:24:04] Si usted aquí coloca un, por ejemplo, estas palabras para conectar, si usted coloca cualquier otra cosa que no es un sujeto, después de lo que coloca aquí, va el verbo, y después el sujeto, ¿ok? Y después el objeto.
+[00:24:26] Objeto.
+[00:24:30] De las dos formas está diciendo la misma información, solamente que la regla es,
+[00:24:35] este es como normalmente se hace una oración, pero también si se comienza con otra cosa
+[00:24:42] que no sea el sujeto, entonces estos dos cambian de lugar. Esa es la única diferencia. Este
+[00:24:47] Este cambia con este. Lo voy a dibujar. Entonces, este cambia de lugar, ¿ok? Normalmente el sujeto va primero, pero como comenzamos con algo que no es el sujeto, entonces cambiamos de lugar.
+[00:25:07] Este aquí va al verbo y el sujeto va después, ¿ok? Simplemente se cambia. ¿Entienden?
+[00:25:22] Ok, aquí como podemos ver, sujeto primero, después verbo, aquí verbo, después sujeto. Ok, entonces, así vamos a hacer oraciones. Ah, ok, las voy a dejar un momento para que ustedes puedan hacer sus oraciones.
+[00:25:42] Entonces, ahora lo que ustedes van a hacer es van a hacer las oraciones con las cosas que escuchamos que va a hacer Kaan.
+[00:25:52] Por ejemplo, él dijo, Freunde treffen, mit der Familie zu Mittag essen, lange schlafen, Marie treffen, Fußball spielen, ins Kino gehen.
+[00:26:06] Bien. Con eso, vamos a hacer las oraciones así, con Am Sonntag.
+[00:26:16] Maestra, una pregunta con respecto a eso de las oraciones.
+[00:26:22] ¿Está bien esta oración, Am Sonntag besuchen Oma in Berlin?
+[00:26:31] Ah, ok, también esa parte, hay que conjugar, aquí están en infinitivo los verbos, hay que conjugarlos. En este caso es Kaan, tercera persona singular, no se conjugará.
+[00:26:43] Sí, entonces sería beso.
+[00:26:47] Besucht Oma. Besucht Kaan Oma.
+[00:26:58] Agreguen también, porque aquí no están en estas oraciones, pero hay que agregar que quién está haciendo. Kaan, hay que agregar después del verbo, se agrega el nombre de él, Kaan, y después va el objeto.
+[00:27:44] Ok, ¿ya tenemos las oraciones?
+[00:27:58] Puedo empezar para ver si están buenas.
+[00:28:01] ¿Perdón?
+[00:28:02] Puedo empezar para ver si las mías están buenas.
+[00:28:05] Ok.
+[00:28:06] Ok, la primera que tengo aquí es Am Sonntag schlaft Kaan lange.
+[00:28:12] ¿Sí?
+[00:28:13] ¿Tengo que seguir o vamos a hacer una cada uno?
+[00:28:18] Eh...
+[00:28:21] Vamos a ver, ¿quién quiere hacer la otra?
+[00:28:26] Yo.
+[00:28:27] Ajá.
+[00:28:27] Am Sonntag gehen, Kaan ins Kino.
+[00:28:32] Geht, Kaan ins Kino.
+[00:28:35] Geht.
+[00:28:38] G-E-H-T. Muy bien.
+[00:28:42] ¿Quién quiere hacer la siguiente?
+[00:28:44] Yo.
+[00:28:45] Am Sonntag is Kaan zu Mittag, mit der Familie.
+[00:28:58] ¿Est Kaan Mittag?
+[00:29:01] Aquí en este caso le quitamos el SU, porque vamos a comenzar con Ist Kaan Mittag mit der Familie, entonces SU estaría como extra.
+[00:29:25] ¿Quién dijo? No, no veo los cuadros. Un momento, voy a la otra. Dije yo, pero a Ángel, creo. No. OK. OK, entonces, uno Ángel y otro Sebastián.
+[00:29:42] Am Sonntag spielt Kaan Fussball.
+[00:29:47] Ajá, muy bien.
+[00:29:52] ¿Y tenemos otro? Sí, tenemos otro.
+[00:29:59] No sé si está bien. Am Sonntag trifft Kaan Marie.
+[00:30:05] Exacto, está bien.
+[00:30:08] Grofe, am Sonntag schlafen kaan lange.
+[00:30:14] Schleft kaan lange. Ajá, muy bien.
+[00:30:18] Ok, creo que ya dijimos todos, ¿no? Todas las oraciones. Falta una.
+[00:30:24] Am Sonntag geht kaan ins Kino.
+[00:30:28] Ajá, geht kaan ins Kino. Muy bien.
+[00:30:31] Am Sonntag spielt kaan futball.
+[00:30:34] Fußball.
+[00:30:35] Fußball, muy bien, muy bien. Ok, perfecto.
+[00:30:40] Maestra, ¿puede decir esta de mit der Familie zu Mittag essen? No sé cómo queda esa.
+[00:30:48] Sí, esa, ok, ahorita voy a explicar esta porque esta hay que quitar el zu, ok. Aquí dice mit der Familie zu Mittag essen, con la familia para comer almuerzo, ok, para almorzar.
+[00:31:05] Entonces, su es como imagine que es para, ¿no? Pero en este caso, cuando decimos am Sonntag, entonces, de todo esto tenemos que buscar cuál es el verbo. El verbo es essen, ¿no? Entonces, la conjugación sería ist, I-S-S-T.
+[00:31:25] Entonces, am Sonntag ist Kaan Mittag, porque ¿qué está comiendo? Mittag, almuerzo, ¿con quién?
+[00:31:35] Mit der Familie. Entonces, este para ya no necesita ir, porque es como que decimos en español, el
+[00:31:43] domingo va, come Kaan almuerzo con la familia, no necesita el para. ¿Entienden en español? Entonces,
+[00:31:55] Hay que quitarlo porque está extra. Cuando está así, sí tiene sentido, pero ya con la oración, ya no, ya no, ya no lo necesitamos, ¿ok?
+[00:32:08] Gracias. Ok, ok. Ahora lo que vamos a hacer es, vamos a aprender a conectar todas esas oraciones
+[00:32:16] Es para hacer una frase, ¿ok? Entonces, ahora vamos a comenzar con, por ejemplo, am Morgen, en la mañana.
+[00:32:28] ¿Qué hace el primero? Am Morgen schläft...
+[00:32:33] ¿Qué momento? No puedo ver, aquí, un momento, voy a quitar esto, ok.
+[00:32:40] Am Morgen schläft Kaan, ¿ok?
+[00:32:45] Schliff, Kaan, lange, ok? Hacemos esta oración como normalmente la hacemos, solo que en lugar de am Sonntag es am Morgen, en la mañana, porque ya es como que vamos más específico de qué es en ese domingo, qué va a hacer. Entonces, en la mañana va a duerme hasta tarde, ok? Entonces, dann, que significa después,
+[00:33:11] Después, aquí está como ejemplo, frühstückt er, pero en el caso del audio era...
+[00:33:23] Se bañaba. Kaan se levanta, se baña y luego desayuna.
+[00:33:33] Pero era también, ok, dann duscht er und frühstückt, puede ser, no?
+[00:33:51] Entonces ahora, en lugar de Kaan, Kaan solo lo usamos en la primera oración.
+[00:33:58] Ya, después de esa primera oración, lo que sigue, ya no tenemos que usar Kaan, ahora usamos er, ¿ok? Para no repetir Kaan, Kaan, Kaan. Ya es el, porque ya sabemos el que estamos hablando de Kaan, ¿ok? Entonces, esa sería, am Morgen schläft Kaan lange, dann duscht er und frühstückt.
+[00:34:24] Entonces también podemos después decir Danach. Dan o Danach significa lo mismo.
+[00:34:36] ¿Qué hacía después? ¿Alguien recuerda? Creo que, creo que, no, Marie no se encuentra con Marie. No,
+[00:34:43] creo que después almorzaba, ¿no? Fue en bici y llegaba a la biblioteca.
+[00:34:51] Ok, entonces, Dan, aquí como ya usamos Dan, el otro podemos usar Danach. Danach isst er Mittag mit der Familie und geht ins Kino.
+[00:35:17] No, antes era, trifft Marie und geht ins Kino. Ok, sería así.
+[00:35:26] Entonces vamos a intentar hacer esto en una frase.
+[00:35:48] Maestra, ¿cómo así? En un párrafo, ¿no?
+[00:35:52] Sí, en un párrafo. Entonces vamos a usar Dan o Danach, que igual significa después.
+[00:36:08] Dan o Danach.
+[00:36:39] Hay que hacer ahora las oraciones que usted hizo individualmente, vamos a hacerlas en
+[00:36:46] Entonces ahora en lugar de comenzar con am Sonntag, vamos a comenzar con am Morgen, porque lo primero que hace en la mañana es am Morgen schläft Kaan lange, él duerme hasta tarde.
+[00:37:00] Dann, después, qué hace, según el audio que escuchamos.
+[00:37:06] ¿Qué hacemos? Pero el lugar ya no va a estar colocando Kaan, entonces, del lugar donde tiene Kaan en las oraciones, lo va a sustituir por Ea, por El, porque ya sabemos, cuando decimos El, de quién estamos hablando, ¿ok?
+[00:37:24] Entonces después, si quiere comenzar otra oración, Danach, puede usar Danach, para no usar Dan otra vez, Danach, después, ¿qué hace?
+[00:37:36] Vamos a escuchar el audio otra vez solamente para recordar qué cosas hacía.
+[00:38:07] ¿Has du Zeit? Also, warte mal. Am Sonntag, da will ich erst mal lange schlafen.
+[00:38:15] Okay. Dann vielleicht so um zwölf? Nee, am Sonntagmittag esse ich immer mit meiner
+[00:38:22] Familie und dann spiele ich mit ein paar Freunden im Park Fußball.
+[00:38:27] Und am Nachmittag? Um drei treffe ich Felix und Sarah im Café
+[00:38:28] [audio del libro] Und am Nachmittag?
+[00:38:30] [audio del libro] Um drei treffe ich Felix und Sarah im Café Centro.
+[00:38:34] [audio del libro] Gut. Dann vielleicht um vier?
+[00:38:37] [audio del libro] Also, da gehe ich mit Marie spazieren. Und danach gehen wir noch ins Kino. Hoffentlich.
+[00:38:42] [audio del libro] Aha. Ja, schade. Dann vielleicht nächstes Wochenende.
+[00:38:48] [audio del libro] Ja, tut mir leid. Wir telefonieren, ja?
+[00:38:52] [audio del libro] Okay. Also bis dann.
+[00:39:01] Ok. Terminamos entonces con el párrafo.
+[00:39:19] Después de comer con su familia él juega fútbol, ¿verdad? Sí. Y luego va al cine. Antes del cine se encuentra con amigos y
+[00:39:36] ¿Cuándo va el cine?
+[00:39:37] Ah, ok.
+[00:40:30] Ok, terminamos.
+[00:40:59] Ya terminé mi solo, no sé si lo escribí correcto.
+[00:41:03] Ok, ¿qué escribió?
+[00:41:04] Ok. Am morgen lange schlafen Kaan, dann esse mit den, esse mit der Familie Mittag, dann spielt er Fußball, dann trifft Freunde und geht ins Kino, como se dice, con Marie?
+[00:41:26] Ok, solo el primero es, schläft Kaan lange.
+[00:42:03] Ok, terminamos. ¿Alguien más quiere leer?
+[00:42:08] Yo tengo, quiero probar qué tal.
+[00:42:11] Am Sonntag schläft Kaan lange, dann isst er mit der Familie am Mittag, danach spielt er Fußball, danach treffen er mit Felix, no me acuerdo, danach treffen er mit Marie und gehen ins Kino.
+[00:42:42] Si, trifft es el punto. Ah, trifft.
+[00:42:47] Trifft. El resto está bien. Ok.
+[00:42:51] Ok, ¿alguien más? Yo.
+[00:42:53] Ok.
+[00:42:54] Am Morgen er schlaft lange, danach is Mittag mit der Familie, danach spielt Fußball, danach trifft Freunde, danach trifft Marie und geht ins Kino.
+[00:43:16] La primera oración, ¿cuál era, por favor, el comienzo?
+[00:43:25] Ajá, am Morgen ist, no, perdón, am Morgen schläft Kaan lange.
+[00:43:33] Disculpe, repita, maestra, por favor.
+[00:43:36] Sí, am Morgen schläft, aquí lo voy a escribir, la conjugación de schlafen, tercera persona es schläft.
+[00:43:45] Ajá.
+[00:43:49] Schleift, Kaan, lange.
+[00:43:53] Ok, listo, gracias.
+[00:43:56] Schleift. Al comienzo sí es necesario decir el nombre porque no sabemos sobre quién se habla.
+[00:44:02] Ya después podemos comenzar a decir el, porque ya sabemos que es sobre Kaan que estamos hablando,
+[00:44:08] pero al comienzo no sabemos, entonces sí lo mencionamos. Ok, ¿tenemos alguna pregunta?
+[00:44:15] ¿No? Muy bien.
+[00:44:32] Entonces, vamos a continuar.
+[00:44:41] Ok, entonces esto ya lo hicimos.
+[00:44:46] Ok, ahora quiero saber sobre el día de ustedes. Ok, entonces aquí está por ejemplo un ejemplo.
+[00:44:56] Morgens. Ok, ¿cuál es la diferencia de am Morgen y morgens? Los dos pasan durante la mañana pero
+[00:45:06] la diferencia es que am Morgen puede ser algo que pasa una vez o una vez cada semana o no es
+[00:45:16] Morgens significa que esto siempre pasa en las mañanas, que todas las mañanas pasa esto o se hace esto. Esa es la diferencia.
+[00:45:29] Entonces, morgens trinke ich einen Kaffee. En las mañanas tomo un café. Und esse Müsli como cereal, mit Obst, con frutas.
+[00:45:42] Dann gehe ich ins Büro, después me voy a la oficina. Entonces, ahora ustedes van a hacer algo similar a esto con cosas que ustedes hacen en la mañana, por lo menos unas cuatro cosas.
+[00:47:52] Puede ser un día de la semana o pueden seleccionar un día en el fin de semana. Ustedes deciden.
+[00:48:07] Mi español en español sería como decir abends, ¿verdad?
+[00:48:13] Abends, sí. Que pasa todas las noches y abends.
+[00:48:17] Ok.
+[00:49:05] ¿Cómo se dice yo ordené un escritorio? Más o menos. Como de limpiar.
+[00:49:15] Eso es Aufräumen, pero ese tipo de verbo es un verbo separable, entonces eso va a ser un poco difícil para usted usarlo ahorita.
+[00:49:26] Porque no se usa igual como un verbo normal.
+[00:49:34] Puede usar limpiar. Porque ordenar sí es un verbo separable, entonces ahorita no lo podemos usar.
+[00:49:44] Pero limpiar sí es un verbo normal. Entonces puede usar putzen. Ese es el infinitivo.
+[00:49:55] Hay que conjugarlo.
+[00:50:06] Se escribe así. O lo voy a escribir en el chat mejor.
+[00:51:03] ¿Puedes decir, comí? ¿Cómo digo?
+[00:51:11] Essen es comer, pero ese no es regular.
+[00:51:19] La doctoría S, así como...
+[00:51:27] Así, lo escribí en el chat.
+[00:52:00] ¿Terminó alguien?
+[00:52:01] Sí, tengo uno que no estoy seguro, pero es muy seguro.
+[00:52:06] Am morgens esse ich drei Ei und Joghurt. Am morgens esse ich drei Ei und Joghurt.
+[00:52:14] Dann dusche ich mit Heißwasser oder Heißdusche. ¿Dusche ich mit Heißwasser oder Heißdusche?
+[00:52:21] ¿Dea mit Heißes Wasser? ¿Dea mit Heißes Wasser?
+[00:52:25] Danach anrufen, e-mails, pero no sé si anrufen es solo para llamar. Danach anrufen, e-mails, pero no sé si anrufen es solo para llamar.
+[00:52:36] Entonces los verbos separables no se usan igual como un verbo normal.
+[00:52:41] Entonces ahorita vamos a intentar usar verbos normales.
+[00:52:43] Ok.
+[00:52:44] En un poco vamos a aprender cómo se usan los separables,
+[00:52:48] pero ahorita es más fácil con normales.
+[00:52:51] Y...
+[00:52:54] ¿Puede leer otra vez la primera oración?
+[00:52:56] La primera.
+[00:52:58] ¿Sí?
+[00:53:00] Morgens esse ich drei ein und Jürgen.
+[00:53:05] Ayah es uno, como dice tres, ayah, e-i-e-r, ayah.
+[00:53:22] Und danach arbeite ich im Computer.
+[00:53:27] Ajá, muy bien, sí, está muy bien.
+[00:53:34] Ajá. ¿Sí?
+[00:53:38] Voy a.
+[00:53:40] Ajá.
+[00:53:41] Morgén, für nachts, rösten und trinke ich eine Kaffee.
+[00:53:49] Dann, abends, spiele Fußball mit meiner Tochter.
+[00:53:54] Danach schlafe ich neun Uhr.
+[00:54:03] El comienzo no lo entendí.
+[00:54:07] Morgens höre nachrichten.
+[00:54:11] Ah, höre ich nachrichten, ok.
+[00:54:14] Höre ich nachrichten. Yo escucho noticias.
+[00:54:20] Le faltó el sujeto.
+[00:54:21] El ich, quien está escuchando.
+[00:54:24] Ok, escucho las noticias.
+[00:54:27] Y bebo un café.
+[00:54:30] Y luego juego al fútbol con mi tía.
+[00:54:37] Sí.
+[00:54:42] Después duermo a las nueve.
+[00:54:46] Ok, duermo a las nueve.
+[00:54:50] Ok. También aquí, por ejemplo, cuando comenzamos morgens, voy a usar este ejemplo, morgens trinke ich einen Kaffee. Y después tenemos und, no hay que colocar ich otra vez. Ok, entonces, porque und ya sabemos que ich es la que está haciendo la acción. Ajá, pero el resto está perfecto. Solo es que hay que, sí. Ok. Ok, ok.
+[00:55:20] Morgens riste ich meine Kleidung, nehme ein Bad, trinke eine Kaffee und Frühstück, dann gehe ich ins Büro.
+[00:55:32] Sí, muy bien, muy bien.
+[00:55:36] Yo no puse como mi día, puse más que todo como mi rutina de la semana, como todos los días.
+[00:55:44] Morgens gehe ich ins Fitnessstudio, danach gehe ich ins Krankenhaus, dann am Nachmittag gehe ich zur Universität und am Abend komme ich nach Hause.
+[00:55:58] Muy bien, excelente.
+[00:56:03] Perfecto.
+[00:56:04] Profesor, pues yo, morgens trinke ich eine Kaffee, dann liest ich eine Buch, dann gehe in
+[00:56:17] der Fitnessstudio, dann essen ich abends.
+[00:56:21] Muy bien.
+[00:56:22] Sí, está perfecto.
+[00:56:30] Miss, tengo una consulta. ¿Cómo se dice mascota?
+[00:56:34] Haustier. H-a-u-s-t-i-e-r.
+[00:56:57] No estoy segura si voy a pronunciarlo bien, ¿verdad? Pero, Ann Morgan, Spiegelen, Ischmid, Mayne. ¿Cómo me dijo que se pronunciaba mascota? Haustia.
+[00:57:09] Haustia. Ya lo voy a escribir. Lo voy a escribir en el chat.
+[00:57:19] Haustia.
+[00:57:37] Muy bien. ¿Alguien más?
+[00:57:44] Sí.
+[00:57:47] Bueno.
+[00:57:48] Am morgen dusche ich den trinke Kaffir und esse Joghurt mit Obst.
+[00:57:55] Danach gehe ich auf die Universität und essen ich mit meiner Frau.
+[00:58:04] Ok. Solo sería in die Universität.
+[00:58:10] Auf, es cuando usted va a un lugar que usted está sobre, por ejemplo, una cancha de fútbol, que usted va auf, o un lugar de juegos, que usted camina sobre la grama o el lugar, por ejemplo. In es cuando usted entra a un lugar. Entonces, en ese caso sería in.
+[00:59:12] ¿Alguien más?
+[00:59:15] Yo mismo.
+[00:59:19] ¿Avends ist es eil? Ein klinke Kaffee. Dann ist es vier.
+[00:59:29] Perdón, ¿cuál es esa oración?
+[00:59:32] Abends ich esse Ei und trinke Kaffee. Dann ich sehe einen Film.
+[00:59:42] Ah, dann sehe ich einen Film, oder dann sehe ich einen Film.
+[00:59:48] Si usa dann, en ese caso, se kehrt el ich otra vez, porque se comienza algo nuevo.
+[00:59:57] Y sigue la oración, dann, aquí, por ejemplo, comienza algo nuevo, entonces, sí, otra vez, quién está haciendo la acción, ¿ok? ¿Tenemos alguna pregunta con esto?
+[01:00:09] O sea, quedaría como, dann sehe ich ein Film.
+[01:00:15] Dann sehe ich ein Film, sí.
+[01:00:20] Blasemisch. De nada.
+[01:00:24] O qué?
+[01:00:38] Vamos a continuar.
+[01:00:44] Tenemos, por ejemplo, Montag, Dienstag, Mittwoch, Mein Tag. Machen Sie fünf Fotos su einen Tag und schreiben Sie zu jedem Foto einen Satz.
+[01:00:56] Ok. Bueno, esto, esto no lo vamos a hacer hoy.
+[01:01:09] Esto no lo vamos a hacer hoy. Ya les voy a decir cuándo vamos a hacer esta parte, ¿ok?
+[01:01:18] Entonces vamos a continuar.
+[01:01:26] ¿Tenemos preguntas hasta el momento?
+[01:01:31] ¿No?
+[01:01:37] Ok.
+[01:02:00] Un momento, por favor.
+[01:03:06] Ok, entonces estoy viendo que ya está el curso en la plataforma.
+[01:03:27] ¿Pueden por favor intentar entrar a la plataforma?
+[01:03:35] ¿Con el usuario y en la contraseña anterior?
+[01:03:47] Pregunta, ¿cómo, dónde solicito eso que me integre?
+[01:03:53] Sí, yo voy a solicitarlo y se lo vamos a enviar.
+[01:04:00] Ok, danke.
+[01:04:03] Yo sí puedo entrar, pero con las tareas es el problema, porque cuando uno envía las tareas, o cuando está apartado de tareas, no sale para enviarla.
+[01:04:17] Vamos a revisar eso.
+[01:04:21] ¿Cómo es que se llama este otro? Porque yo me metí a la aplicación y me sale el mismo anterior, el módulo anterior, el A1.
+[01:04:29] ¿Cómo el anterior?
+[01:04:37] Ustedes, ahorita les voy a mostrar.
+[01:05:03] Un momento. Ustedes entran al curso. Obviamente ustedes lo ven diferente, pero ustedes entran al curso y tienen que ver en donde tienen que ver primero que está en el periodo de cuatro del dos mil veintiséis, ¿OK? Después ustedes tienen que ver que sea el curso alemán a dos
+[01:05:30] Lunes. Esto lo ven aquí donde está cursos. Si usted tiene otros cursos, seleccione el que es a dos, a uno punto dos, lunes. ¿OK? Y ahí, ahorita no está nada, pero aquí es donde ustedes encuentran las, los, el contenido y las tareas. ¿OK?
+[01:06:00] Intenten, si ven algo en esa parte.
+[01:06:04] Yo estoy intentando con las credenciales anteriores, pero no me permite entrar.
+[01:06:10] ¿Qué mensaje reciben?
+[01:06:13] No, ninguno. Dicen que estas credenciales no coinciden con nuestros registros.
+[01:06:21] ¿Cómo es que hay que ingresar a eso? No entendí yo.
+[01:06:25] La plataforma es con el mismo usuario y contraseña de la clase del módulo anterior. Nayeli, disculpe.
+[01:06:35] Hola, Miss. Son dos cosas. Una, tengo el mismo problema que tiene Ani, que me dice la plataforma
+[01:06:43] que no encuentra las credenciales registradas. Y lo otro es que entré tarde porque yo no pude
+[01:06:53] Pero hasta ahorita me doy cuenta de que cambiaron el horario del jueves a lunes. Entonces, como no se notificó por el grupo, y yo no entré a la clase pasada, no, no sabía. Sí, sí. Si escriben en el grupo estudiantes, es importante también escribir sus nombres, porque yo, si ustedes no tienen en el perfil de WhatsApp de ustedes su nombre, no, solo veo, por ejemplo, una línea, un número de teléfono, y el mensaje
+[01:07:23] Entonces, no sé realmente quién me está escribiendo, pero sí, el cambio se notificó durante la clase anterior, ¿no?
+[01:07:34] ¿Santiago tiene una pregunta?
+[01:07:38] No, solo para decir que tengo el mismo problema con la plataforma de las credenciales y eso.
+[01:07:45] Pero el módulo pasado, ¿usted sí podía entrar?
+[01:07:47] ¿Puede entrar?
+[01:07:49] Sí, el módulo pasado sí podía entrar y subía tareas también.
+[01:07:53] ¿Y ese mismo usuario y contraseña está usando ahorita?
+[01:07:58] Sí, cabal, ese mismo estoy usando.
+[01:08:03] Ok, vamos a ver.
+[01:08:05] Yo presento ese problema.
+[01:08:09] Ok, no sé, entonces no puedo entrar, solo encuentro el de...
+[01:08:14] Ah, ok. Entonces ustedes, la mayoría, veo que solamente entran, que sí los deja entrar, pero que no ven el curso de ahorita, que solamente ven, por ejemplo, el curso anterior, el A1.1.
+[01:08:33] Yo no entro, no entro a nada.
+[01:08:39] No me deja ingresar. No me deja ingresar con el usuario ni la contraseña anterior. O sea, no entro a la, no entro a la plataforma. Ajá. Y alguien de ustedes que sí pudo entrar, ¿puede ver a uno punto dos o todos ven a uno punto uno de los que sí pueden entrar? Yo pude entrar y me aparecían a uno punto uno, pero hice lo que usted dijo de cambiar a la flechita y
+[01:09:06] Yo aparezco en el A1.2, normal.
+[01:09:09] Sí, es que tienen que ver también que están ahorita en el periodo cuatro, porque ese es el periodo tres.
+[01:09:16] Entonces, asegúrense que están en periodo cuatro y después se van a los cursos que diga A1.2.
+[01:09:31] A mí no me sale nada de periodos, nada de eso, solo me sale el A1.1.
+[01:09:37] Y a mí solo el A1.1 me sale.
+[01:09:41] Al menos en su lugar así me sale a mí.
+[01:09:44] Yo le dije ahí donde, como dijo Lauren, en la flechita y ahí sí me salió a mí el A1.2.
+[01:09:54] ¿Entonces algunos de ustedes ya ven el A1.2? Sí. No, ni ando en la fecha mensal.
+[01:10:03] Ok, Sebastian puede enviarme, pero en mensaje privado, aquí en Zoom, su usuario y contraseña,
+[01:10:12] pero mensaje privado, no lo va a enviar público. Sí, está bien.
+[01:10:15] Muy bien.
+[01:10:16] Voy a probar entrar y ver qué ve usted.
+[01:10:25] Ok, yo sé que algunas personas no tienen usuario todavía, entonces eso lo voy a, lo voy a escribir para que les envíen el usuario de, de, de la plataforma.
+[01:10:43] Danke.
+[01:10:44] Bitte schön.
+[01:10:47] Maestra, ya pude entrar, pero no sale nada. No hay nada todavía, verdad?
+[01:10:52] No hay nada de contenido, porque eso lo habilitaron hace poco en la plataforma, este curso, ¿no? En la plataforma. Pero, ¿sí ve el A1.2?
+[01:11:08] Déjeme ver.
+[01:11:09] En donde dice cursos, ¿ve qué dice A1.2?
+[01:11:17] No, voy a buscarlo.
+[01:11:20] Sebastian, envíeme su usuario y contraseña para probar.
+[01:11:29] O si no, Ani, envíeme aquí en el...
+[01:11:34] No, Sebastian, el usuario es el que... son números, arroba sbp.com. No recuerdo cuáles números son.
+[01:11:47] Ya le voy a decir. ¿Usted anteriormente en el módulo pasado en qué grupo estaba? ¿Qué día?
+[01:11:55] Los lunes.
+[01:11:56] Ok, un momento.
+[01:12:13] Ahorita lo busco.
+[01:12:28] Mi estrategia es ingresar a la plataforma por mi computadora y me dice lo que ya les haría a mis otros compañeros de las credenciales.
+[01:12:39] Ok, ahorita vamos a ver. Usted estaba, Christel, el lunes, ¿no? También, el pasado.
+[01:12:44] Pasado. Sí, el lunes. Sebastián Hernández, aquí está.
+[01:12:51] Ok. Que voy a intentar entrar entonces, Sebastián, a su usuario y vamos a ver.
+[01:13:02] Le doy en cerrar sesión, ¿verdad? ¿Logout? Sí.
+[01:13:08] Sí, logout. Ya.
+[01:13:20] Siete minutos.
+[01:13:42] La plataforma se llama Udeki. Yensi, es la misma que usamos el periodo pasado.
+[01:13:58] ¿A qué momento quiero ver?
+[01:14:08] Vamos a entrar.
+[01:14:11] No, esa no es la contraseña, Sebastián.
+[01:14:16] ¿Sabe qué? Yo creo que usted está entrando al usuario que tenía con la maestra anterior.
+[01:14:24] Voy a intentar algo.
+[01:14:34] Es usuario, lo he tenido desde siempre. No han habido, no han mandado otros usuarios que yo me acuerde.
+[01:14:40] Eso sucede también con usted la vez pasada.
+[01:14:44] Sí, que son números, ¿no? ASBP.com.
+[01:14:48] Sí, correcto, correcto. Es usted también con el el pasado pasado. Sí, y cambió la contraseña,
+[01:14:56] entonces. Sí, pero hasta hoy. Ahorita que me lo pide usted. Y es el que me envió ahorita.
+[01:15:06] Correcto. Estoy tratando de entrar con esa contraseña y no puedo.
+[01:15:17] Ok, no es la que, ah, sí es la que me envió. Ok, voy a intentar otra vez. Seguro que está bien, lo escribió bien así. Sí, así es. Y todo minúscula. Todo, todo.
+[01:15:37] Y no, no puedo entrar. Diga. Ahorita que probé entrar a la plataforma en mi PC, sí me dejó, pero el problema es que en teléfono no aparece, solo aparece en computadora.
+[01:15:51] Sí, tal vez. Tal vez puede ser eso que tiene que ser en una computadora. Me imagino que el teléfono también, pero creo que tiene que tener un app.
+[01:16:06] Sí, es que yo tengo la aplicación y el teléfono no me deja ver el curso de ahorita, el A1.2.
+[01:16:14] Ah, ok, ok. Ok, voy a ver entonces eso y. Acabo de probar y es la la que le envié tal cual se le envía así es. Envíeme el el usuario entonces, tal vez lo estoy describiendo mal.
+[01:16:45] Deme chance, no lo encuentro.
+[01:16:50] Ok. Maestra, yo entré, ¿verdad? Ajá.
+[01:16:53] Pero no me reporta la plataforma el nivel en que estoy. En curso sale cero y en nivel nada. Todavía.
+[01:17:06] Pero está en aula virtual, ¿no?
+[01:17:08] ¿No? Sí, en aula virtual y no reporta el curso en el que estoy. El periodo, periodo cuatro, dos mil veintiséis. Nada, nada, solo está ahí vacía, pero no. No hay opción para colocar eso. No, no, no identifica el el. Pero cuando usted presiona, cuando usted presiona, no le da una opción de seleccionar. No, sale en blanco todo, no hay opciones para seleccionar. En
+[01:17:38] Dime aquí en el chat de WhatsApp, perdón, de Zoom, en mensaje privado, su usuario y contraseña.
+[01:17:45] Eso mismo también me pasa a mí.
+[01:17:48] Mire que el usuario, profe, buscando aquí, de lo que me mandaban los correos, es el correo electrónico.
+[01:17:55] Sí, pero entonces ese es el usuario anterior.
+[01:18:00] El usuario que usamos en el módulo pasado conmigo eran números.
+[01:18:04] Números. Era seis números y después un signo de arroba, svp.com. Ese era su usuario. Y la contraseña, usted podía cambiar la contraseña. Creo que usted sí la cambió porque la que le di no funciona ya. Pero usted está intentando entonces entrar o entró al curso con la otra maestra.
+[01:18:31] Sí.
+[01:18:32] Sí, el que tenían anterior. Entonces, por eso no lo está dejando.
+[01:18:39] Ah, bueno, eh, sí, no sé qué es. Sí, entonces, voy a preguntar,
+[01:18:46] pero usted intente si hay algo de olvidé contraseña o algo así para enviárselo a su correo.
+[01:18:54] Ok, voy a intentar. Ya vamos a continuar, estudiante, solo necesito estar segura de
+[01:18:58] ¿Qué está pasando con los usuarios, las personas que sí tienen usuario, pero que no se puede para reportar el problema?
+[01:19:10] Yo también tengo el mismo problema. Yo tengo los usuarios que utilizamos la
+[01:19:14] clase pasada, igual no me dejan entrar. Ok, ahorita veo.
+[01:19:25] Ani, la contraseña, déjeme ver si la escribió, la contraseña, ok, está bien.
+[01:19:58] Ah, ok, ya sé cuál es el problema.
+[01:20:25] Ok, si no lo deja entrar, entonces intente, intenten si no pueden entrar y si tienen contraseña del módulo anterior, intenten escribir el SVP en minúscula.
+[01:20:43] Miss, en teléfono ya pude ingresar, solamente que perdí el acceso al primer curso. Sólo me deja ver el de ahorita.
+[01:20:54] Sí, es porque ya estamos en el otro módulo. Ah, ok, ya veo cuál es el nivel. No encontramos datos para mostrar.
+[01:21:04] Ajá, ya veo el problema en Annie. Ok, voy a reportar esto entonces. Voy a hacer un screenshot y lo voy a reportar. Ok. ¿Y quiénes más tienen el mismo problema que Annie? ¿Que pueden entrar pero no hay nada?
+[01:21:22] Yo, yo, yo, yo.
+[01:21:23] Ángel.
+[01:21:24] Yo también.
+[01:21:25] ¿Y quién más? ¿Quién dijo yo?
+[01:21:27] Sebastian.
+[01:21:29] Sebastián, ok. ¿Alguien más?
+[01:21:34] O sea, de que uno se mete y solo sale la... ¿Cómo es el...?
+[01:21:39] No ve nada, no hay nada.
+[01:21:41] Ah, no, yo...
+[01:21:43] Ani, voy a compartir la pantalla. Aquí solo se ve su nombre, no hay contraseñas ni nada.
+[01:21:50] Está bien, está bien.
+[01:21:51] Y para que vean los compañeros.
+[01:21:55] Ok. Si usted ve así, un momento que se quite esto, ok. Si usted ve así, por ejemplo, que aquí está, tiene que ver que esté en habla virtual, ¿no? Y no hay nada, usted aquí está, nada, nada, entonces, sí. ¿Así lo ven ustedes?
+[01:22:19] Ni me sale, pero el cual es el pasado.
+[01:22:27] ¿Pero con cuál maestro? ¿Conmigo o con la anterior?
+[01:22:30] Con usted.
+[01:22:34] Qué raro. Ok. Ok, entonces voy a reportar el problema y vamos a, yo les voy a avisar cuando el curso uno punto uno. Pero conmigo o con la maestra anterior, Francia?
+[01:22:54] ¿Con usted, Miss? También. Y no, no hay otro que pueda seleccionar, por ejemplo, el otro curso, nada. Ok, bueno, voy a reportar eso. No, le voy a tomar un screenshot para compartírselo. Ok. Envíelo, entonces, por mensaje privado.
+[01:23:27] Ok, voy a reportar el problema y entonces vamos a tener que esperar un poco más para la plataforma hasta que todos ya se solucione el problema. Ok, entonces vamos a que recibí el screenshot, ok.
+[01:23:53] Ok, ¿cómo guardo esto?
+[01:23:58] Aquí está.
+[01:24:02] Ok, entonces vamos a continuar. Voy a reportar el problema entonces y esperamos que esté solucionado.
+[01:24:25] Sí, yo di a ustedes a la 1.1, pero algunos de ustedes ya tenían usuario con la maestra anterior, entonces por eso algunos de ustedes sí, el usuario es su correo electrónico, entonces por eso es que ustedes ven con ese otro curso. Isaac, dígame.
+[01:24:48] Yo pude entrar, pude entrar al uno punto dos. Ajá, ok, está bien. Y y y también hice el cambio de bajarle la de ponerle low minúscula a la SVP y el punto com y así me dejó entrar y copiando el número de la contraseña.
+[01:25:12] Sí, sí, sí. Eso es, si no le funciona con mayúscula, entonces es con minúscula. Porque algunos de ustedes la tienen con mayúscula, otros es con minúscula. Entonces, así tienen que también ver si no los soluciona el problema. Ok, entonces vamos a continuar con la clase y la siguiente clase ya todos van a tener acceso a la plataforma.
+[01:25:41] Ok.
+[01:25:46] Entonces, también los que no estaban en la clase anterior,
+[01:25:49] voy a recordar las reglas de la clase también, comenzando desde este módulo.
+[01:25:56] Necesitamos tener las cámaras encendidas, porque esto cuenta como participación en clase,
+[01:26:02] que usted está aquí en clase con la cámara encendida, porque es el 50% de la nota de cada parcial.
+[01:26:12] ¿Y también por qué cambiaron el horario? Yo pedí el jueves.
+[01:26:19] Sí, pero no había suficiente, el grupo era demasiado pequeño, entonces no había suficientes personas para los demás días, por eso se unió todo a lunes.
+[01:26:32] Ok. Ok.
+[01:26:46] Ok, continuamos entonces.
+[01:27:04] Entonces vamos a ver esto que también ya habíamos aprendido el módulo pasado, pero vamos a aprender un poquito más este módulo, ¿ok?
+[01:27:19] Die Uhrzeit, la hora. Entonces vamos a escuchar las conversaciones para estas imágenes y después vamos a decir qué conversación es para cuál imagen ahorita momento.
+[01:27:55] [audio del libro] 1
+[01:27:57] [audio del libro] Julian, aufstehen!
+[01:28:02] [audio del libro] Aufstehen, Julian!
+[01:28:06] [audio del libro] Oh, aufstehen?
+[01:28:08] [audio del libro] Aufstehen!
+[01:28:10] [audio del libro] Oh nee, wie spät ist es denn?
+[01:28:13] [audio del libro] Halb sieben.
+[01:28:15] [audio del libro] Na gut, ich komme gleich.
+[01:28:18] [audio del libro] Okay, la siguiente. Zwei.
+[01:28:27] [audio del libro] Sag mal, wie spät ist es denn? Wir haben doch um halb vier den Termin mit dem Chef.
+[01:28:33] [audio del libro] Kein Stress. Es ist jetzt erst fünf vor zwei. Wir haben noch genug Zeit.
+[01:28:39] [audio del libro] Ah, okay. Das ist gut.
+[01:28:48] [audio del libro] 3. Wann beginnt denn das Seminar?
+[01:28:55] [audio del libro] Um Viertel nach neun. Wie spät ist es denn jetzt?
+[01:28:59] [audio del libro] Zehn nach neun.
+[01:29:01] [audio del libro] Was? Oh Gott, jetzt aber schnell!
+[01:29:09] [audio del libro] 4. Wo bleibt Moritz nur? Es ist schon zwanzig vor acht.
+[01:29:14] [audio del libro] Ich weiß auch nicht, wo er ist. Wann beginnt denn der Film?
+[01:29:19] [audio del libro] In fünf Minuten. Ach, sieh mal, da kommt er ja.
+[01:29:25] [audio del libro] Entschuldigt bitte, aber … Okay.
+[01:30:01] Entonces, ¿alguien recuerda cómo se llaman las agujas del reloj?
+[01:30:11] ¿No? Recordamos que el grande que nos muestra los minutos se llama Minutenzeige y el pequeño que nos muestra las horas se llama Stundenzeige porque en alemán minutos se llama minuten y horas se dice stunden. ¿OK? Entonces, esto cuando el Minutenzeige está en estos diferentes posiciones, entonces,
+[01:30:41] Leemos el reloj. Por ejemplo, aquí donde está faltan cinco minutos para las siete, ¿no? Entonces es es fünf vor sieben, ¿ok? Si está aquí, cuando este ya esté aquí, va a ser las siete en punto, entonces es es sieben ua, ¿ok? Si
+[01:31:11] Si es unos minutos, por ejemplo, dos minutos, un minuto, entonces no tenemos que decir un minuto, eine Minute, zwei, solamente decimos kurz, ok?
+[01:31:22] Ya casi son las siete, o kurz nach sieben, un poco después de las siete, ok?
+[01:31:31] Cuando está en diez, zehn nach sieben, recordamos que todo este lado es nach,
+[01:31:36] Viertel nach, viertel es cuarto, entonces el tres y el nueve es viertel nach y viertel vor.
+[01:31:44] Y entonces aquí en la mitad es halb, ok?
+[01:31:51] Entonces decimos que falta media hora para la hora que viene, ok?
+[01:31:57] Es halb, si por ejemplo este del Minutenzeig está aquí, es halb sieben.
+[01:32:06] Media hora para las siete. Lo que es confuso es esta parte de aquí, ¿ok? Estos diez minutos que pasan entre las veinticinco y las treinta y cinco. Porque estos no toman como referencia el doce, como lo hace el resto de ellos. Esto comienza con una referencia del seis, ¿ok? Entonces aquí decimos, por ejemplo,
+[01:32:39] Faltan cinco minutos para que sea media hora, para que sea las ocho.
+[01:32:48] O aquí también, fünf nach halb acht, pasaron cinco minutos desde que faltaba media hora para que sea las ocho.
+[01:32:57] Entonces esto, aquí todo es nach, pero aquí se cambia a vor, porque aquí es como referencia el halb, no el doce.
+[01:33:07] Aquí todo esto es vor, excepto aquí que es nach, porque este es para contar desde aquí, ¿ok?
+[01:33:16] Y esto recuerden que se puede ir máximo cinco minutos en cada dirección, pero no se puede ir más.
+[01:33:24] O sea que el máximo es cinco, fünf nach halb acht, o fünf vor halb, en este caso acht estamos usando como un ejemplo,
+[01:33:34] Por ejemplo, pero no se puede más, no puede ser, por ejemplo, aquí en el veinticuatro, veintitrés, y aquí no puede ser en el treinta y seis o treinta y siete, el máximo es treinta y cinco, entre treinta y cinco y veinticinco, solamente se puede cinco minutos en cada dirección, ¿ok? ¿Tenemos alguna pregunta?
+[01:33:59] ¿No?
+[01:34:01] Ok, entonces se pregunta, ¿qué hora es? Wie spät ist es?
+[01:34:08] Entonces, por ejemplo, ahorita yo veo en mi reloj las ocho treinta y seis.
+[01:34:18] ¿Me puede decir alguien en alemán cómo sería eso en este formato?
+[01:34:33] No...
+[01:34:55] Como ya pasamos los treinta y cinco, entonces ya no podemos estar en esto, entonces ya estamos como por aquí es treinta y seis.
+[01:35:06] En ese caso, lo que se hace es, se cuenta de aquí, ya se va haciendo como cuántos minutos hay de aquí hasta aquí, ¿ok?
+[01:35:18] Entonces, treinta y cinco, no, perdón, treinta y seis, ¿cuántos minutos falta para la hora completa?
+[01:35:30] Vierundzwanzig...
+[01:35:31] Vierundzwanzig...
+[01:35:32] ...por...
+[01:35:34] ...por nueve.
+[01:35:36] Ajá, es vierundzwanzig vor nueve.
+[01:35:39] Exacto.
+[01:35:40] Ok.
+[01:35:42] Entonces así sería.
+[01:35:44] ¿Alguien tiene una duda con esto?
+[01:35:48] ¿No?
+[01:35:53] Ok.
+[01:36:00] Entonces, aquí...
+[01:36:10] Ok, vamos a escuchar las horas que van a decir ellos, ok?
+[01:36:18] Escriban las horas en su cuaderno y después voy a preguntar.
+[01:36:31] Momento.
+[01:36:35] Ok.
+[01:36:40] [audio del libro] Willkommen in Köln Hauptbahnhof. Ihre nächsten Anschlussmöglichkeiten, Intercity 2010 Richtung München, um 13.10 Uhr auf Gleis 3, der Regionalexpress nach Bonn, Gleis 3.
+[01:36:58] Okay.
+[01:36:59] Dijo 13 uat 10, pero ese es el formato de 24 horas.
+[01:37:04] [audio del libro] Entonces vamos a cambiar de ese formato.
+[01:37:09] ¿Ok? A este. Entonces, escriban en el chat cómo sería Dreizehnwattzehn en este tipo de formato.
+[01:37:27] Dreizehnwatt, ¿qué más es? Dreizehnwattzehn.
+[01:37:35] Escriban en el chat, pero el mensaje privado para mí.
+[01:37:41] En el chat de Zoom.
+[01:38:09] Sebastián, pero, sí, pero,
+[01:38:13] ¿Cómo diría eso en este formato?
+[01:39:13] ¿Qué escriban en el chat?
+[01:39:38] Sí, la mayoría de ustedes lo tiene correcto. Sería cien nach eins.
+[01:39:45] Ok, treize nach zehn, en el formato de veinticuatro horas. En este se dice cien nach eins. Muy bien.
+[01:39:53] Ahora vamos a escuchar el otro.
+[01:40:00] Zwei. Sie haben eine neue Nachricht. Ja, guten Morgen. Hier ist die Praxis, Dr. Huber. Sie haben morgen um 16.45 Uhr einen Termin bei uns. Leider müssen wir Ihren Termin verschieben. Rufen Sie doch bitte bis morgen vormittag zurück.
+[01:40:20] Seis... Seis cincuenta y cincuenta y cuarenta.
+[01:40:31] Escriban en el chat cómo sería 16.45 en este tipo de hora.
+[01:40:41] 16.45.
+[01:40:47] Ok, de nada.
+[01:41:05] Escriban en el chat.
+[01:41:50] Miss, ¿podría volver a repetir el álbum?
+[01:41:54] Sechzehn ua, fünf und vierzig. Esa es la hora que tienen que escribir en este formato.
+[01:42:49] Ok, listo.
+[01:43:17] Sechzehn uhr fünfundvierzig.
+[01:43:23] En el formato de veinticuatro horas es este.
+[01:43:38] Hay que cambiarlo a el formato de doce horas.
+[01:44:41] Ok, entonces la respuesta es viertel vor fünf, porque 16 horas es las cuatro, y entonces las cuatro cuarenta y cinco significa que faltan quince minutos o un cuarto para las cinco, viertel vor fünf. Vamos a escuchar el siguiente.
+[01:45:06] [audio del libro] 3. Ja, und dann haben wir auch noch einen Abendkurs
+[01:45:13] [audio del libro] für Anfänger. Und wann ist der?
+[01:45:17] [audio del libro] Immer Dienstag und Donnerstag um 18.30 Uhr. Wie lange dauert der Kurs denn? Ich hab an
+[01:45:23] [audio del libro] dem Tag leider nur immer … 18.30 Uhr.
+[01:45:34] Escriban achzehn uhr dreißig.
+[01:45:40] ¿Cómo sería en este formato?
+[01:47:12] Ok, 18.30 es halb sieben.
+[01:47:19] 18 Uhr es las seis, treinta y media, seis y media, entonces halb sieben,
+[01:47:28] porque ya comenzamos a hablar sobre la siguiente hora, halb sieben.
+[01:47:39] Ok, vamos a escuchar si hay otro.
+[01:48:04] [audio del libro] Was machen wir heute Abend? Weiß nicht. Was gibt es denn im Fernsehen?
+[01:48:13] [audio del libro] Moment. Um zwanzig Uhr fünfzehn kommt ein Krimi. Das hört sich gut an.
+[01:48:22] [audio del libro] Ja, super. Den können wir uns ansehen.
+[01:48:37] ¿Cómo me dice?
+[01:48:39] Veinte y cincuenta.
+[01:48:43] Thank you.
+[01:49:30] ¿En inglés podría repetirlo a todos?
+[01:49:33] Sí. Fiert-, no, perdón, zwanzig uur, fünfteen.
+[01:50:22] Escriban en el chat, por favor.
+[01:50:32] 20.15.
+[01:51:38] Ok.
+[01:51:41] Entonces,�uhr zwanzig uhr,七 fünf zehn.
+[01:51:45] ¿Como estamos?
+[01:51:45] ¿Quién es? Viertel nach acht, ok.
+[01:51:54] Zwanzig Uhr es ocho, fünfen sabemos que es viertel y está después, entonces viertel nach acht.
+[01:52:07] Ok, ¿tenemos preguntas?
+[01:52:12] ¿Cuándo?
+[01:52:15] No.
+[01:52:16] No.
+[01:52:16] No.
+[01:52:16] No.
+[01:52:22] Ok.
+[01:52:24] Ok.
+[01:52:25] Ok.
+[01:52:25] Ok.
+[01:52:27] Ok.
+[01:52:43] Ok. Amy?
+[01:52:45] Hoy es veintitrés, ¿no?
+[01:52:57] ¿Annette Fernández?
+[01:53:09] Ángel? Presente.
+[01:53:13] Annie Torres? Presente.
+[01:53:19] Alessandra? Presente.
+[01:53:24] Bárbara?
+[01:53:33] Está Bárbara.
+[01:53:42] Ok, Dillson? Presente.
+[01:53:51] Douglas? Presente.
+[01:53:58] Hazel? Hier.
+[01:54:04] Elga? Isaac? Presente.
+[01:54:15] Genzi? José Antonio? Presente.
+[01:54:31] José Joaquín. Presente.
+[01:54:53] Kenzi. Ok.
+[01:54:57] Lauren?
+[01:54:59] Lauren?
+[01:55:01] Presente.
+[01:55:03] Kristel?
+[01:55:05] Kristel?
+[01:55:06] Hier.
+[01:55:08] Nayeli?
+[01:55:10] Nayeli? Presente.
+[01:55:13] Sebastian?
+[01:55:16] Sebastian?
+[01:55:17] Present.
+[01:55:20] Sibila?
+[01:55:22] Sibila?
+[01:55:24] Sibila?
+[01:55:28] Ok. Ok, entonces, estudiantes, nos vemos el lunes de la próxima semana. Recuerden que... Ah, perdón, ¿sí?
+[01:55:40] Disculpen, no me mencionó a mí.
+[01:55:43] Ni a mí.
+[01:55:45] A Santiago Abanera.
+[01:55:47] Ok. Un momento, voy a escribir entonces los nombres que faltan.
+[01:55:57] Miss, ¿tienen la grabación de la clase anterior?
+[01:56:02] Sí, voy a subir la grabación de la clase anterior y de esta clase. De esta clase se va a subir hasta mañana, porque ahorita que terminamos la clase tarda en procesarse, entonces va a estar listo mañana.
+[01:56:21] Santiago, ¿pero tiene acceso a la plataforma, Isaac?
+[01:56:24] Exacto.
+[01:56:25] Sí.
+[01:56:28] Ok. Anais, Santiago. ¿Quién más falta? ¿Quién no mencioné?
+[01:56:36] Francia Erazo.
+[01:56:38] Francia Erazo.
+[01:56:43] ¿Quién más?
+[01:56:46] Anais Martínez.
+[01:56:49] Ok, Anais. ¿Alguien más?
+[01:56:54] Y mire que yo he tenido problemas y me he estado sacando todo de la clase, entonces después va a mandar la grabación de la clase, ¿verdad?
+[01:57:09] Sí, a la plataforma. ¿Usted tiene acceso a la plataforma ahorita?
+[01:57:15] Sí, Miss.
+[01:57:18] Kenzie es el primer nombre, ¿no?
+[01:57:20] ¿Verdad?
+[01:57:21] Sí, ma'am.
+[01:57:24] Ok.
+[01:57:30] Entonces...
+[01:57:34] Bueno.
+[01:57:35] Sí, voy a enviar la grabación de la clase a la plataforma, ¿ok?
+[01:57:46] Los que no tienen acceso, les voy a enviar el acceso o alguien les va a enviar el acceso.
+[01:57:59] La siguiente clase ya van a tener acceso a la plataforma, no se preocupen por eso.
+[01:58:05] En el grupo de ejemplos sobre el acto del reloj.
+[01:58:08] ¿Cómo ejemplos?
+[01:58:11] ¿Quién me escribió? Ah, Genzy. ¿Cómo enviar ejemplos?
+[01:58:29] Ok, Francia.
+[01:58:32] Francia, Francia falta, aquí Francia la escribí, ok, ok, no hay problema Sibila, ya marqué como presente.
+[01:58:48] No, no lo escucho, pero como ejemplos como, o dice usted la foto del reloj y todo eso.
+[01:59:00] Sí, eso lo voy a subir a la plataforma y cuando ustedes ya tienen acceso a la plataforma lo van a ver. No se preocupe.
+[01:59:10] Ok, ¿alguien más tiene preguntas?
+[01:59:11] Preguntas? No? Ok, entonces recuerden que siempre pueden entrar a las clases. El link para entrar siempre está en la descripción. Ustedes van al grupo de WhatsApp y van a donde está el nombre, el 42026 Alemán. Hacen clic ahí.
+[01:59:42] Descripción del grupo.
+[01:59:48] Aquí hacen
+[01:59:54] presionan y van a la descripción y aquí siempre
+[01:59:58] está el link que ustedes pueden hacer clic ahí y los envía directamente aquí
+[02:00:05] a la clase. Yo no envío el link como saben todas las clases, entonces para no
+[02:00:13] Siempre está en la descripción. Y si escriben en el grupo, por favor, escriban cuál es su nombre, porque algunos de ustedes en su perfil de WhatsApp no tienen el nombre, solo tienen un punto, una línea, o nada, entonces, yo no sé quién me está escribiendo, no, no sé cómo contestar, cómo ayudar a a usted, en ese caso, ¿OK? Alguien tiene una pregunta, escuché a alguien hablando, ¿no?
+[02:00:44] Ok, entonces nos vemos el lunes de la siguiente semana.
+[02:00:49] Hola.
+[02:00:49] Buenas noches.
+[02:00:51] Buenas noches.
+[02:00:52] Diga, Douglas.
+[02:00:54] Tschüss.
+[02:00:56] Guten Nacht.
+[02:00:57] Guten Nacht.
+[02:00:58] Danke schön.
+[02:00:59] Guten Nacht.
+[02:01:01] Douglas, perdón, ¿tiene una pregunta?
+[02:01:05] Buenas noches.
+[02:01:07] Buenas noches.
+[02:01:08] Buenas noches.
+[02:01:10] Buenas noches.
+[02:01:10] Gracias.
+[02:01:14] Ok, tschüss!
+
+</script>
+
+<!-- Guía: voz y pronunciaciones (Kap. 5 y Kap. 4) + piezas comunes de las clases -->
+<script src="../assets/js/core/app.js"></script>
+<script src="../assets/js/core/store.js"></script>
+<script src="../assets/js/core/voz.js"></script>
+<script src="../assets/js/data/libro-kap5-vocabulario.js"></script>
+<script src="../assets/js/data/libro-kap4-vocabulario.js"></script>
+<script src="clase.js"></script>
+<script>
+// ---------- Reloj: hora coloquial y oficial ----------
+const Z = ['null','eins','zwei','drei','vier','fünf','sechs','sieben','acht','neun','zehn','elf','zwölf','dreizehn','vierzehn','fünfzehn','sechzehn','siebzehn','achtzehn','neunzehn'];
+const DEC = { 20: 'zwanzig', 30: 'dreißig', 40: 'vierzig', 50: 'fünfzig' };
+const zahl = n => n < 20 ? Z[n] : (n % 10 ? (n % 10 === 1 ? 'ein' : Z[n % 10]) + 'und' : '') + DEC[n - n % 10];
+const h12 = h => ((h + 11) % 12) + 1;
+function oficial(h, m) { return `${h === 1 ? 'ein' : zahl(h)} Uhr${m ? ' ' + zahl(m) : ''}`; }
+function coloquial(h, m) {
+  const H = zahl(h12(h)), N = zahl(h12(h + 1));
+  const base = { 0: H, 5: `fünf nach ${H}`, 10: `zehn nach ${H}`, 15: `Viertel nach ${H}`, 20: `zwanzig nach ${H}`,
+    25: `fünf vor halb ${N}`, 30: `halb ${N}`, 35: `fünf nach halb ${N}`, 40: `zwanzig vor ${N}`,
+    45: `Viertel vor ${N}`, 50: `zehn vor ${N}`, 55: `fünf vor ${N}`, 60: N };
+  if (m === 0) return { txt: `${h12(h) === 1 ? 'ein' : H} Uhr`, nota: 'En punto.' };
+  if (m % 5 === 0) return { txt: base[m], nota: m >= 25 && m <= 35 ? 'Entre :25 y :35 la referencia es "halb" (media hora hacia la hora siguiente).' : '' };
+  const q = [0, 15, 30, 45, 60].reduce((a, b) => Math.abs(b - m) < Math.abs(a - m) ? b : a);
+  return { txt: `kurz ${m < q ? 'vor' : 'nach'} ${base[q]}`, nota: 'Minuto "raro": al hablar se redondea con kurz (poco antes / poco después).' };
+}
+function dibujarReloj(h, m) {
+  const svg = document.getElementById('reloj');
+  let s = '<circle cx="100" cy="100" r="92" class="fill-stone-50 dark:fill-stone-900 stroke-stone-400" stroke-width="4"/>';
+  for (let i = 0; i < 60; i++) {
+    const a = i * Math.PI / 30, r1 = i % 5 ? 84 : 76;
+    s += `<line x1="${100 + r1 * Math.sin(a)}" y1="${100 - r1 * Math.cos(a)}" x2="${100 + 88 * Math.sin(a)}" y2="${100 - 88 * Math.cos(a)}" class="stroke-stone-400" stroke-width="${i % 5 ? 1 : 2.5}"/>`;
+  }
+  for (let i = 1; i <= 12; i++) { const a = i * Math.PI / 6; s += `<text x="${100 + 63 * Math.sin(a)}" y="${100 - 63 * Math.cos(a) + 5}" text-anchor="middle" font-size="14" class="fill-stone-600 dark:fill-stone-300">${i}</text>`; }
+  const aH = ((h % 12) + m / 60) * Math.PI / 6, aM = m * Math.PI / 30;
+  s += `<line x1="100" y1="100" x2="${100 + 42 * Math.sin(aH)}" y2="${100 - 42 * Math.cos(aH)}" class="stroke-stone-800 dark:stroke-stone-100" stroke-width="6" stroke-linecap="round"/>`;
+  s += `<line x1="100" y1="100" x2="${100 + 70 * Math.sin(aM)}" y2="${100 - 70 * Math.cos(aM)}" class="stroke-red-700 dark:stroke-red-400" stroke-width="3" stroke-linecap="round"/>`;
+  s += '<circle cx="100" cy="100" r="5" class="fill-red-700 dark:fill-red-400"/>';
+  svg.innerHTML = s;
+}
+function actualizarHora() {
+  const [h, m] = (document.getElementById('hora').value || '08:36').split(':').map(Number);
+  const c = coloquial(h, m), o = oficial(h, m);
+  const inf = document.getElementById('horaInf'), of = document.getElementById('horaOf');
+  inf.textContent = `Es ist ${c.txt}.`; inf.dataset.voz = `Es ist ${c.txt}.`;
+  of.textContent = `Es ist ${o}.`; of.dataset.voz = `Es ist ${o}.`;
+  document.getElementById('horaNota').textContent = c.nota;
+  dibujarReloj(h, m);
+}
+document.getElementById('hora').addEventListener('input', actualizarHora);
+document.getElementById('horaAzar').addEventListener('click', () => {
+  const h = Math.floor(Math.random() * 24), m = Math.random() < 0.7 ? 5 * Math.floor(Math.random() * 12) : Math.floor(Math.random() * 60);
+  document.getElementById('hora').value = `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`;
+  actualizarHora();
+});
+actualizarHora();
+
+// ---------- Datos de la clase ----------
+Clase.iniciar({
+  lecciones: ['k5-vocabulario', 'k4-vocabulario'],
+  leyenda: 'k5-vocabulario',
+  pronExtra: {
+    'der Montag':     { fon: 'MOON-taak', fonFacil: 'MON-tak (g final = "k")' },
+    'der Dienstag':   { fon: 'DIINS-taak', fonFacil: 'DINS-tak (ie = i larga)' },
+    'der Mittwoch':   { fon: 'MIT-voj', fonFacil: 'MIT-voch (w = "v"; ch áspera tras o)' },
+    'der Donnerstag': { fon: 'DO-nas-taak', fonFacil: 'DO-ners-tak (er = "a")' },
+    'der Freitag':    { fon: 'FRAI-taak', fonFacil: 'FRAI-tak (ei = "ai")' },
+    'der Samstag':    { fon: 'ZAMS-taak', fonFacil: 'SAMS-tak (s inicial = "z")' },
+    'der Sonntag':    { fon: 'ZON-taak', fonFacil: 'SON-tak (s inicial = "z")' },
+    'das Wochenende': { fon: 'VO-jen-en-de', fonFacil: 'VO-chen-en-de (w = "v"; ch áspera tras o)' },
+    'nächstes Wochenende': { fon: 'NEEJS-tes VO-jen-en-de', fonFacil: 'NEJS-tes VO-chen-en-de (ä = "e"; ch suave)' },
+    'am Morgen':      { fon: 'am MOR-gen', fonFacil: 'am MOR-guen (g = "gu")' },
+    'dann':           { fon: 'DAN', fonFacil: 'DAN' },
+    'danach':         { fon: 'da-NAAJ', fonFacil: 'da-NACH (ch áspera tras a; acento al final)' },
+    'der Minutenzeiger': { fon: 'mi-NUU-ten-tsai-ga', fonFacil: 'mi-NU-ten-TSAI-guer (z = "ts"; ei = "ai")' },
+    'der Stundenzeiger': { fon: 'SHTUN-den-tsai-ga', fonFacil: 'SHTUN-den-TSAI-guer (st = "sht")' },
+    'die Stunde':     { fon: 'SHTUN-de', fonFacil: 'SHTUN-de (st = "sht")' },
+    'der Termin':     { fon: 'ter-MIIN', fonFacil: 'ter-MIN (acento al final)' },
+    'spazieren gehen': { fon: 'shpa-TSII-ren GEE-en', fonFacil: 'shpa-TSI-ren GUE-en (sp = "shp"; z = "ts")' },
+    'das Haustier':   { fon: 'JAUS-tia', fonFacil: 'JAUS-tir (h aspirada; ie = i larga)' },
+    'putzen':         { fon: 'PU-tsen', fonFacil: 'PU-tsen (tz = "ts")' },
+    'aufräumen':      { fon: 'AUF-roi-men', fonFacil: 'AUF-roi-men (äu = "oi")' },
+    'anrufen':        { fon: 'AN-ruu-fen', fonFacil: 'AN-ru-fen (u larga)' },
+    'aufstehen':      { fon: 'AUF-shtee-en', fonFacil: 'AUF-shte-en (st = "sht")' },
+    'das Fitnessstudio': { fon: 'FIT-nes-shtuu-di-o', fonFacil: 'FIT-nes-SHTU-dio (st = "sht")' },
+    'Gute Nacht!':    { fon: 'GUU-te NAJT', fonFacil: 'GU-te NACHT (ch áspera tras a)' }
+  },
+  vocab: [
+    { titulo: 'Kaans Tag', es: 'el día de Kaan', items: [
+      { de: 'duschen', es: 'ducharse', nota: 'er duscht' },
+      { de: 'frühstücken', es: 'desayunar', nota: 'er frühstückt' },
+      { de: 'lesen', es: 'leer', nota: 'er liest' },
+      { de: 'die Nachrichten', gen: 'pl', es: 'las noticias' },
+      { de: 'fahren', es: 'ir (con ruedas), manejar', nota: 'er fährt' },
+      { de: 'lernen', es: 'estudiar, aprender', nota: 'er lernt' },
+      { de: 'besuchen', es: 'visitar', nota: 'er besucht' },
+      { de: 'treffen', es: 'encontrarse con', nota: 'er trifft' },
+      { de: 'in die Mensa gehen', es: 'ir al comedor', tipo: 'frase', nota: 'er geht' } ]},
+    { titulo: 'Lugares y personas', es: 'del día de Kaan', items: [
+      { de: 'die Mensa', gen: 'die', es: 'comedor de la universidad' },
+      { de: 'die Uni', gen: 'die', es: 'la universidad' },
+      { de: 'die Bibliothek', gen: 'die', es: 'la biblioteca' },
+      { de: 'das Büro', gen: 'das', es: 'la oficina' },
+      { de: 'das Fitnessstudio', gen: 'das', es: 'el gimnasio' },
+      { de: 'die Oma', gen: 'die', es: 'la abuela' },
+      { de: 'die Familie', gen: 'die', es: 'la familia' },
+      { de: 'die Freunde', gen: 'pl', es: 'los amigos' } ]},
+    { titulo: 'Am Sonntag', es: '¿qué hace Kaan el domingo? (✓ = sí)', items: [
+      { de: 'lange schlafen', es: 'dormir hasta tarde', tipo: 'frase', marca: '✓ 1.º' },
+      { de: 'mit der Familie zu Mittag essen', es: 'almorzar con la familia', tipo: 'frase', marca: '✓' },
+      { de: 'Fußball spielen', es: 'jugar al fútbol', tipo: 'frase', marca: '✓' },
+      { de: 'Freunde treffen', es: 'verse con amigos', tipo: 'frase', marca: '✓ a las 3' },
+      { de: 'Marie treffen', es: 'verse con Marie', tipo: 'frase', marca: '✓ a las 4' },
+      { de: 'ins Kino gehen', es: 'ir al cine', tipo: 'frase', marca: '✓' },
+      { de: 'Zeitung lesen', es: 'leer el periódico', tipo: 'frase' },
+      { de: 'Oma besuchen', es: 'visitar a la abuela', tipo: 'frase' },
+      { de: 'Pizza essen', es: 'comer pizza', tipo: 'frase' },
+      { de: 'in den Supermarkt gehen', es: 'ir al supermercado', tipo: 'frase' },
+      { de: 'am Computer arbeiten', es: 'trabajar en la computadora', tipo: 'frase' },
+      { de: 'spazieren gehen', es: 'salir a pasear', tipo: 'frase' } ]},
+    { titulo: 'Días y momentos', es: 'cuándo', items: [
+      { de: 'der Montag', gen: 'der', es: 'lunes' }, { de: 'der Dienstag', gen: 'der', es: 'martes' },
+      { de: 'der Mittwoch', gen: 'der', es: 'miércoles' }, { de: 'der Donnerstag', gen: 'der', es: 'jueves' },
+      { de: 'der Freitag', gen: 'der', es: 'viernes' }, { de: 'der Samstag', gen: 'der', es: 'sábado' },
+      { de: 'der Sonntag', gen: 'der', es: 'domingo' }, { de: 'das Wochenende', gen: 'das', es: 'fin de semana' },
+      { de: 'nächstes Wochenende', es: 'el próximo fin de semana', tipo: 'frase' },
+      { de: 'morgens', es: 'en las mañanas (siempre)', tipo: 'adv.' },
+      { de: 'am Morgen', es: 'en la mañana (esa vez)', tipo: 'adv.' },
+      { de: 'mittags', es: 'al mediodía', tipo: 'adv.' },
+      { de: 'nachmittags', es: 'en las tardes', tipo: 'adv.' },
+      { de: 'abends', es: 'en las noches', tipo: 'adv.' },
+      { de: 'dann', es: 'después, entonces', tipo: 'adv.' },
+      { de: 'danach', es: 'después de eso', tipo: 'adv.' } ]},
+    { titulo: 'Die Uhrzeit', es: 'la hora', items: [
+      { de: 'Wie spät ist es?', es: '¿Qué hora es?', tipo: 'frase' },
+      { de: 'Wie viel Uhr ist es?', es: '¿Qué hora es? (variante)', tipo: 'frase' },
+      { de: 'Wann?', es: '¿Cuándo?', tipo: 'pregunta' },
+      { de: 'um', es: 'a las (um acht Uhr)', tipo: 'prep.' },
+      { de: 'die Uhr', gen: 'die', es: 'el reloj; la hora (con número)' },
+      { de: 'die Uhrzeit', gen: 'die', es: 'la hora (el momento)' },
+      { de: 'die Stunde', gen: 'die', es: 'la hora (duración)' },
+      { de: 'das Viertel', gen: 'das', es: 'el cuarto' },
+      { de: 'halb', es: 'media (hacia la hora siguiente)', tipo: 'adj.' },
+      { de: 'nach', es: 'después de, y', tipo: 'prep.' },
+      { de: 'vor', es: 'antes de, menos', tipo: 'prep.' },
+      { de: 'kurz vor / kurz nach', es: 'poco antes / poco después', tipo: 'frase' },
+      { de: 'der Minutenzeiger', gen: 'der', es: 'el minutero (aguja grande)' },
+      { de: 'der Stundenzeiger', gen: 'der', es: 'la aguja de las horas' },
+      { de: 'der Termin', gen: 'der', es: 'la cita' } ]},
+    { titulo: 'Preguntas de la clase', es: 'palabras que pidieron', items: [
+      { de: 'das Haustier', gen: 'das', es: 'la mascota' },
+      { de: 'putzen', es: 'limpiar', nota: 'ich putze' },
+      { de: 'aufräumen', es: 'ordenar', nota: 'separable: ich räume … auf' },
+      { de: 'anrufen', es: 'llamar por teléfono', nota: 'separable: ich rufe … an' },
+      { de: 'aufstehen', es: 'levantarse', nota: 'separable: ich stehe … auf' },
+      { de: 'Gute Nacht!', es: '¡Buenas noches! (al despedirse)', tipo: 'saludo' } ]}
+  ],
+  ejercicios: [
+    ['Am Sonntag ___ Kaan lange. (schlafen)', 'schläft', 'a → ä con er'],
+    ['Dann ___ er mit der Familie zu Mittag. (essen)', 'isst', 'e → i con er'],
+    ['Danach ___ er im Park Fußball. (spielen)', 'spielt', 'regular'],
+    ['Um drei ___ er Felix und Sarah. (treffen)', 'trifft', 'e → i con er'],
+    ['Am Abend ___ Kaan ins Kino. (gehen)', 'geht', 'verbo en posición 2'],
+    ['Kaan ___ mit dem Fahrrad in die Uni. (fahren)', 'fährt', 'a → ä con er'],
+    ['Er ___ Nachrichten. (lesen)', 'liest', 'e → ie con er'],
+    ['Morgens trinke ___ einen Kaffee.', 'ich', 'el sujeto va detrás del verbo'],
+    ['___ trinke ich Kaffee. (todas las mañanas)', 'Morgens', 'siempre → morgens'],
+    ['Er lernt in ___ Bibliothek. (¿dónde está?)', 'der', 'dónde → in der'],
+    ['7:30 → Es ist ___ acht.', 'halb', 'halb acht = 7:30'],
+    ['16:45 → Es ist ___ vor fünf.', 'Viertel', '15 minutos = Viertel'],
+    ['20:15 → Es ist Viertel ___ acht.', 'nach', 'después de las ocho'],
+    ['18:30 → Es ist halb ___.', 'sieben', 'media hora hacia las siete'],
+    ['7:25 → Es ist fünf vor ___ acht.', 'halb', 'entre :25 y :35 la referencia es halb'],
+    ['Gute ___! (buenas noches)', 'Nacht', 'die Nacht → gute']
+  ]
+});
+</script>
+</body>
+</html>

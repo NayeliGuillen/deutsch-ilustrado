@@ -10,7 +10,7 @@
    los navegadores seguirían sirviendo la versión antigua.
    ============================================================ */
 
-const VERSION = 'deutsch-ilustrado-v13';
+const VERSION = 'deutsch-ilustrado-v14';
 
 const RECURSOS = [
   './',
@@ -144,6 +144,29 @@ self.addEventListener('fetch', function (evento) {
   // Navegación (abrir la app, recargar): servir index.html.
   // El enrutado es por hash, así que index.html vale para toda ruta.
   if (peticion.mode === 'navigate') {
+    // Excepción: páginas sueltas (p. ej. clases/*.html) son documentos
+    // propios, no la app. Red primero y, sin conexión, la copia guardada.
+    var ruta = new URL(peticion.url).pathname;
+    if (/\.html$/i.test(ruta) && !/\/index\.html$/i.test(ruta)) {
+      evento.respondWith(
+        fetch(peticion).then(function (respuesta) {
+          if (respuesta && respuesta.ok) {
+            var copia = respuesta.clone();
+            caches.open(VERSION).then(function (cache) { cache.put(peticion, copia); });
+          }
+          return respuesta;
+        }).catch(function () {
+          return caches.match(peticion, { ignoreSearch: true }).then(function (cacheada) {
+            return cacheada || new Response('Sin conexión y esta página no está en la caché.', {
+              status: 503,
+              headers: { 'Content-Type': 'text/plain; charset=utf-8' }
+            });
+          });
+        })
+      );
+      return;
+    }
+
     evento.respondWith(
       caches.match('index.html').then(function (cacheada) {
         return cacheada || fetch(peticion);

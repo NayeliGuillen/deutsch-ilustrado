@@ -46,6 +46,7 @@
         return lectura(b);
 
       default:
+        if (DE.bloquesExtra && DE.bloquesExtra[b.tipo]) return DE.bloquesExtra[b.tipo](b);
         console.warn('[infografia] Tipo de bloque desconocido:', b.tipo);
         return '';
     }
@@ -186,6 +187,7 @@
 
     var nodo = d.crear(html);
     activarLecturas(nodo);
+    if (DE.activarRelojLab) DE.activarRelojLab(nodo);
     return nodo;
   }
 

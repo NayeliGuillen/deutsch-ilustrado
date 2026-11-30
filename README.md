@@ -338,3 +338,10 @@ Contenido gramatical basado en el temario estándar A1–A2 del *Goethe-Institut
 La escritura fonética en español sigue la convención de *Alemán para Dummies*
 (Christensen & Fox, Berlitz): se lee tal como se escribe y la sílaba tónica va
 en MAYÚSCULAS.
+
+
+## Hora y Termine (Kap. 5)
+
+- `k5-hora` / `k5-hora-entrenamiento`: la hora a fondo, 12 niveles.
+- `k5-termine` / `k5-termine-entrenamiento`: p. 57 (calendario, mein/meine, la "r").
+- Bloques visuales nuevos en las láminas: `reloj-zonas`, `reloj-galeria`, `reloj-lab` ([`core/reloj-visual.js`](assets/js/core/reloj-visual.js)).

@@ -29,6 +29,7 @@ DE.registrarLeccion({
         bloques: [
           { tipo: 'texto', texto: '[LIBRO] En 5a el libro rodea un reloj con las 7:00 con estas etiquetas: sieben · kurz vor sieben · kurz nach sieben · zehn nach sieben · Viertel nach sieben · zwanzig nach sieben · fünf vor halb acht · halb acht · fünf nach halb acht · Viertel vor acht.' },
           { tipo: 'texto', texto: '[EXTRA] Aquí está el reloj entero, con la aguja larga en cada número y el ejemplo de las siete a las ocho. Léelo en voz alta con el audio:' },
+          { tipo: 'reloj-zonas' },
           { tipo: 'tabla', encabezados: ['Aguja larga', 'Minutos', 'Se dice', 'Entre 7 y 8'], filas: [
             ['12', ':00', '… Uhr', { de: 'sieben Uhr' }],
             ['1', ':05', 'fünf nach', { de: 'fünf nach sieben' }],
@@ -63,6 +64,9 @@ DE.registrarLeccion({
             { de: 'Es ist halb acht.', es: 'Son las siete y media. (medio camino hacia las ocho)' },
             { de: 'Es ist zehn vor acht.', es: 'Son las ocho menos diez. (casi llegas a las ocho)' }
           ]},
+          { tipo: 'reloj-galeria', titulo: 'Las tres zonas en relojes', items: [
+            { h: 7, m: 10, es: 'nach: la 7 acaba de pasar' }, { h: 7, m: 30, es: 'halb: miras hacia las 8' }, { h: 7, m: 50, es: 'vor: ya casi las 8' }
+          ]},
           { tipo: 'recuadro', clase: 'dicho', etiqueta: 'EXTRA', titulo: 'Truco con otras lenguas', bloques: [
             { tipo: 'texto', texto: 'Elijo español e inglés porque ambos dan una pista. Español: nach ≈ "y" (las siete y diez) y vor ≈ "menos" (las ocho menos diez). Inglés: nach = past, vor = to (ten past seven, ten to eight). Pero ojo con halb: no es "y media". Mira la tarjeta siguiente.' }
           ]}
@@ -76,6 +80,9 @@ DE.registrarLeccion({
           { tipo: 'recuadro', clase: '!', etiqueta: 'EXTRA', titulo: 'halb acht = 7:30, NO 8:30', bloques: [
             { tipo: 'texto', texto: 'En español e inglés cuentas desde la hora que pasó ("las siete y media", "half past seven"). El alemán cuenta hacia la hora que viene: "halb acht" = la mitad del camino HACIA las ocho. Muchos hispanohablantes lo oyen como 8:30 al principio.' },
             { tipo: 'texto', texto: 'Truco de 2 segundos: cuando oigas halb + una hora, resta media hora a esa hora.' }
+          ]},
+          { tipo: 'reloj-galeria', titulo: 'Misma palabra, horas distintas', items: [
+            { h: 7, m: 30, es: 'la aguja corta está pasando el 7' }, { h: 8, m: 30, es: 'la aguja corta está pasando el 8' }, { h: 12, m: 30, es: 'media hora antes de la 1' }
           ]},
           { tipo: 'tabla', encabezados: ['Oyes', 'Piensas', 'Son las…'], filas: [
             [{ de: 'halb eins' }, '1:00 − ½ h', '12:30'],
@@ -92,9 +99,18 @@ DE.registrarLeccion({
         ]
       },
 
+      /* ------------------------------------------------ LAB */
+      {
+        n: 4, color: 'rosa', icono: 'idea', titulo: 'Laboratorio: juega con el reloj', etiqueta: 'EXTRA',
+        bloques: [
+          { tipo: 'texto', texto: '[EXTRA] Mueve la hora y los minutos. Verás el reloj, la hora digital y cómo se dice de calle y en oficial. Comprueba tú misma la regla: sube de :29 a :30 y mira cómo cambia el número que nombra el alemán.' },
+          { tipo: 'reloj-lab', h: 7, m: 25 }
+        ]
+      },
+
       /* ------------------------------------------------ 4 */
       {
-        n: 4, color: 'verde', icono: 'estrella', titulo: 'Minutos sueltos: kurz, gleich, genau, gegen', etiqueta: 'EXTRA',
+        n: 5, color: 'verde', icono: 'estrella', titulo: 'Minutos sueltos: kurz, gleich, genau, gegen', etiqueta: 'EXTRA',
         bloques: [
           { tipo: 'texto', texto: '[LIBRO] El libro usa "kurz vor sieben" y "kurz nach sieben". [EXTRA] En la vida real casi nadie dice "las siete y veintitrés": se redondea con estas palabras.' },
           { tipo: 'tabla', encabezados: ['Palabra', 'Significa', 'Ejemplo'], filas: [
@@ -113,7 +129,7 @@ DE.registrarLeccion({
 
       /* ------------------------------------------------ 5 */
       {
-        n: 5, color: 'naranja', icono: 'calendario', titulo: 'Oficial: la hora de 0 a 24', etiqueta: 'LIBRO',
+        n: 6, color: 'naranja', icono: 'calendario', titulo: 'Oficial: la hora de 0 a 24', etiqueta: 'LIBRO',
         bloques: [
           { tipo: 'recuadro', clase: 'G', etiqueta: 'LIBRO', titulo: 'inoffiziell y offiziell (p. 56)', bloques: [
             { tipo: 'tabla', encabezados: ['', 'Ejemplo: 14:45 Uhr'], filas: [
@@ -124,6 +140,9 @@ DE.registrarLeccion({
             ]}
           ]},
           { tipo: 'texto', texto: '[LIBRO] 5b: um 13:10 → "um dreizehn Uhr zehn". [EXTRA] Regla: hora (0–24) + Uhr + minutos, y se acabó: no hay nach, vor, halb ni Viertel.' },
+          { tipo: 'reloj-galeria', titulo: 'Oficial en relojes (la aguja corta no distingue mañana de tarde)', items: [
+            { h: 14, m: 45, de: 'vierzehn Uhr fünfundvierzig', es: 'tarde' }, { h: 19, m: 15, de: 'neunzehn Uhr fünfzehn', es: 'noche' }, { h: 8, m: 5, de: 'acht Uhr fünf', es: 'mañana' }
+          ]},
           { tipo: 'tabla', encabezados: ['Cifras', 'Oficial', 'De calle'], filas: [
             ['7:30', { de: 'sieben Uhr dreißig' }, { de: 'halb acht' }],
             ['14:45', { de: 'vierzehn Uhr fünfundvierzig' }, { de: 'Viertel vor drei' }],
@@ -140,7 +159,7 @@ DE.registrarLeccion({
 
       /* ------------------------------------------------ 6 */
       {
-        n: 6, color: 'morado', icono: 'pregunta', titulo: 'Preguntar la hora y pedir una cita', etiqueta: 'LIBRO',
+        n: 7, color: 'morado', icono: 'pregunta', titulo: 'Preguntar la hora y pedir una cita', etiqueta: 'LIBRO',
         bloques: [
           { tipo: 'recuadro', clase: 'frases', etiqueta: 'LIBRO', titulo: 'Wie spät ist es? / Wie viel Uhr ist es?', bloques: [
             { tipo: 'texto', texto: 'Las dos formas sirven. Analogía: "Wie spät" es literalmente "¿qué tan tarde?", y "Wie viel Uhr" es "¿cuánto reloj?". Respuesta: Es ist …' }
@@ -165,7 +184,7 @@ DE.registrarLeccion({
 
       /* ------------------------------------------------ 7 */
       {
-        n: 7, color: 'indigo', icono: 'mensaje', titulo: 'Palabras para el tiempo: um, gegen, ab, bis, von … bis', etiqueta: 'EXTRA',
+        n: 8, color: 'indigo', icono: 'mensaje', titulo: 'Palabras para el tiempo: um, gegen, ab, bis, von … bis', etiqueta: 'EXTRA',
         bloques: [
           { tipo: 'tabla', encabezados: ['Palabra', 'Significa', 'Ejemplo'], filas: [
             [{ de: 'um' }, 'a las (hora exacta)', { de: 'Der Film beginnt um acht.' }],
@@ -189,7 +208,7 @@ DE.registrarLeccion({
 
       /* ------------------------------------------------ 8 */
       {
-        n: 8, color: 'rosa', icono: 'calendario', titulo: 'Momentos del día + la hora', etiqueta: 'EXTRA',
+        n: 9, color: 'rosa', icono: 'calendario', titulo: 'Momentos del día + la hora', etiqueta: 'EXTRA',
         bloques: [
           { tipo: 'texto', texto: '[EXTRA] En la forma de calle no hay "a.m./p.m.": si hace falta, añades el momento del día.' },
           { tipo: 'tabla', encabezados: ['Momento', 'Aprox.', 'Ejemplo'], filas: [
@@ -207,7 +226,7 @@ DE.registrarLeccion({
 
       /* ------------------------------------------------ 9 */
       {
-        n: 9, color: 'turquesa', icono: 'audio', titulo: 'Pronunciación de la hora', etiqueta: 'EXTRA',
+        n: 10, color: 'turquesa', icono: 'audio', titulo: 'Pronunciación de la hora', etiqueta: 'EXTRA',
         bloques: [
           { tipo: 'texto', texto: '[EXTRA] Escucha cada palabra con el altavoz y repítela. Acentúa la HORA, no el nach/vor (Viertel nach SIEben).' },
           { tipo: 'tabla', encabezados: ['Palabra', 'Suena (fon)', 'Consejo'], filas: [
@@ -226,7 +245,7 @@ DE.registrarLeccion({
 
       /* ------------------------------------------------ 10 */
       {
-        n: 10, color: 'lima', icono: 'alerta', titulo: 'Errores típicos de hispanohablantes', etiqueta: 'EXTRA',
+        n: 11, color: 'lima', icono: 'alerta', titulo: 'Errores típicos de hispanohablantes', etiqueta: 'EXTRA',
         bloques: [
           { tipo: 'tabla', encabezados: ['Mal', 'Bien', 'Por qué'], filas: [
             ['halb acht = 8:30', 'halb acht = 7:30', 'halb cuenta hacia la hora siguiente'],
@@ -242,7 +261,7 @@ DE.registrarLeccion({
 
       /* ------------------------------------------------ 11 */
       {
-        n: 11, color: 'azul', icono: 'premio', titulo: 'Kurz und klar + mini reto', etiqueta: 'EXTRA',
+        n: 12, color: 'azul', icono: 'premio', titulo: 'Kurz und klar + mini reto', etiqueta: 'EXTRA',
         bloques: [
           { tipo: 'lista', items: [
             'Aguja larga: hasta 20 → nach · 25–35 → halb · desde 40 → vor.',

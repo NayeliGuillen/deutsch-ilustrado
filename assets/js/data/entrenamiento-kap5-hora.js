@@ -75,6 +75,17 @@
             op('"Ich komme gegen acht" significa…', 'Llego hacia las ocho', ['Llego a las ocho exactas', 'Llego después de las ocho', 'Me voy a las ocho'], 'gegen = aproximadamente; um = hora exacta.'),
             op('Para decir "a las ocho" usas…', 'um acht Uhr', ['in acht Uhr', 'an acht Uhr', 'zu acht Uhr'], '"A las" + hora = um.')
           ] },
+        { id: 'n12', dificultad: 'Medio', titulo: 'Libro p. 56: 4b, 5b y 6', descripcion: 'Los ejercicios del libro con relojes de práctica.',
+          ejercicios: [
+            { t: 'unir', p: '4b: une cada hora con su cifra.',
+              pares: [['fünf vor zwei', '1:55'], ['halb sieben', '6:30'], ['zwanzig vor acht', '7:40'], ['zehn nach neun', '9:10']],
+              why: 'fünf vor zwei = 1:55 · halb sieben = 6:30 (media hora antes de las 7) · zwanzig vor acht = 7:40 · zehn nach neun = 9:10.' },
+            esc('5b (ejemplo del libro): escribe 13:10 en forma oficial.', ['dreizehn uhr zehn', 'um dreizehn uhr zehn'], 'Oficial: hora (0–24) + Uhr + minutos.'),
+            { t: 'ordenar', p: 'Modelo 6: ordena la respuesta.', ok: 'Um Viertel nach sieben.', extra: [], why: 'Wann …? → Um + hora.' },
+            op('Wie spät ist es? – 14:45. Forma oficial:', 'Es ist vierzehn Uhr fünfundvierzig.', ['Es ist Viertel vor drei.', 'Es ist vierzig Uhr fünfzehn.', 'Es ist zwei Uhr fünfundvierzig.'], 'Oficial: vierzehn Uhr fünfundvierzig. (Viertel vor drei es la forma de calle.)'),
+            op('"Wie viel Uhr ist es?" significa lo mismo que…', 'Wie spät ist es?', ['Wann beginnt der Kurs?', 'Wie lange dauert es?', 'Um wie viel Uhr?'], 'Las dos preguntan la hora ahora.')
+          ],
+          auto: mix(6, [{ tipo: 'hora-oficial', n: 3 }, { tipo: 'hora-convertir', n: 3 }]) },
         { id: 'n11', dificultad: 'Maestro', titulo: 'Práctica ilimitada', descripcion: 'Relojes y horas al azar, sin límite.',
           partida: 10,
           auto: mix(30, [{ tipo: 'hora-leer', n: 6 }, { tipo: 'hora-reloj', n: 6 }, { tipo: 'hora-kurz', n: 6 }, { tipo: 'hora-halb', n: 6 }, { tipo: 'hora-despues', n: 3 }, { tipo: 'hora-digital', n: 3 }]) }

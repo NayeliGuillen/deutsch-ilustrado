@@ -154,7 +154,7 @@
     // Accesibilidad: las palabras en alemán también responden al teclado.
     document.addEventListener('keydown', function (ev) {
       if (ev.key !== 'Enter' && ev.key !== ' ') return;
-      var objetivo = ev.target.closest && ev.target.closest('.de[data-hablar]');
+      var objetivo = ev.target.closest && ev.target.closest('.de[data-hablar], .rz-chip[data-hablar]');
       if (!objetivo) return;
       ev.preventDefault();
       DE.voz.hablar(objetivo.getAttribute('data-hablar'));

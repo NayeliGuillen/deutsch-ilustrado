@@ -305,3 +305,38 @@
 .lec-glosario { margin-top: 10px; font-size: .85rem; }
 .lec-glosario summary { cursor: pointer; font-weight: 800; color: var(--marca-fuerte); }
 .lec-glosario ul { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 3px; }
+
+/* ---- Apoyos visuales de la hora (core/reloj-visual.js) ---- */
+.rz svg { width: 100%; height: auto; display: block; max-width: 340px; margin: 0 auto 10px; }
+.rz-nach { fill: var(--c-azul); }
+.rz-halb { fill: var(--c-verde); }
+.rz-vor  { fill: var(--c-naranja); }
+.rz-hnum { font-size: 15px; }
+.rz-mnum { fill: #fff; font-size: 13px; font-weight: 800; font-family: var(--f-titulo); }
+.rz-centro { fill: var(--txt-tenue); font-size: 12px; font-weight: 800; }
+.rz-grupo { margin-top: 10px; padding: 8px 10px; border-radius: 10px; border-left: 5px solid var(--g); background: var(--bg-elev); }
+.rz-grupo.nach { --g: var(--c-azul); } .rz-grupo.halb { --g: var(--c-verde); } .rz-grupo.vor { --g: var(--c-naranja); }
+.rz-g-tit { margin: 0 0 6px; font-size: .92rem; }
+.rz-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.rz-chip { cursor: pointer; border: 2px solid var(--g); border-radius: 999px; padding: 3px 10px; font-weight: 800; font-size: .9rem; display: inline-flex; gap: 6px; align-items: baseline; }
+.rz-chip small { font-weight: 600; color: var(--txt-tenue); font-size: .72rem; }
+.rz-chip:hover, .rz-chip:focus { background: var(--g); color: #fff; outline: none; }
+.rz-chip:hover small, .rz-chip:focus small { color: #fff; }
+.rz-pt { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.rz-pt.nach { background: var(--c-azul); } .rz-pt.halb { background: var(--c-verde); } .rz-pt.vor { background: var(--c-naranja); }
+.rz-nota { font-size: .82rem; color: var(--txt-tenue); margin: 8px 0 0; }
+
+.rg { display: grid; grid-template-columns: repeat(auto-fill, minmax(108px, 1fr)); gap: 12px; }
+.rg-item { margin: 0; display: grid; justify-items: center; gap: 4px; text-align: center; }
+.rg-item figcaption { display: grid; gap: 2px; font-size: .85rem; }
+.rg-dig { font-weight: 800; font-family: var(--f-titulo); color: var(--txt-tenue); }
+.rg-es { color: var(--txt-tenue); font-size: .78rem; }
+
+.rl-fila { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: center; }
+.rl-dig { font: 800 2rem var(--f-titulo); margin: 0; letter-spacing: .04em; }
+.rl-etq { font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--txt-tenue); margin: 8px 0 0; }
+.rl-calle, .rl-of { margin: 2px 0 0; font-weight: 700; min-height: 1.4em; }
+.rl-hint, .rl-otra { font-size: .82rem; font-weight: 500; color: var(--txt-tenue); }
+.rl-otra { margin: 4px 0 0; }
+.rl-ctl { display: block; margin-top: 12px; font-weight: 700; }
+.rl-ctl input { display: block; width: 100%; margin-top: 4px; accent-color: var(--c-turquesa); }

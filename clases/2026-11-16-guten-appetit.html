@@ -1,0 +1,1283 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guten Appetit · Clase 16 nov</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 dark:bg-stone-900 dark:text-stone-200 antialiased">
+
+<!-- Barra superior -->
+<header class="sticky top-0 z-20 border-b border-stone-200 dark:border-stone-700 bg-stone-50/95 dark:bg-stone-900/95 backdrop-blur">
+  <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+    <a href="../index.html" class="text-sm text-stone-500 hover:underline">← Deutsch Ilustrado</a>
+    <div class="font-bold">Alemán A1.2 · <span class="text-red-700 dark:text-red-400">Guten Appetit!</span></div>
+    <label class="flex items-center gap-2 text-sm text-stone-500" title="Velocidad de la voz">
+      <span>Voz</span>
+      <input type="range" id="velocidad-voz" min="0.5" max="1.2" step="0.05" value="0.9" class="w-24 accent-red-700">
+    </label>
+    <nav class="flex flex-wrap gap-1 text-sm">
+      <a href="#vocab" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Vocabulario</a>
+      <a href="#tiendas" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Tiendas</a>
+      <a href="#akk" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Akkusativ</a>
+      <a href="#umlaut" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Umlaute</a>
+      <a href="#super" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Supermercado</a>
+      <a href="#mesa" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">En la mesa</a>
+      <a href="#gern" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">möchten/mögen</a>
+      <a href="#errores" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Correcciones</a>
+      <a href="#practica" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Práctica</a>
+      <a href="#transcripcion" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Transcripción</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Aviso de audio: solo aparece si falta la voz alemana -->
+<div id="aviso-voz" hidden class="max-w-5xl mx-auto px-4 pt-4">
+  <div class="p-4 rounded-lg border text-sm bg-red-50 border-red-200 text-red-900 dark:bg-red-900/20 dark:border-red-800 dark:text-red-200">
+    <b>No hay voz alemana en este equipo.</b> El audio sonaría con acento inglés, así que está pausado.
+    En Windows 11: <i>Configuración → Hora e idioma → Idioma y región → Agregar idioma → Deutsch (Deutschland)</i>, marcando <b>Voz</b>; después cerrá el navegador por completo y volvé a abrirlo.
+    En Chrome o Edge con internet también funciona sin instalar nada.
+    <button id="permitir-voz" class="mt-2 block underline">Oír igual (sonará en inglés)</button>
+  </div>
+</div>
+
+<main class="max-w-5xl mx-auto px-4 py-8 space-y-14">
+
+<!-- Resumen -->
+<section class="space-y-4">
+  <p class="text-sm text-stone-500">Clase del 16 nov 2026 · Zoom · 1 h 53 min · Libro: Menschen A1.2, lección "Guten Appetit!"</p>
+  <h1 class="text-3xl sm:text-4xl font-bold tracking-tight">Comidas, compras y el Akkusativ</h1>
+  <div class="grid sm:grid-cols-3 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Vocabulario</b><br>Desayuno, café y pastel, almuerzo y cena. Tiendas y supermercado.</div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Gramática</b><br>Los 4 casos. Akkusativ: solo cambia el masculino (der → den). Umlaute.</div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Para hablar</b><br>Precios, pedir en el súper, frases en la mesa, möchten vs. mögen vs. gern.</div>
+  </div>
+
+  <!-- Leyenda de colores (los mismos de la profe) -->
+  <div class="flex flex-wrap items-center gap-2 text-sm">
+    <span class="text-stone-500">Colores de género (los mismos de la guía):</span>
+    <span class="px-2 py-0.5 rounded bg-red-100 text-red-800 dark:bg-red-900/50 dark:text-red-200">der · masculino</span>
+    <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-200">die · femenino</span>
+    <span class="px-2 py-0.5 rounded bg-green-100 text-green-800 dark:bg-green-900/50 dark:text-green-200">das · neutro</span>
+    <span class="px-2 py-0.5 rounded bg-purple-100 text-purple-800 dark:bg-purple-900/50 dark:text-purple-200">die · plural</span>
+  </div>
+
+  <details class="rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800">
+    <summary class="cursor-pointer px-4 py-3 font-medium">Reglas del curso (lo dijo al inicio y al final)</summary>
+    <div class="px-4 pb-4 text-sm grid sm:grid-cols-2 gap-4">
+      <table class="w-full">
+        <tr class="border-b border-stone-200 dark:border-stone-700"><td class="py-1">Participación en clase</td><td class="text-right font-bold tabular-nums">50%</td></tr>
+        <tr class="border-b border-stone-200 dark:border-stone-700"><td class="py-1">Examen oral</td><td class="text-right font-bold tabular-nums">20%</td></tr>
+        <tr class="border-b border-stone-200 dark:border-stone-700"><td class="py-1">Examen escrito</td><td class="text-right font-bold tabular-nums">20%</td></tr>
+        <tr><td class="py-1">Tareas</td><td class="text-right font-bold tabular-nums">10%</td></tr>
+      </table>
+      <ul class="list-disc pl-5 space-y-1">
+        <li><b>Cámara encendida</b> siempre: cuenta como participación.</li>
+        <li>Se aprueba con <b>80</b>. Curso de 10 semanas, 4 o 5 parciales (oral y escrito el mismo día).</li>
+        <li>Tareas con <b>fecha límite</b>: tarde = 0.</li>
+        <li>Faltas: nota médica o del trabajo.</li>
+        <li>Esta semana no hubo tarea (la plataforma aún no estaba lista).</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<!-- VOCABULARIO -->
+<section id="vocab" class="space-y-5 scroll-mt-24">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <h2 class="text-2xl font-bold">1. Las comidas del día</h2>
+      <p class="text-sm text-stone-500">Aprendé cada sustantivo <b>con su artículo</b>: el artículo no se deduce, se memoriza junto con la palabra.</p>
+    </div>
+    <button id="toggleEs" class="text-sm px-3 py-1.5 rounded border border-stone-300 dark:border-stone-600 hover:bg-stone-200 dark:hover:bg-stone-700">Ocultar español (modo repaso)</button>
+  </div>
+  <div id="leyendaPron" class="p-3 rounded-lg bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-xs text-stone-600 dark:text-stone-300 space-y-1"></div>
+  <div id="vocabGrid" class="grid md:grid-cols-2 gap-4"></div>
+
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Tip: las comidas se arman con "Essen"</b><br>
+      <span class="font-mono">Mittag + Essen = Mittagessen</span> (almuerzo) · <span class="font-mono">Abend + Essen = Abendessen</span> (cena). La palabra compuesta toma el género de la <b>última</b> parte: <i>das</i> Essen → <i>das</i> Mittagessen. Lo mismo con <i>der</i> Apfel + <i>der</i> Saft → <i>der</i> Apfelsaft.
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Tip: -chen siempre es "das"</b><br>
+      <i>das</i> Brötchen, <i>das</i> Würstchen, <i>das</i> Mädchen. El diminutivo <span class="font-mono">-chen</span> vuelve neutra la palabra y casi siempre le pone Umlaut: Brot → Br<b>ö</b>tchen, Wurst → W<b>ü</b>rstchen. Y su plural es igual: ein Brötchen, zwei Brötchen.
+    </div>
+    <div class="p-4 rounded-lg bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Cultura: el pan</b><br>
+      <i>ein belegtes Brötchen</i> = panecito "cubierto" (con mantequilla, queso, jamón). <i>das Butterbrot</i> o <i>die Stulle</i> (Berlín) = rebanada de pan abierta, sin tapa. El Brötchen cambia de nombre por región: <i>Semmel</i> (Baviera, Austria), <i>Schrippe</i> (Berlín), <i>Weckle</i> (Suabia).
+    </div>
+    <div class="p-4 rounded-lg bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Cultura: Kaffee und Kuchen y Abendbrot</b><br>
+      Entre las 15 y las 16 h se toma café con pastel, sobre todo los domingos. Y muchas familias cenan frío: pan, queso, embutido. Por eso a la cena también se le dice <i>das Abendbrot</i> ("pan de la noche"). <i>das Café</i> es el lugar, <i>der Kaffee</i> la bebida.
+    </div>
+  </div>
+</section>
+
+<!-- TIENDAS -->
+<section id="tiendas" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">2. ¿Dónde se compra? <span class="text-base font-normal text-stone-500">die Geschäfte · die Lebensmittel</span></h2>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><div class="font-bold" data-voz data-pron="die Bäckerei">in der Bäckerei</div><div class="text-sm text-stone-500 es">en la panadería</div><div class="text-sm mt-2">Brot, Brötchen, Kuchen</div></div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><div class="font-bold" data-voz data-pron="der Markt">auf dem Markt</div><div class="text-sm text-stone-500 es">en el mercado</div><div class="text-sm mt-2">Obst, Gemüse, Eier, Kartoffeln</div></div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><div class="font-bold" data-voz data-pron="die Metzgerei">in der Metzgerei</div><div class="text-sm text-stone-500 es">en la carnicería</div><div class="text-sm mt-2">Fleisch, Wurst, Schinken</div></div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><div class="font-bold" data-voz data-pron="der Supermarkt">im Supermarkt</div><div class="text-sm text-stone-500 es">en el supermercado</div><div class="text-sm mt-2">de todo: Käse, Getränke, Reis…</div></div>
+  </div>
+  <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 text-sm">
+    <b>Tip: "estar en" vs. "ir a"</b> (en la clase sonó "auf <u>den</u> Markt", ojo):<br>
+    <span class="font-mono" data-voz>Ich bin auf <b>dem</b> Markt.</span> = estoy en el mercado (¿dónde?) · <span class="font-mono" data-voz>Ich gehe <b>zum</b> Markt / auf <b>den</b> Markt.</span> = voy al mercado (¿a dónde?).
+    <span class="font-mono">im</span> = in dem · <span class="font-mono">zum</span> = zu dem · <span class="font-mono">zur</span> = zu der (<i>Ich gehe zur Bäckerei</i>). Esto es Dativ: se ve más adelante, por ahora aprendelo como frase hecha.
+  </div>
+
+  <!-- Lectura Grillparty -->
+  <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3">
+    <h3 class="text-lg font-bold">Lectura: die Einladung zur Grillparty</h3>
+    <p class="text-sm"><i data-voz>„Wir grillen heute Abend bei uns. Kommt ihr?"</i> <span class="es text-stone-500">— Hoy en la noche hacemos parrillada en casa. ¿Vienen?</span> Mario y Elena planean la fiesta y escriben el <b>Einkaufszettel</b> (lista de compras).</p>
+    <div class="grid sm:grid-cols-3 gap-3 text-sm">
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><b>Mario y Elena</b><br>machen den Salat, kaufen die Getränke</div>
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><b>Katrin y Lukas</b><br>kaufen das Fleisch und die Würstchen</div>
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><b>Ya tienen</b><br>Salat (lechuga)</div>
+    </div>
+    <div class="grid sm:grid-cols-2 gap-3 text-sm">
+      <div class="p-3 rounded border border-stone-200 dark:border-stone-600"><b>Zum Markt:</b> die Eier, die Tomaten, die Gurke, ein Brot</div>
+      <div class="p-3 rounded border border-stone-200 dark:border-stone-600"><b>Zum Supermarkt:</b> Käse ("der Käse ist da so teuer"), Öl, die Getränke</div>
+    </div>
+    <p class="text-sm"><b>Frase clave del audio:</b> <span class="font-mono" data-voz>Wir haben kein<u>en</u> Käse mehr.</span> <span class="es text-stone-500">— Ya no tenemos queso.</span> Es Akkusativ masculino: <i>kein → keinen</i> (en la lectura en voz alta se dijo "keine").</p>
+    <details class="text-sm"><summary class="cursor-pointer font-medium">¿Qué responden a la invitación? (A, B o C)</summary>
+      <ul class="mt-2 space-y-1 pl-5 list-disc">
+        <li>A: <i data-voz>Wo seid ihr? Wir warten schon. Das Essen ist gleich fertig.</i> — ¿Dónde están? Ya esperamos. La comida está casi lista.</li>
+        <li class="font-bold">B: <i data-voz>Gerne. Wir kommen und kaufen Fleisch. Bis später.</i> — Con gusto. Vamos y compramos carne. Hasta luego. ✔ (la que dijo la profe)</li>
+        <li>C: <i data-voz>Danke für die Einladung. Wir haben morgen keine Zeit, aber vielleicht am Wochenende.</i> — Gracias por la invitación. Mañana no tenemos tiempo, quizá el fin de semana.</li>
+      </ul>
+    </details>
+    <p class="text-sm"><b>Audio del mercado</b>: <i data-voz>Zwei Kilo Kartoffeln, bitte. · Noch etwas? · Ja, noch vier Bananen und ein Kilo Äpfel. · Haben Sie noch einen Wunsch? · Nein, das ist alles. · Das macht zusammen sieben Euro vierzig.</i></p>
+  </div>
+</section>
+
+<!-- AKKUSATIV -->
+<section id="akk" class="space-y-5 scroll-mt-24">
+  <h2 class="text-2xl font-bold">3. Los casos y el Akkusativ</h2>
+  <p>El alemán tiene <b>4 casos</b>: <b>Nominativ</b>, <b>Akkusativ</b>, Dativ y Genitiv. El caso indica <b>qué papel tiene el sustantivo</b> en la frase, y lo que cambia es la palabra que va delante (artículo, kein, mein…). El Nominativ es la forma "de diccionario", como el infinitivo en los verbos.</p>
+
+  <div class="grid md:grid-cols-2 gap-4">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <div class="font-bold mb-1">Nominativ = quién hace la acción</div>
+      <div class="text-sm text-stone-500 mb-2">Pregunta: <i data-voz>Wer? / Was?</i> · siempre con <b>sein</b> (ist/sind)</div>
+      <div class="font-mono text-sm" data-voz><span class="text-red-700 dark:text-red-300 font-bold">Der</span> Käse ist gut.<br><span class="text-green-700 dark:text-green-300 font-bold">Das</span> Brot ist gut.<br><span class="text-blue-700 dark:text-blue-300 font-bold">Die</span> Gurke ist gut.<br><span class="text-purple-700 dark:text-purple-300 font-bold">Die</span> Tomaten sind gut.</div>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <div class="font-bold mb-1">Akkusativ = la cosa que recibe la acción</div>
+      <div class="text-sm text-stone-500 mb-2">Pregunta: <i data-voz>Wen? / Was?</i> · ¿qué compro?</div>
+      <div class="font-mono text-sm" data-voz>Ich kaufe <span class="text-red-700 dark:text-red-300 font-bold underline">den</span> Käse.<br>Ich kaufe <span class="text-green-700 dark:text-green-300 font-bold">das</span> Brot.<br>Ich kaufe <span class="text-blue-700 dark:text-blue-300 font-bold">die</span> Gurke.<br>Ich kaufe <span class="text-purple-700 dark:text-purple-300 font-bold">die</span> Tomaten.</div>
+    </div>
+  </div>
+
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[560px] text-sm border-collapse bg-white dark:bg-stone-800 rounded-lg overflow-hidden">
+      <thead>
+        <tr class="text-left">
+          <th class="p-2 border-b border-stone-200 dark:border-stone-700"></th>
+          <th class="p-2 border-b border-stone-200 dark:border-stone-700 bg-red-100 dark:bg-red-900/40">masculino</th>
+          <th class="p-2 border-b border-stone-200 dark:border-stone-700 bg-blue-100 dark:bg-blue-900/40">femenino</th>
+          <th class="p-2 border-b border-stone-200 dark:border-stone-700 bg-green-100 dark:bg-green-900/40">neutro</th>
+          <th class="p-2 border-b border-stone-200 dark:border-stone-700 bg-purple-100 dark:bg-purple-900/40">plural</th>
+        </tr>
+      </thead>
+      <tbody class="font-mono">
+        <tr><td class="p-2 font-sans font-bold" colspan="5">Nominativ</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans text-stone-500">definido (bestimmt)</td><td class="p-2">der</td><td class="p-2">die</td><td class="p-2">das</td><td class="p-2">die</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans text-stone-500">indefinido (unbestimmt)</td><td class="p-2">ein</td><td class="p-2">eine</td><td class="p-2">ein</td><td class="p-2 text-stone-400">—</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans text-stone-500">negación</td><td class="p-2">kein</td><td class="p-2">keine</td><td class="p-2">kein</td><td class="p-2">keine</td></tr>
+        <tr class="border-b border-stone-200 dark:border-stone-700"><td class="p-2 font-sans text-stone-500">posesivo</td><td class="p-2">mein / dein</td><td class="p-2">meine / deine</td><td class="p-2">mein / dein</td><td class="p-2">meine / deine</td></tr>
+        <tr><td class="p-2 font-sans font-bold" colspan="5">Akkusativ</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans text-stone-500">definido</td><td class="p-2 font-bold text-red-700 dark:text-red-300">den</td><td class="p-2">die</td><td class="p-2">das</td><td class="p-2">die</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans text-stone-500">indefinido</td><td class="p-2 font-bold text-red-700 dark:text-red-300">einen</td><td class="p-2">eine</td><td class="p-2">ein</td><td class="p-2 text-stone-400">—</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans text-stone-500">negación</td><td class="p-2 font-bold text-red-700 dark:text-red-300">keinen</td><td class="p-2">keine</td><td class="p-2">kein</td><td class="p-2">keine</td></tr>
+        <tr><td class="p-2 font-sans text-stone-500">posesivo</td><td class="p-2 font-bold text-red-700 dark:text-red-300">meinen / deinen</td><td class="p-2">meine / deine</td><td class="p-2">mein / dein</td><td class="p-2">meine / deine</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Regla de oro</b><br>En Akkusativ <b>solo cambia el masculino</b>, y siempre igual: se le agrega una <b>-n</b>.<br><span class="font-mono">der → de<b>n</b> · ein → eine<b>n</b> · kein → keine<b>n</b> · mein → meine<b>n</b></span>
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Verbos con Akkusativ</b><br>
+      brauchen (necesitar), haben (tener), machen (hacer), kochen (cocinar), essen (comer), kaufen (<b>comprar</b>).<br>
+      <span class="text-stone-500">Extra (no se dijo, pero también): trinken, nehmen, möchten, mögen, finden, es gibt.</span>
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Truco para saber el caso</b><br>Si podés cambiar el sustantivo por "<b>lo</b>" en español ("compro el queso" → "<b>lo</b> compro"), es Akkusativ. Si es quien hace la acción, o va con <i>ist/sind</i>, es Nominativ: <span class="font-mono" data-voz>Der Käse ist teuer.</span>
+    </div>
+  </div>
+
+  <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-sm space-y-2">
+    <b>¿Con brauchen va artículo?</b><br>
+    Con plurales y cosas que no se cuentan (queso, carne, agua) normalmente <b>no</b>: <span class="font-mono" data-voz>Wir brauchen Tomaten, Käse und Öl.</span> Con <b>una unidad</b> de algo contable: <span class="font-mono" data-voz>Wir brauchen eine Gurke und einen Apfel.</span> Con <i>kaufen</i> y una cosa concreta: <span class="font-mono" data-voz>Ich kaufe den Käse.</span>
+    <div class="font-mono grid sm:grid-cols-2 gap-x-6 gap-y-1 pt-1">
+      <div data-voz>Wir machen <b class="text-red-700 dark:text-red-300">einen</b> Salat. <span class="font-sans text-stone-500">(der Salat)</span></div>
+      <div data-voz>Wir machen ein belegtes Brot. <span class="font-sans text-stone-500">(das Brot)</span></div>
+      <div data-voz>Wir kochen keine Suppe. <span class="font-sans text-stone-500">(die Suppe)</span></div>
+      <div data-voz>Wir essen das Fleisch. <span class="font-sans text-stone-500">(das Fleisch)</span></div>
+      <div data-voz>Wir kaufen die Getränke. <span class="font-sans text-stone-500">(plural)</span></div>
+      <div data-voz>Wir brauchen <b class="text-red-700 dark:text-red-300">den</b> Schinken. <span class="font-sans text-stone-500">(der Schinken)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- UMLAUTE -->
+<section id="umlaut" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">4. Umlaute: ä · ö · ü</h2>
+  <div class="grid md:grid-cols-2 gap-4">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-sm">
+      <table class="w-full font-mono">
+        <tr class="border-b border-stone-200 dark:border-stone-700"><td class="py-1">der Apfel</td><td data-voz="der Apfel, die Äpfel">→ die <b>Ä</b>pfel</td><td class="font-sans text-stone-500">plural</td></tr>
+        <tr class="border-b border-stone-200 dark:border-stone-700"><td class="py-1">der Saft</td><td data-voz="der Saft, die Säfte">→ die S<b>ä</b>fte</td><td class="font-sans text-stone-500">plural</td></tr>
+        <tr class="border-b border-stone-200 dark:border-stone-700"><td class="py-1">der Markt</td><td data-voz="der Markt, die Märkte">→ die M<b>ä</b>rkte</td><td class="font-sans text-stone-500">plural</td></tr>
+        <tr><td class="py-1">das Brot</td><td data-voz="das Brot, das Brötchen">→ das Br<b>ö</b>tchen</td><td class="font-sans text-red-700 dark:text-red-400">¡otra palabra!</td></tr>
+      </table>
+      <p class="mt-3">El Umlaut <b>no siempre</b> significa plural (Brötchen es un pan pequeño, no "panes"), y no todos los plurales lo llevan (Banane → Bananen).</p>
+      <p class="mt-2 font-mono" data-voz>Wir kaufen Müsli zum Frühstück.<br>Ich kaufe Brötchen in der Bäckerei.<br>Wir brauchen Öl, Käse, Gemüse und Getränke.</p>
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 text-sm space-y-2">
+      <b>Cómo pronunciarlos (truco)</b>
+      <ul class="space-y-1">
+        <li><b class="font-mono text-base">ä</b> ≈ la "e" abierta del español: K<b>ä</b>se ≈ "QUE-se".</li>
+        <li><b class="font-mono text-base">ö</b> = decí <b>"e"</b> y, sin mover la lengua, poné los labios como para "o": Br<b>ö</b>tchen, <b>Ö</b>l.</li>
+        <li><b class="font-mono text-base">ü</b> = decí <b>"i"</b> y poné los labios como para "u": Fr<b>ü</b>hstück, M<b>ü</b>sli.</li>
+        <li><b class="font-mono text-base">ei</b> se lee "ai": <b>Ei</b> = "ai", <b>Ei</b>er = "AI-er". <b class="font-mono">ie</b> se lee "i" larga.</li>
+      </ul>
+      <p><b>Sin teclado alemán:</b> se puede escribir ae, oe, ue (Kaese, Broetchen). En Windows: <span class="font-mono">Alt+0228</span> ä · <span class="font-mono">Alt+0246</span> ö · <span class="font-mono">Alt+0252</span> ü · <span class="font-mono">Alt+0223</span> ß.</p>
+      <p>Palabras del audio de práctica: Einladung, Gäste, hören, Hobby, Glück, Zug, kommen, Wörterbuch, Universität.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SUPERMERCADO -->
+<section id="super" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">5. Einkaufen im Supermarkt</h2>
+  <div class="grid md:grid-cols-2 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <div class="text-xs uppercase tracking-wide text-stone-500 mb-1">1 · El carrito</div>
+      <p class="font-mono" data-voz>– Entschuldigung, ich brauche einen Euro für den Einkaufswagen. Können Sie wechseln, bitte?<br>– Ja, Moment. Hier, bitte.</p>
+      <p class="es text-stone-500 mt-1">Disculpe, necesito un euro para el carrito. ¿Me puede cambiar?</p>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <div class="text-xs uppercase tracking-wide text-stone-500 mb-1">2 · Preguntar el precio</div>
+      <p class="font-mono" data-voz>– Was kostet der Apfelsaft? – 99 Cent.<br>– Und wie viel kostet der Orangensaft? – 1,09 Euro.</p>
+      <p class="es text-stone-500 mt-1">¿Cuánto cuesta el jugo de manzana? ¿Y el de naranja?</p>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <div class="text-xs uppercase tracking-wide text-stone-500 mb-1">3 · En el mostrador (queso y embutidos)</div>
+      <p class="font-mono" data-voz>– Wer kommt dran? – Ich, bitte.<br>– Was möchten Sie? – Ich möchte ein Stück Emmentaler, bitte.<br>– Sonst noch etwas? – Ja, ich nehme noch 150 Gramm Schinken.<br>– Ist das alles? – Ja, danke.</p>
+      <p class="es text-stone-500 mt-1">¿A quién le toca? · ¿Algo más? · ¿Es todo?</p>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <div class="text-xs uppercase tracking-wide text-stone-500 mb-1">4 · Buscar algo · 5 · En la caja</div>
+      <p class="font-mono" data-voz>– Wo finde ich Reis? – Dort rechts.</p>
+      <p class="es text-stone-500">¿Dónde encuentro arroz? — Allá a la derecha. (links = izquierda, geradeaus = derecho)</p>
+      <p class="font-mono mt-2" data-voz>– Ich brauche noch eine Tüte, bitte. – 35 Cent.<br>– Das ist aber teuer!<br>– Das macht dann 18,65 Euro. Brauchen Sie den Kassenzettel? – Ja, bitte.</p>
+      <p class="es text-stone-500 mt-1">Una bolsa · ¡Qué caro! · ¿Necesita el recibo?</p>
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Leer precios</b>
+      <p class="mt-1">Coma para los centavos, punto para los miles (1.000). Se lee "euros + centavos", sin decir "coma":</p>
+      <table class="w-full font-mono mt-2 tabular-nums">
+        <tr class="border-b border-stone-200 dark:border-stone-700"><td class="py-1">0,99 €</td><td data-voz>neunundneunzig Cent</td></tr>
+        <tr class="border-b border-stone-200 dark:border-stone-700"><td class="py-1">1,09 €</td><td data-voz>ein Euro neun</td></tr>
+        <tr class="border-b border-stone-200 dark:border-stone-700"><td class="py-1">2,20 €</td><td data-voz>zwei Euro zwanzig</td></tr>
+        <tr class="border-b border-stone-200 dark:border-stone-700"><td class="py-1">4,30 €</td><td data-voz>vier Euro dreißig</td></tr>
+        <tr class="border-b border-stone-200 dark:border-stone-700"><td class="py-1">7,40 €</td><td data-voz>sieben Euro vierzig</td></tr>
+        <tr><td class="py-1">18,65 €</td><td data-voz>achtzehn Euro fünfundsechzig</td></tr>
+      </table>
+      <p class="mt-2 text-stone-500">Ojo: los números van "al revés": 65 = fünf<b>und</b>sechzig ("cinco y sesenta").</p>
+    </div>
+    <div class="space-y-3">
+      <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+        <b>kostet o kosten</b><br>
+        Singular: <span class="font-mono" data-voz>Das Brot kostet 2,50 €.</span> · Plural: <span class="font-mono" data-voz>Die Bananen kost<b>en</b> 4,30 €.</span><br>
+        Pregunta: <span class="font-mono" data-voz>Was kostet…? / Wie viel kostet…?</span>
+      </div>
+      <div class="p-4 rounded-lg bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+        <b>Cultura del súper alemán</b>
+        <ul class="list-disc pl-5 mt-1 space-y-1">
+          <li>El carrito se desbloquea con una moneda de 1 € (o una ficha, <i>Chip</i>) y te la devuelve al regresarlo.</li>
+          <li><b>Pfand</b>: botellas y latas tienen depósito (8–25 ct). Se devuelven en una máquina del súper y te da un ticket de descuento.</li>
+          <li>Las bolsas se pagan: llevá la tuya. Y en la caja se empaca rápido, ¡nadie te ayuda!</li>
+          <li>Los domingos casi todo está cerrado. Comprá el sábado.</li>
+          <li>Medidas: <i>ein Kilo, 100 Gramm, ein Stück, eine Flasche, eine Packung</i>.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EN LA MESA -->
+<section id="mesa" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">6. En la mesa: die Grillparty</h2>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[520px] text-sm bg-white dark:bg-stone-800 rounded-lg overflow-hidden">
+      <thead><tr class="text-left bg-stone-100 dark:bg-stone-700/50"><th class="p-2">Alguien dice…</th><th class="p-2">Respondés…</th></tr></thead>
+      <tbody class="font-mono">
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2" data-voz>Guten Appetit! <span class="font-sans text-stone-500 es">¡Buen provecho!</span></td><td class="p-2" data-voz>Danke, gleichfalls! <span class="font-sans text-stone-500 es">Gracias, igualmente.</span></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2" data-voz>Schmeckt's? <span class="font-sans text-stone-500 es">¿Está rico?</span></td><td class="p-2" data-voz>Mmh, ja! Das Fleisch schmeckt sehr gut. / Die Würstchen schmeck<b>en</b> sehr gut.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2" data-voz="Möchtet ihr noch etwas?">Möchtet ihr (noch) …? <span class="font-sans text-stone-500 es">¿Quieren (más)…? · a un grupo</span></td><td class="p-2" data-voz>Ja, bitte. / Ja, gerne. Der Kuchen ist sehr lecker. / Die Würstchen sind wirklich lecker.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2" data-voz="Möchtest du noch etwas?">Möchtest du (noch) …? <span class="font-sans text-stone-500 es">¿Querés (más)…? · a una persona</span></td><td class="p-2" data-voz>Nein, danke. Ich esse kein<b>en</b> Fisch / kein Fleisch / keine Gurken.</td></tr>
+        <tr><td class="p-2" data-voz>Und du, Lukas?</td><td class="p-2" data-voz>Nein, danke, ich bin satt. <span class="font-sans text-stone-500 es">Estoy lleno.</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="grid md:grid-cols-3 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800"><b>schmeckt / schmecken · ist / sind</b><br>El verbo concuerda con la comida: <span class="font-mono" data-voz>Der Kuchen schmeckt. Die Würstchen schmecken. Der Salat ist lecker. Die Äpfel sind lecker.</span></div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800"><b>noch = más / todavía</b><br><span class="font-mono" data-voz>Möchtest du noch Kuchen?</span> = ¿Querés más pastel? (ya comiste). Sin <i>noch</i> es la primera vez que te ofrecen.</div>
+    <div class="p-4 rounded-lg bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Brindar</b><br><i>Prost!</i> (con cerveza, informal) · <i>Zum Wohl!</i> (con vino, más formal). Regla alemana: mirar a los ojos al chocar los vasos. Y <i data-voz>"Ich bin satt"</i> es la forma educada de decir "no más": nunca "Ich bin voll" (suena a "estoy borracho").</div>
+  </div>
+</section>
+
+<!-- MÖCHTEN / MÖGEN / GERN -->
+<section id="gern" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">7. möchten · mögen · gern</h2>
+  <div class="grid md:grid-cols-3 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>möchten</b> = quisiera (ahora)<br><span class="font-mono" data-voz>Ich möchte einen Kaffee.</span><br><span class="text-stone-500">Pedir u ofrecer algo en este momento. Verbo modal, más educado que <i>wollen</i>.</span></div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>mögen</b> = me gusta (en general)<br><span class="font-mono" data-voz>Ich mag Schokolade.</span><br><span class="text-stone-500">Gusto por una cosa o persona.</span></div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Verbo + gern</b> = me gusta hacer algo<br><span class="font-mono" data-voz>Ich trinke gern Orangensaft.</span><br><span class="text-stone-500">Gusto por una actividad: comer, beber, cocinar…</span></div>
+  </div>
+
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[520px] text-sm font-mono bg-white dark:bg-stone-800 rounded-lg overflow-hidden tabular-nums">
+      <thead class="font-sans"><tr class="text-left bg-stone-100 dark:bg-stone-700/50"><th class="p-2"></th><th class="p-2">möchten</th><th class="p-2">mögen</th><th class="p-2">essen <span class="font-normal text-stone-500">(irregular)</span></th><th class="p-2">trinken</th></tr></thead>
+      <tbody>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">ich</td><td class="p-2">möchte</td><td class="p-2">mag</td><td class="p-2">esse</td><td class="p-2">trinke</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">du</td><td class="p-2">möchtest</td><td class="p-2">magst</td><td class="p-2 font-bold">isst</td><td class="p-2">trinkst</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">er/sie/es</td><td class="p-2">möchte</td><td class="p-2">mag</td><td class="p-2 font-bold">isst</td><td class="p-2">trinkt</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">wir</td><td class="p-2">möchten</td><td class="p-2">mögen</td><td class="p-2">essen</td><td class="p-2">trinken</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">ihr</td><td class="p-2 font-bold">möchtet</td><td class="p-2">mögt</td><td class="p-2">esst</td><td class="p-2">trinkt</td></tr>
+        <tr><td class="p-2">sie/Sie</td><td class="p-2">möchten</td><td class="p-2">mögen</td><td class="p-2">essen</td><td class="p-2">trinken</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="grid md:grid-cols-2 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Preguntar y responder con gern</b>
+      <div class="font-mono mt-1 space-y-1">
+        <div data-voz>Isst du gern Pizza? <span class="font-sans text-stone-500">(informal)</span> · Essen Sie gern Pizza? <span class="font-sans text-stone-500">(formal)</span></div>
+        <div data-voz>Was trinkst du gern? · Was trinken Sie gern?</div>
+        <div class="text-green-700 dark:text-green-400" data-voz>Ja, sehr gern. · Ja, ich esse gern Pizza.</div>
+        <div class="text-red-700 dark:text-red-400" data-voz>Nein, nicht so gern. · Nein, ich trinke nicht gern Apfelsaft.</div>
+      </div>
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Tip: gern → lieber → am liebsten</b><br>
+      <span class="font-mono" data-voz>Ich trinke gern Tee, lieber Kaffee, aber am liebsten Wasser.</span><br>
+      Me gusta, prefiero, lo que más me gusta. En el audio del restaurante: <span class="font-mono" data-voz>Ich esse nicht gern Fisch. Ich nehme lieber das Steak.</span>
+      <p class="mt-2"><b>gern = gerne</b>: son lo mismo, gerne suena un poco más suave.</p>
+    </div>
+  </div>
+
+  <!-- Audios Gut gesagt: beim Essen -->
+  <div class="space-y-3">
+    <h3 class="text-lg font-bold">Audios: möchten o gern</h3>
+    <div class="grid md:grid-cols-3 gap-3 text-sm">
+      <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+        <div class="text-xs uppercase tracking-wide text-stone-500 mb-1">1 · En el restaurante</div>
+        <p class="font-mono" data-voz>– Guten Tag, was darf ich Ihnen bringen?<br>– Tja, ich weiß auch nicht.<br>– Wir haben heute ganz frischen Fisch.<br>– Ach nein, ich esse nicht gern Fisch. Ich nehme lieber das Steak.<br>– Gerne. Und zu trinken?<br>– Eine Cola, bitte.</p>
+        <p class="es text-stone-500 mt-1">¿Qué le traigo? · Mmm, no sé. · Hoy hay pescado fresco. · No me gusta el pescado, prefiero el bistec. · ¿Y de tomar?</p>
+      </div>
+      <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+        <div class="text-xs uppercase tracking-wide text-stone-500 mb-1">2 · Visita con sed</div>
+        <p class="font-mono" data-voz>– Hallo Maria, komm doch rein! Wie geht's denn?<br>– Gut, ich komme gerade vom Sport. Mensch, habe ich Durst!<br>– Was möchtest du denn trinken? Magst du Orangensaft?<br>– Ja, Orangensaft wäre super.<br>– Moment, bin gleich wieder da.</p>
+        <p class="es text-stone-500 mt-1">¡Pasá! · Vengo del deporte. ¡Qué sed tengo! · ¿Te gusta el jugo de naranja? · Sería genial. · Ya vuelvo.</p>
+      </div>
+      <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+        <div class="text-xs uppercase tracking-wide text-stone-500 mb-1">3 · La pausa y el chocolate</div>
+        <p class="font-mono" data-voz>– Endlich Pause! Möchtest du auch ein Stück Schokolade?<br>– Nein, danke.<br>– Was? Du magst keine Schokolade?<br>– <b>Doch</b>, ich esse sehr gern Schokolade, aber ich mache gerade eine Diät.<br>– Gut, dann kann ich mehr essen.</p>
+        <p class="es text-stone-500 mt-1">¡Por fin pausa! · ¿No te gusta el chocolate? · ¡Sí me gusta!, pero estoy a dieta. · Entonces puedo comer más.</p>
+      </div>
+    </div>
+    <div class="grid md:grid-cols-2 gap-3 text-sm">
+      <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+        <b>Tip: "doch" = ¡sí! (contra una pregunta negativa)</b><br>
+        Si te preguntan en negativo y querés decir que sí, no se usa <i>ja</i>, se usa <b>doch</b>:<br>
+        <span class="font-mono" data-voz>Du magst keine Schokolade? – <b>Doch!</b></span> (¡Claro que sí me gusta!)<br>
+        <span class="font-mono" data-voz>Du magst keine Schokolade? – Nein.</span> (Correcto, no me gusta.)
+      </div>
+      <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+        <b>Tip: Hunger y Durst se "tienen"</b><br>
+        <span class="font-mono" data-voz>Ich habe Hunger. · Ich habe Durst.</span> = tengo hambre / sed (igual que en español, con <i>haben</i>).<br>
+        En la práctica del libro: <span class="font-mono">Der Mann möchte ein … · Die Frau trinkt gern …</span> → <i>möchte</i> = lo que pide ahora, <i>gern</i> = lo que le gusta siempre.
+      </div>
+    </div>
+  </div>
+
+  <!-- Lectura Was essen Sie -->
+  <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3 text-sm">
+    <h3 class="text-lg font-bold">Lectura: Was essen Sie?</h3>
+    <div class="grid md:grid-cols-3 gap-3">
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><b>Familia Hepp</b> (Maria, Nicola, Lina)<br>Desayunan juntos: pan con queso o jamón; Lina, Müsli mit Milch. Al mediodía Lina está en el Kindergarten y Nicola en el trabajo. Maria come en la <i>Kantine</i> (comedor): Nudeln o Suppe. A las 19 h cenan juntos: Fisch oder Fleisch mit Gemüse und Reis oder Kartoffeln.</div>
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><b>Lars y Ben</b><br>De lunes a viernes, desayuno rápido. Vormittags un Joghurt. El fin de semana: Obst (Apfel, Birne, Bananen), "Obst schmeckt gut und ist gesund". Lars mag Brötchen mit Marmelade. Por la tarde Kuchen; de noche Brot, Salat oder Suppe.</div>
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><b>Emma Baumeister</b><br>Zwei Brötchen mit Butter, Käse und Wurst. El fin de semana no desayuna: <i data-voz>Ich schlafe lang.</i> Al mediodía compra un Döner o eine Pizza. De noche cocina pescado, a veces Sushi: <i data-voz>Ich mag asiatisches Essen.</i></div>
+    </div>
+    <div>
+      <b>Palabras de tiempo útiles:</b>
+      <div class="flex flex-wrap gap-2 mt-2 font-mono">
+        <span class="px-2 py-1 rounded bg-stone-100 dark:bg-stone-700" data-voz data-pron="morgens">morgens <span class="font-sans text-stone-500 es">en la mañana</span></span>
+        <span class="px-2 py-1 rounded bg-stone-100 dark:bg-stone-700" data-voz data-pron="vormittags">vormittags <span class="font-sans text-stone-500 es">antes del mediodía</span></span>
+        <span class="px-2 py-1 rounded bg-stone-100 dark:bg-stone-700" data-voz data-pron="mittags">mittags <span class="font-sans text-stone-500 es">al mediodía</span></span>
+        <span class="px-2 py-1 rounded bg-stone-100 dark:bg-stone-700" data-voz data-pron="nachmittags">nachmittags <span class="font-sans text-stone-500 es">en la tarde</span></span>
+        <span class="px-2 py-1 rounded bg-stone-100 dark:bg-stone-700" data-voz data-pron="abends">abends <span class="font-sans text-stone-500 es">en la noche</span></span>
+        <span class="px-2 py-1 rounded bg-stone-100 dark:bg-stone-700" data-voz data-pron="am Wochenende">am Wochenende <span class="font-sans text-stone-500 es">el fin de semana</span></span>
+        <span class="px-2 py-1 rounded bg-stone-100 dark:bg-stone-700" data-voz data-pron="von Montag bis Freitag">von Montag bis Freitag</span>
+        <span class="px-2 py-1 rounded bg-stone-100 dark:bg-stone-700" data-voz>oft · manchmal · meistens <span class="font-sans text-stone-500 es">a menudo · a veces · casi siempre</span></span>
+        <span class="px-2 py-1 rounded bg-stone-100 dark:bg-stone-700" data-voz>allein · zusammen <span class="font-sans text-stone-500 es">solo · juntos</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CORRECCIONES -->
+<section id="errores" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">8. Correcciones <span class="text-base font-normal text-stone-500">errores que aparecieron en clase (alumnos y deslices)</span></h2>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[600px] text-sm bg-white dark:bg-stone-800 rounded-lg overflow-hidden">
+      <thead><tr class="text-left bg-stone-100 dark:bg-stone-700/50"><th class="p-2">Se dijo</th><th class="p-2">Correcto</th><th class="p-2">Por qué</th></tr></thead>
+      <tbody>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Kaufen = cocinar</td><td class="p-2 font-mono font-bold">kaufen = comprar · kochen = cocinar</td><td class="p-2">Desliz al dictar la lista de verbos (1:02:17).</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Ich kaufe = yo puedo encontrar</td><td class="p-2 font-mono font-bold">Ich kaufe = yo compro</td><td class="p-2">"Encontrar" es <i>finden</i>: Wo finde ich Reis?</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Wir haben keine Käse mehr</td><td class="p-2 font-mono font-bold" data-voz>Wir haben keinen Käse mehr</td><td class="p-2"><i>der</i> Käse + haben (Akk.) → keinen. Así dice el audio.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Wir brauchen das Kaffee / das Käse</td><td class="p-2 font-mono font-bold" data-voz>Wir brauchen den Kaffee / den Käse</td><td class="p-2">Los dos son <i>der</i> → en Akkusativ <i>den</i>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Das Kaffee schmeckt sehr gut</td><td class="p-2 font-mono font-bold" data-voz>Der Kaffee schmeckt sehr gut</td><td class="p-2">Sujeto = Nominativ, y Kaffee es masculino.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Das Kuchen schmeckt</td><td class="p-2 font-mono font-bold" data-voz>Der Kuchen schmeckt</td><td class="p-2"><i>der</i> Kuchen.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Katrin und Lukas kaufen die Fleisch</td><td class="p-2 font-mono font-bold" data-voz>… kaufen das Fleisch</td><td class="p-2"><i>das</i> Fleisch (neutro, no cambia).</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Möchtest ihr Kuchen?</td><td class="p-2 font-mono font-bold" data-voz>Möchtet ihr Kuchen?</td><td class="p-2">ihr → -t (möchtet); du → -st (möchtest).</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Die Würstchen… es schmeckt sehr gut</td><td class="p-2 font-mono font-bold" data-voz>Die Würstchen schmecken sehr gut</td><td class="p-2">Plural → schmecken.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Wie essen das Brot</td><td class="p-2 font-mono font-bold" data-voz>Wir essen das Brot</td><td class="p-2"><i>wie</i> = cómo · <i>wir</i> = nosotros. Suenan parecido: "vi" vs "via".</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Wir kochen eine Nudel</td><td class="p-2 font-mono font-bold" data-voz>Wir kochen Nudeln</td><td class="p-2">La pasta va en plural (<i>die Nudeln</i>). La profe lo corrigió con <i>keine Nudeln</i>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">die Mermelade</td><td class="p-2 font-mono font-bold" data-voz>die Marmelade</td><td class="p-2">Con "a": mar-me-LA-de.</td></tr>
+        <tr><td class="p-2 font-mono line-through decoration-red-500">Wir kochen Frühstück</td><td class="p-2 font-mono font-bold" data-voz>Wir machen Frühstück</td><td class="p-2">Las comidas del día se "hacen": <i>Frühstück machen</i>. O el verbo: <i>wir frühstücken</i>.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="text-sm text-stone-500">Extra: <i>die Cola</i> es lo normal en Alemania, pero en el sur y en Austria se dice <i>das Cola</i>. Las dos se entienden.</p>
+</section>
+
+<!-- PRÁCTICA -->
+<section id="practica" class="space-y-4 scroll-mt-24">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <h2 class="text-2xl font-bold">9. Práctica</h2>
+      <p class="text-sm text-stone-500">Escribí la palabra que falta y presioná Enter o "Revisar".</p>
+    </div>
+    <div class="text-sm">Aciertos: <b id="score" class="tabular-nums">0</b> / <span id="total" class="tabular-nums">0</span></div>
+  </div>
+  <div id="ejercicios" class="grid md:grid-cols-2 gap-3"></div>
+
+  <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-sm">
+    <b>Para la próxima clase (lo que dejó pendiente la profe)</b>
+    <ul class="list-disc pl-5 mt-1 space-y-1">
+      <li>Escribí tu <i>Einkaufszettel</i>: <span class="font-mono">Wir kochen …</span> + <span class="font-mono">Wir brauchen …</span> + quién compra qué: <span class="font-mono" data-voz>Ich kaufe die Tomaten und Anna kauft das Fleisch.</span></li>
+      <li>Buscá el precio de 3 productos y decilo en alemán: <span class="font-mono" data-voz>Das Brot kostet zwei Euro fünfzig.</span></li>
+      <li>Respondé por escrito: <span class="font-mono" data-voz>Was isst du gern zum Frühstück? Was trinkst du nicht so gern?</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- TRANSCRIPCIÓN -->
+<section id="transcripcion" class="space-y-3 scroll-mt-24">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <h2 class="text-2xl font-bold">Transcripción completa</h2>
+      <p class="text-sm text-stone-500">Automática (Whisper). Puede tener errores en el alemán que no estaba en las diapositivas.</p>
+    </div>
+    <input id="buscar" type="search" placeholder="Buscar (ej. Käse, Akkusativ)…" class="w-full sm:w-72 px-3 py-2 rounded border border-stone-300 dark:border-stone-600 bg-white dark:bg-stone-800 text-sm">
+  </div>
+  <p id="conteo" class="text-xs text-stone-500"></p>
+  <div id="tx" class="max-h-[70vh] overflow-y-auto rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 divide-y divide-stone-100 dark:divide-stone-700 text-sm"></div>
+</section>
+
+</main>
+
+<footer class="max-w-5xl mx-auto px-4 py-8 text-xs text-stone-500">Resumen hecho a partir de la grabación y la transcripción de la clase del 16 nov 2026.</footer>
+
+<!-- Archivos de la guía que reutiliza esta página: voz (audio) y pronunciaciones del Kap. 4 -->
+<script src="../assets/js/core/app.js"></script>
+<script src="../assets/js/core/store.js"></script>
+<script src="../assets/js/core/voz.js"></script>
+<script src="../assets/js/data/libro-kap4-vocabulario.js"></script>
+
+<script type="text/plain" id="txData">
+Transcripción — clase de alemán (Zoom 2026-11-16)
+Generada automáticamente con Whisper large-v3; puede tener errores.
+
+[00:00:57] Guten Abend. Guten Abend.
+[00:01:03] Ok, vamos a esperar unos minutos por los compañeros y vamos a comenzar.
+[00:02:12] Hallo, guten Abend, Miss. Hallo, guten Abend.
+[00:02:26] Buenas noches. Buenas noches.
+[00:02:57] Ok, ya vamos a conectar. Sólo está una persona terminando de conectar y vamos a comenzar.
+[00:03:22] Ok, entonces vamos a comenzar. Bienvenidos otra vez a alemán, esta vez en el A1.2.
+[00:03:35] Vamos a hablar de las reglas de esta clase un poco antes de comenzar con la clase.
+[00:03:45] Todavía no está el curso en la plataforma, entonces en este caso hay que esperar un momento, pero hoy sí vamos a tener clases, solo que la tarea no va, no se va, no la voy a enviar hoy, la voy a colocar para la siguiente clase, ¿ok?
+[00:04:07] Entonces, vamos a tener, es necesario tener la cámara encendida durante la clase. Esta es una clase seria, aquí estamos aprendiendo alemán, no estamos en un webinar así aprendiendo sobre algo o solo escuchando a alguien hablar, necesitamos tener la cámara encendida porque eso cuenta como participación en la clase, ¿ok? Para tener los puntos de participación en la clase.
+[00:04:35] ¿Cómo están divididos los puntos? Los puntos están divididos en 50% participación en clase.
+[00:04:44] Entonces, si usted no viene a clase, es bien difícil, aunque vea la grabación, tener esos puntos, ¿ok?
+[00:04:54] Entonces, eh, parte de esos cincuenta, el cincuenta por ciento, se, se, eh, coloca la, el, la nota en cien, pero el, el por ciento que tiene es cincuenta por ciento de la nota es participación en clase y, eh, los exámenes, veinte por ciento examen verbal, veinte por ciento examen escrito, y diez por ciento
+[00:05:24] Tareas, ok? Y todo eso suma 100%. Entonces, si usted no viene, es bien difícil poder tener los puntos de participación en clase porque no estaba aquí, aunque vea la grabación y haga la tarea, pero no estaba aquí, ok? Entonces, si necesita faltar a la clase, entonces, por favor, enviar una excusa, si estaba enfermo, una excusa médica, si era por algo del trabajo,
+[00:05:55] Nota del trabajo, pero no solamente faltar y ya, ¿ok? Y entonces, vamos a tener entre cuatro a cinco parciales, porque esto es, este curso es diez semanas, entonces cuatro o cinco parciales aproximadamente, vamos a hacer entre cuatro y cinco exámenes, verbales y escrito, ¿ok?
+[00:06:20] Las tareas, vamos a colocar una fecha límite de tareas para evitar, como el, el,
+[00:06:31] eh, no ustedes directamente, pero sí pasó mucho el curso anterior que las personas no se conectaban, no hacían tareas, y el último día, el día del examen MIS, no puedo traer la plataforma.
+[00:06:44] Entonces, eso no lo vamos a hacer en este momento. Cada tarea va a tener una fecha límite y si no lo entregó antes o en esa fecha, entonces tiene cero en esa asignación, ¿ok?
+[00:07:01] Los días de examen también, si necesita, el verbal y el escrito es en el mismo día. Si necesita,
+[00:07:11] Necesita, si no puede venir por alguna razón, igual, si está enfermo, nota médica. Si es por algo el trabajo, nota del trabajo.
+[00:07:20] Y así va a ser los puntos, ¿ok? Entonces, por favor, encendemos todas las cámaras.
+[00:07:28] Y vamos a comenzar la clase.
+[00:07:38] Un momento, por favor. Voy a compartir mi pantalla.
+[00:09:11] Está silenciada.
+[00:09:26] Hola, ¿me escuchan?
+[00:09:30] ¿Sí? Ok.
+[00:09:32] Ok, entonces voy a compartir otra vez.
+[00:09:39] Ok, entonces vamos, el tema es Guten Appetit! Vamos a hablar sobre comidas y bebidas, ok?
+[00:09:45] Entonces vamos a hablar sobre, por ejemplo, desayuno, almuerzo, cena, ok?
+[00:09:51] ¿Ok? Y algunos otros, eh, eh, eh, comidas. Entonces, vamos a comenzar con Frühstück. ¿Ok? Esto se pronuncia Frühstück. Frühstück y significa desayuno. ¿Ok? Entonces, para desayuno generalmente tenemos, por ejemplo, die Banane, die Banane, el banano, der Orangensaft,
+[00:10:21] Der Orangensaft, el jugo de naranja.
+[00:10:26] Das Müsli, das Müsli, el cereal.
+[00:10:32] Der Joghurt, der Joghurt, el yoghurt.
+[00:10:38] Der Tee, der Tee, el té.
+[00:10:43] Ok? Entonces, después, aquí también sigue. Die Milch, die Milch, la leche, der Käse, der Käse, el queso, die Marmelade, die Marmelade, el, eh, mermelada, generalmente este es de cítricos, cuando son de
+[00:11:14] Entonces, das Ei, das Ei, el huevo, das Brötchen, das Brötchen, es el, esto es como un pan, pequeño, esto, ven aquí donde estoy mostrando, vean los momentos, ok, esto, esto es un Brötchen, ok?
+[00:11:46] Ok, muy bien. Entonces, ok. Entonces, esto es lo que generalmente se come de desayuno. Ok, solo voy a borrar aquí un momento.
+[00:12:02] Esos son como los desayunos populares en Alemania. Ok, generalmente también se come
+[00:12:08] Un beleg des Brötchen, que es un Brötchen con mantequilla, se le puede colocar, eh, queso, o también está, cuando se toma un pan que aquí tiene el Brötchen y se coloca aquí bota, mantequilla, y después se le puede colocar queso, el quese, se le puede colocar schinken, significa jamón,
+[00:12:38] Y entonces se deja abierto, no se cierra, eso se llama ä, Butterbrot, o se llama Stühle, ok?
+[00:12:47] Entonces, esto era Frühstück, ok?
+[00:12:51] Entonces tenemos, por ejemplo, Kaffee und Kuchen, ok?
+[00:12:56] Entonces, la hora del café o del pastel, ok?
+[00:13:02] En una reunión, por ejemplo, cuando personas dicen vamos a tomar un café,
+[00:13:05] Café. Entonces, aquí está. Der Kaffee. Der Kaffee. No es café. Café es el lugar donde se va a tomar esto, pero el producto, la bebida es café. Der Kaffee.
+[00:13:23] Der Kuchen, der Kuchen es el pastel, die Sahne, die Sahne es la crema que se le coloca al café, al café, entonces aquí die Schokolade, die Schokolade, el chocolate,
+[00:13:43] Der Keks. Der Keks es la galleta. Der Zucker. Der Zucker es el azúcar. Ok? Entonces, esto era de el café y el pastel. Entonces, después del Frühstück tenemos el Mittagessen. Mittagessen es almuerzo. Ok?
+[00:14:13] Entonces, para Mittagessen tenemos der Apfelsaft, der Apfelsaft, el jugo de, de, de, de manzana, der Apfelsaft, die Kartoffeln, die Kartoffeln, die Kartoffeln son las papas.
+[00:14:32] Papas. En Alemania, papas es súper popular. Es, personas comen papas con casi todo. Entonces, se dice que un alemán auténtico sabe hacer mínimo 100 recetas con papas. Das Salz, das Salz, la sal. Der Pfeffer, der Pfeffer, el pimienta.
+[00:15:02] Das Gemüse, das Gemüse, los vegetales.
+[00:15:10] Das Wasser, das Wasser, el agua.
+[00:15:17] Der Essig, der Essig.
+[00:15:21] Essig es el vinagre.
+[00:15:23] El vinagre para la ensalada.
+[00:15:25] y das Öl, das Öl es el aceite.
+[00:15:32] Die Cola, die Cola es la Coca-Cola.
+[00:15:38] Generalmente nosotros de corto decimos die Cola.
+[00:15:42] Y das Fleisch, das Fleisch es la carne.
+[00:15:48] carne. Ok. Entonces ese es Mittagessen. ¿Qué significaba Mittagessen?
+[00:16:00] Amuerzo. Amuerzo. Ok. Ahora tenemos Abendessen. Abendessen es la cena. Ok. Y para cena tenemos
+[00:16:10] Tenemos die Butter, die Butter, la mantequilla, pero este es el, el que es amarillo, el, como la barra que es amarilla, eh, das Brot, das Brot, el pan, die Tomate, die Tomate, el Tomate, die Gurke, die Gurke, el pepino, y...
+[00:16:37] Der Salat. Der Salat es la lechuga.
+[00:16:43] Die Suppe. Die Suppe es la sopa.
+[00:16:48] Die Wurst. Die Wurst es el, el, la salchicha.
+[00:16:56] Y der Schinken. Der Schinken es el jamón. Ok? Entonces, estas son las opciones que tenemos para desayuno, almuerzo y cena.
+[00:17:20] Ok.
+[00:17:21] Ok, que ya los escuchamos entonces.
+[00:17:30] Ok, entonces aquí tenemos estos opciones. Por ejemplo, in der Bäckerei. Bäckerei es la panadería.
+[00:17:44] Auf den Markt. Es en el mercado. In der Metzgerei. Metzgerei es los que cortan la carne.
+[00:17:58] Im Supermarkt. Es el supermercado. Ok, entonces vamos a escribir
+[00:18:05] esta tabla aquí. Vamos a hacerlo como una tabla. In der Bäckerei. Auf den Markt.
+[00:18:13] Die Metzgerei im Supermarkt. Ok? Y aquí estas palabras vamos a escribir cuál encontramos en cuál lugar. Por ejemplo, das Brot lo encontramos, o lo podemos comprar, en die Bäckerei.
+[00:18:33] Bäckerei, ¿qué significa? Panadería. Gracias. De nada.
+[00:19:08] Dijo. Sí, diga. Puedes repetir la indicación, por favor. OK. Vamos a escribir, vamos a
+[00:19:17] Entonces, en una tabla vamos a escribir in der Bäckerei, en la panadería, auf dem Markt, en el mercado, in der Metzgerei, donde cortan la carne, im Supermarkt, en el supermercado, ok? Entonces, todas estas cosas, ¿dónde las podemos encontrar?
+[00:19:35] Ok.
+[00:19:39] Gracias. De nada.
+[00:20:12] ¿En el mercado qué significaba? En el mercado.
+[00:20:20] Gracias. De nada.
+[00:23:09] Ok, ya terminamos.
+[00:23:17] Vamos a encender, por favor, todas las cámaras.
+[00:23:34] Ich kaufe significa yo puedo encontrar, ¿verdad? Ich kaufe. Ich kaufe, ja.
+[00:23:53] Sebastian, Kenzi y Annette, vamos a encender cámaras, por favor.
+[00:24:21] Ok. Entonces, ¿ya estamos listos? Entonces, estos son Geschäfte, estos son negocios, ¿ok?
+[00:24:31] Tiendas, por ejemplo, Bäckerei, el Markt, Metzgerai, y Supermarkt, ok? Entonces, el, estos que mencionamos anteriormente son Lebensmittel, son, cómo se diría en español, lo que se compra en el súper, o se compra en todos estos lugares...
+[00:24:59] Dispensa. Dispensa es, ¿no? Sí, entonces, estos se llaman Lebensmittel. Ok. Muy bien.
+[00:25:15] Vamos a continuar entonces.
+[00:25:46] Un momento.
+[00:26:14] Ok, entonces vamos a
+[00:26:18] Continuar. Comptia, eh, van a venir. Entonces, die Einladung es la invitación. Okay? Die Einladung es la invitación. Eh, vamos a leer esta, este nachricht, okay? Este, este mensaje que vio alguien a otra persona.
+[00:26:43] Wir grillen heute Abend bei uns. Kommt ja! Vamos a asar hoy en la noche, en la casa de nosotros. Van a venir?
+[00:27:02] Ok. So. Entonces, Mario und Elena planen eine Grillparty. Mario y Elena están planeando
+[00:27:13] fiesta de, para, de azar, karte, ok? Hören und lesen, porque vamos a leer este, esta conversación. Schreiben Sie den Einkaufszettel. Ok, vamos a leer y vamos a escuchar y vamos a escribir la lista de cosas que ellos tienen que ir a comprar, ok? Entonces, vamos a comenzar a leer Sibila.
+[00:27:42] Wir machen? Wir machen das und kaufen die Getränke.
+[00:27:51] Und Katrin und Lukas kaufen das Fleisch und die Würstchen.
+[00:27:56] Mhm. Dilsson, lea el siguiente.
+[00:28:06] Und Katrin und Lukas kaufen das Fleisch und die Würstchen.
+[00:28:13] Ah, okay. Was brauchen wir noch für den Salat? Haben wir alles?
+[00:28:20] Okay.
+[00:28:22] Ehm, olvide decir, wir machen den Salat und kaufen die, vamos a hacer la ensalade y vamos a comprar las bebidas.
+[00:28:30] Salat en este caso puede significar, como dije anteriormente, lechuga o también la ensalada completa, okay?
+[00:28:38] Depende de cómo se usa en la oración.
+[00:28:43] Und Lukas kaufen die Fleisch und die Würstchen, ok?
+[00:28:48] ¿Qué es Fleisch?
+[00:28:53] Carne. Carne. ¿Qué es Würstchen?
+[00:28:57] Salchichas. Salchichas, ok, muy bien.
+[00:29:01] Ok, ¿was brauchen wir noch? ¿Qué necesitamos más para la ensalada?
+[00:29:06] ¿Haben wir alles? ¿Tenemos todo? Ok.
+[00:29:11] Ok. Ani, lea, por favor, el siguiente. Moment. Moment. Salad haben wir und wir brauchen Tomaten, Eier, Öl und eine Gurke. Auch Kasse. Wir haben keine Kasse mehr. Und, ah, Getränke. Wir haben auch keine Getränke.
+[00:29:39] Ok. Ehm, moment, salat haben wir, eh, wir brauchen, ok, tenemos, pero necesitamos tomaten, en este caso lo estamos usando el salat como lechuga, ok, sí tenemos lechuga, pero necesitamos tomaten, aya, ¿qué es aya?
+[00:30:01] Huevos. Hay es uno, huevos, haya es dos, o más, huevos.
+[00:30:07] Öl, aceite, und eine Gurke, un pepino, ach, und Käse, también, perdón, queso.
+[00:30:16] Wir haben keine Käse mehr, ja, no tenemos queso.
+[00:30:20] Und Getränke, wir haben auch keine Getränke, tampoco tenemos Getränke, bebidas.
+[00:30:34] Gut, ich gehe zum Markt und kaufe dir Eier, die Tomaten und die Gurke, Gurke, Gurkeplatte, und ein Brot kaufe ich auch, der Käse ist da, so teuer.
+[00:30:52] Kaufst du den Käse im Supermarkt? Ok.
+[00:30:59] Hazel?
+[00:31:04] Ja, im Team ich gehe zum Supermarkt und kaufe Käse und die Getränke.
+[00:31:21] Ok. Gut, ich gehe zum Markt und kaufe die Eier. Está bien, voy a ir al mercado a comprar los huevos, tomate, el pepino y pan. También voy a comprar. El queso es muy caro allá, entonces lo voy a comprar en el supermercado. Sí, cierto. Voy al supermercado y voy a comprar queso, aceite y dique tres.
+[00:31:47] Las bebidas. ¿Ok? Entonces, ¿qué cosas necesitan ellos comprar?
+[00:31:59] ¿Alguien hizo la lista?
+[00:32:18] Ok, ocupamos das Fleisch, que es carne, die Würschen, die Würschen, que son las salchichas, para la salat,
+[00:32:30] Y ocupamos lo que son tomate, ¿cómo se pronuncia mis? Tomate. ¿Cómo se pronuncia los huevos?
+[00:32:41] Ayá. Ayá. ¿Y el aceite? Öl.
+[00:32:46] O también ocupamos queso. Queso.
+[00:32:52] Y, eh, getränke, bebidas. Solo eso anoté.
+[00:32:58] Ok. ¿Alguien anotó algo más? Brot. Brot, ajá. ¿Y qué más? Tomate. Und die Getränke. Ok, muy bien.
+[00:33:42] Para esta, esta, este mensaje. Wir grillen heute Abend. Bei uns kommt ihr.
+[00:33:49] Vamos a hacer un asado en la noche, van a venir.
+[00:33:53] ¿Cuál sería la respuesta? Entonces está. Wo seid ihr? Wir waren schon da. Essen ist gleich fertig.
+[00:33:59] ¿Dónde están? Estábamos ahí. La comida está casi lista.
+[00:34:03] Gerne. Wir kommen und kaufen Fleisch. Bis später. Muy bien.
+[00:34:08] Vamos a ir y comprar carne hasta más tarde. Danke für die Einladung. Wir haben morgen keine Zeit, aber vielleicht am Wochenende. Gracias por la invitación. No tenemos tiempo mañana, pero tal vez en el fin de semana. ¿Cuál sería la respuesta que probablemente dicen ellos?
+[00:34:29] Vamos a escribir en el chat, ¿ok? Pero escriban mensaje privado. Para mí, entonces escriban A, B o C. En el chat de Zoom, no en el chat de WhatsApp, ¿ok?
+[00:34:52] ¿Qué pensamos que es? A, B o C.
+[00:35:20] Ok, entonces, vamos a ver.
+[00:35:32] Un momento, no puedo quitar el chat. Ok, listo.
+[00:35:59] Ok, entonces vamos a escuchar.
+[00:36:51] Wir machen den Salat und kaufen die Getränke und Katrin und Lukas kaufen das Fleisch und die Würstchen.
+[00:36:59] Okay. Was brauchen wir noch für den Salat? Haben wir alles?
+[00:37:04] Moment. Salat haben wir. Ähm, wir brauchen Tomaten, Eier, Öl und eine Gurke. Ach, und Käse. Wir haben keinen Käse mehr.
+[00:37:22] Ah, Getränke. Wir haben auch keine Getränke. Gut. Ich gehe zum Markt und kaufe die Eier, die Tomaten und die Gurke. Und ein Brot kaufe ich auch. Der Käse ist da so teuer. Kaufst du den Käse im Supermarkt?
+[00:37:41] Ja, stimmt. Ich gehe zum Supermarkt und kaufe Käse, Öl und die Getränke.
+[00:37:47] Und dann gehen wir ins Café Amadeus und trinken einen Kaffee. Okay? Ja, das ist eine gute Idee. Also dann, bis gleich. Vier.
+[00:38:06] Kommen Sie nur näher. Bei mir gibt es die besten Sachen. Hier, probieren Sie mal das Obst. Alles super frisch. Und nicht teuer.
+[00:38:15] Ja, bitte, was kann ich für Sie tun? Wir brauchen Kartoffeln. Zwei Kilo, bitte. Ah ja, da haben wir gerade ein Angebot. Hier, bitteschön. Noch etwas? Ja, noch vier Bananen und ein Kilo Äpfel. Bananen und Äpfel. Haben Sie noch einen Wunsch? Nein, das ist alles, danke. Das macht dann zusammen sieben Euro vierzig.
+[00:38:44] Ok. Más adelante pienso gastar la respuesta de eso. Pero es probable que la respuesta es el, el B. Ok. Ok. Entonces, vamos a ver aquí.
+[00:39:09] Tenemos dos casos, tenemos cuatro casos en alemán, cuatro casos gramaticales, ok? El nominativ, akusativ, dativ y genitiv, ok? El nominativ es, podemos pensar que es como donde comienza todo, así como en verbos el infinitivo es el verbo antes de conjugarlo, el nominativ es como antes de cambiarlo, ok?
+[00:39:37] El... Entonces, el nominativ se usa... Los cuatro casos se usan para ver qué es el rol del sustantivo en una oración, ¿ok?
+[00:39:51] Entonces, esto, para ver qué rol tiene el sustantivo, afecta los artículos que tiene ese sustantivo, ¿ok?
+[00:39:59] Recordamos que los artículos es die, der, das, los definidos y los indefinidos, ein, eine, kein, keine, y tenemos también los pronombres personales, no, perdón, los posesivos, mein, meine, dein, deine, para decir, por ejemplo, que algo es mío o de otra persona. Entonces, todas esas tres cosas se cambian según es el artículo.
+[00:40:26] Por ejemplo, nominativ, Käse es de a Käse, okay? Das Brot, die Gurke, die Tomaten, este siempre en, eh, todos los sustantivos que son en plural van a tener el die, okay? Entonces masculino, neutral, femenino y plural, okay? Pero cuando cambiamos a acusativo, en este caso,
+[00:40:57] Verbo kaufen, el verbo comprar, y esto funciona según el verbo que estamos usando, ¿ok? Entonces, los casos gramaticales nos van a decir cuál es el rol del sustantivo en una oración, pero para poder ver eso, vamos, es muy relacionado con cuál es el verbo que se está usando, ¿ok? Porque diferentes verbos hacen que el sustantivo tenga diferentes rol en la oración. El mismo sustantivo
+[00:41:27] Acusativo. En el caso de kaufen vamos a usar acusativo. Vamos a usar acusativ. Entonces, en lugar de dea va a ser den. En acusativo solamente va a cambiar el masculino.
+[00:41:48] Entonces, para esto vamos a ir, voy a quitar esto un momento.
+[00:42:14] Ok.
+[00:42:37] Ok, entonces, ya un momento, voy a conectar esto, ya voy a explicar los casos.
+[00:43:20] Ok.
+[00:43:30] Ok, entonces están los pronombres personales.
+[00:43:38] Un momento.
+[00:43:46] No, perdón, no los pronombres personales, los artículos.
+[00:43:52] Ok, entonces tenemos los artículos en alemán, tenemos los bestimmte Artikel.
+[00:44:04] Que son die, der, das y el, die plural.
+[00:44:16] Tenemos los unbestimmte.
+[00:44:26] Que son ein, eine, kein, keine, ok?
+[00:44:41] Y están los, los, eh, possessive, los artículos posesivos.
+[00:44:52] Goss. Possessivpronomen.
+[00:45:00] Estos es, vamos a usar solamente mein, meine, mío y tú, mi y tú, ok?
+[00:45:10] Ok, meine, dein. Y esto otro día vamos a aprender cuáles son para cada uno.
+[00:45:22] Deine. Ok. Entonces, todo esto cambia según cuál es el caso. Ok? Entonces...
+[00:45:39] Vamos a hacer, vamos a buscar un marcador color azul, uno rojo, uno verde y uno amarillo o naranja, ¿ok? Vamos a hacer los cuadrados. Voy a hacer todos con rojo porque de esto no se va a ver mucho los otros colores con un background, con un
+[00:46:03] fondo color negro pero los vamos a hacer este azul este rojo después este verde y este amarillo o naranja
+[00:46:35] Ok. Y aquí arriba vamos a escribir, esto va a ser nominativ.
+[00:46:44] Ok. Entonces, en nominativ, el bestemte artikel, la B para bestemte va a ser der,
+[00:47:01] Unbestimmte. Va a ser ein. Para el posesivo, mein. Un momento. Voy a quitar. Ok. Los vamos a hacer así mejor.
+[00:47:26] Este es el Bestimmte, este es el Unbestimmte, y este es el Possesivo. Va a ser mein y dein, para los dos possessivos, ok?
+[00:47:36] En el, eh, este es para masculino, para femenino va a ser die, va a ser eine.
+[00:47:46] Keine, aquí olvidamos poner keine, el negat, el, cuando no hay, keine, kein, perdón, no keine, kein, ok, aquí, keine y meine, deine, ok.
+[00:48:12] Ok, el verde cuando es das, va a ser ein, kein, mein, dein. Ok, aquí es die, en plural, eine no se puede, este no se puede,
+[00:48:53] Escribimos esto.
+[00:49:18] Ya lo escribimos.
+[00:50:13] Ok, ¿listo? Ok. Entonces, estos son en nominativo, en nominativ.
+[00:50:33] Ahora aquí vamos a hacer los de Akkusativ. Entonces igual vamos a hacer los cuadrados.
+[00:51:16] Ok, entonces en Akkusativ vamos a hacer los cuadrados otra vez, mismos colores.
+[00:51:35] Ok, este es azul, para Dea. Rojo. Verde. No van a escribir los nombres de los colores, son los colores que los van a pintar.
+[00:51:56] Ok, entonces el azul que en nominativ es DEA va a cambiar, entonces en akusativ va a ser DEN. Ok, entonces en el definido, en el indefinido, einen.
+[00:52:19] einen, en el, también keinen, en el posesivo, meinen, y deinen, ¿ok? En el rojo, que es die, va a quedar igual, die, eine, keine,
+[00:52:46] Deine, deine, deine, en el das, queda igual, das, ein, kein, nein, dein y en el di plural, queda igual, no hay aquí.
+[00:53:18] Okay, esto es acusativo. Como podemos ver, solamente éste cambia. Éste es el único que cambia, éste, en acusativo, en acusativ, okay?
+[00:53:47] Ok, voy a dar un minuto más para escribir, después continuamos.
+[00:54:21] Ok, ¿ya terminamos?
+[00:54:29] Estoy en mute otra vez. No, no, no, perdón. No, no estoy en mute. Ok.
+[00:54:57] Ok, entonces estos son, en acusativ, como podemos ver, solamente esto cambia.
+[00:55:05] En lugar de der, vamos a usar den. En lugar de ein, vamos a usar einen. En lugar de kein, keinen.
+[00:55:12] De mein, meinen. Y en lugar de dein, deinen.
+[00:55:16] ¿Ok? Solamente esto va a cambiar.
+[00:55:25] Entonces continuamos con la página.
+[00:56:01] Ok, entonces, como podemos ver,
+[00:56:05] Si usamos la palabra, el, perdón, el verbo, kaufen, sería den. Cambia den porque vamos a usar acusativo, ¿ok?
+[00:56:16] Como podemos ver aquí, der Käse ist gut, el queso está bien, pero aquí si yo voy a usar ich kaufe den Käse,
+[00:56:25] entonces lo tengo que cambiar a acusativo. Esto es lo que yo decía, depende de cuál verbo tiene
+[00:56:33] Aquí en la oración es cuál caso vamos a usar, ¿ok? Aquí ist es el verbo, ser o estar, es nominativo siempre, y verbo como kaufen es acusativo, ¿ok?
+[00:56:46] Kaufen, helfen, no, helfen no. Kaufen, haben y todos estos usan acusativo.
+[00:56:58] Ok, ¿entendemos?
+[00:57:05] No los puedo ver. Momento. Sí. Sí? OK. Está, bueno, está bien. Entonces, ¿was brauchen Sie für das Essen?
+[00:57:19] Wir kochen eine Suppe. Wir brauchen Tomaten und Fleisch. Ich kaufe die Tomaten und Anna, ähm, kauft das Fleisch, imagino, ok?
+[00:57:36] Entonces, aquí está una oración como lo podemos usar.
+[00:57:44] Vamos a escribir qué vamos a cocinar, ok? Por ejemplo, ich koche, kochen es cocinar, ok?
+[00:57:56] Ich koche eine Suppe, voy a cocinar una sopa.
+[00:58:01] via Brauchen, para esto necesitamos, o nosotros necesitamos, tomaten, Fleisch, y entonces, para ver, cuál es, cuál era el artículo, momento, dónde estaba esto, lo escribieron en la página anterior, o no? No. Ok.
+[00:59:07] Ok, vamos a hacer un screenshot, un, así, de pantalla de esta parte, por favor, donde pueden ver los sustantivos y los artículos.
+[00:59:26] Ok, ya lo hicimos.
+[00:59:34] Ok, entonces ahora vamos a regresar aquí.
+[01:00:05] Ok, entonces vamos a escribir este texto. Wir kochen, y qué van a cocinar, ok?
+[01:00:12] Ok, eine Suppe, ähm, o puede ser, eh, wir kochen Pasta, oder wir kochen, ehm, o puede ser, wir kochen Frühstück, momento.
+[01:00:42] Entonces, en lugar de kochen, si vamos a usar como Frühstück y todo esto, podemos usar, por ejemplo, wir machen Frühstück, wir machen Mittag, vamos a hacer desayun, vamos a hacer almuerzo, vamos a hacer cena, ok?
+[01:00:56] Y qué se puede cocinar en esos, en esos momentos, ok?
+[01:01:06] ¿Y cuáles son los ingredientes? Vía Brauchen, ok. Entonces, cuando vamos a hacer una lista o cuando vamos a mencionar los ingredientes con vía Brauchen, necesitamos, ok, Brauchen es necesitar, no decimos generalmente, necesito el tomate, necesito el queso, solo
+[01:01:34] queso, tomate, eh, pepino, necesito, eh, pollo, decimos sin el artículo, ¿no? Entonces está bien. Cuando decimos voy a comprar, ich kaufe, entonces sí con el artículo. Ich kaufe, usted diga que usted va a comprar uno de los ingredientes o dos de los ingredientes y otra persona va a comprar el otro, ¿ok?
+[01:02:07] Entonces, para referencia, estos son los verbos, antes de hacer eso, estos son los verbos que usan acusativo.
+[01:02:17] Brauchen, que es necesitar. Haben, que es tener. Machen, que es hacer. Kochen, que es cocinar. Essen, que es comer. Kaufen, que es cocinar.
+[01:02:31] Vamos a hacer un screenshot, por favor, de esta parte.
+[01:02:40] Entonces, estos verbos usan acusativ. Pero recuerden que el acusativ no significa que
+[01:02:49] van a escribir den o einen en todos. Tiene que ver qué artículo tiene la palabra. Entonces,
+[01:02:56] Entonces, antes de hacer esto, vamos a hacerlo más simple, ¿ok? Vamos a decir, por ejemplo,
+[01:03:03] eh, wir brauchen, y que, ¿ok? Wir brauchen,
+[01:03:11] eh, eine Gurke,
+[01:03:14] o wir brauchen eine, generalmente con brauchen, si no se menciona el artículo como el, el tomate, se, un tomate, ¿no? Vamos a decir que necesitamos uno de cada uno.
+[01:03:24] Entonces, wir brauchen uno y la lista de que necesita. Wir haben, y lo que tienen, wir machen, por ejemplo, wir machen einen Salat, porque es der Salat, si sería, por ejemplo, Brot, belegtes Brot, entonces no sería einen, ok?
+[01:03:54] Sería un beleg de brot, porque es das Brot.
+[01:03:58] Wir kochen keine Suppe, es die Suppe.
+[01:04:03] Wir essen das Fleisch, igual, es das, no, no, no, cambiar, den.
+[01:04:09] Wir kaufen die Getränke, igual.
+[01:04:12] Solo lo que tiene der, va a cambiar a den.
+[01:04:18] Einen, keinen, meinen, deinen, ok?
+[01:04:22] Entonces, vamos a hacer, vamos a hacer, cada uno de ustedes va a seleccionar uno de estos y me va a decir una oración, ¿ok? Pero sin usar lo que ya está aquí. Van, van a usar otras cosas, ¿ok? Por ejemplo, no me van a decir, wir brauchen eine Gurke, porque esto ya está aquí. Seleccione otra cosa que puede necesitar, ¿ok?
+[01:04:51] Vamos a comenzar con Ángel.
+[01:05:01] Cualquier oración, cualquiera de estos verbos, pero no con lo que está ya aquí en la página.
+[01:05:12] Vamos a ver...
+[01:05:23] Wir machen einen Kaffee.
+[01:05:29] Wir machen einen Kaffee. Muy bien, excelente.
+[01:05:33] Hazel?
+[01:05:44] Me voy a ir con...
+[01:05:49] A ver, a ver. ¿Cuál puedo elegir? ¿Cuál puedo elegir?
+[01:05:53] Ehm, wir brauchen, ehm, das Kaffee.
+[01:06:02] Wir brauchen das Käse. ¿O qué dijo, perdón?
+[01:06:12] Kaffee.
+[01:06:14] Kaffee, ok. ¿Cuál es el artículo de café?
+[01:06:19] Aquí sí me aclara si es das o si usa el masculino mismo.
+[01:06:27] Café, no, no lo hacía, no estaba, un momento, vamos a ver.
+[01:06:31] No me recuerdo bien. A ver.
+[01:06:36] Un momento, ya le voy a mostrar otra vez esta página.
+[01:06:47] No está aquí, ok, cierto, ok.
+[01:06:55] Sí, entonces... Ah, entonces voy a cambiarlo.
+[01:07:00] Voy a decir... Café, pero no, no está en esa que ustedes hicieron el screenshot. Ok.
+[01:07:05] Ok, entonces, wir brauchen das Brot. Wir brauchen das Brot, ok, muy bien.
+[01:07:15] Un momento. Ok.
+[01:07:20] Amy Torres?
+[01:07:27] Wir kochen eine Nudel.
+[01:07:31] Ajá, wir kochen...
+[01:07:35] Ehm, eine Nudel, no, porque sería como un, un, un pequeño como de pasta, pero solo uno.
+[01:07:50] Puede ser algo que se hace solo uno. Wir kochen...
+[01:07:54] O puede ser ninguno. Wir kochen keine Nudelsi.
+[01:07:59] No vamos a cocinar ninguna pasta.
+[01:08:02] Entonces sería, wir kochen keine Nudeln.
+[01:08:07] Correcto.
+[01:08:11] Ok, Sibylla?
+[01:08:16] Wie essen das Brot? Wie essen das Brot? Muy bien. Sebastian?
+[01:08:26] Wie essen die Pizza? Wie essen...?
+[01:08:32] Die Pizza. Die Pizza, ajá, muy bien.
+[01:08:38] Bien. Dilsson?
+[01:08:42] Wir brauchen ein Brot und einen Apfel.
+[01:08:48] Wir brauchen ein Brot und...?
+[01:08:50] Einen Apfel.
+[01:08:53] Apfel. Muy bien. Kenzie?
+[01:09:06] Schinken, wir brauchen den schinken, okay? Annette? No está, okay. Entonces, continuamos.
+[01:09:29] Okay. Entonces, como decía, estos son los verbos que necesitan, que son en acusativo, okay? En acusativo. Entonces, estos, todo lo que tiene DEA, vamos a cambiarlo a den, einen, keinen, meinen und deinen, okay? Entonces, vamos a hacer...
+[01:09:56] Que vamos a dejar esto para más tarde porque hasta el momento no podemos decir como más platos, ¿no? Entonces vamos a continuar y después regresamos a eso.
+[01:10:07] Ok, entonces tenemos aquí los umlaute. Los umlautes son estos puntos que están sobre estas letras.
+[01:10:15] Así, los únicos que pueden tener umlaute es el a, el o y el u, que se pronuncia con el umlaut, se pronuncia ä, ö, ü, ¿ok?
+[01:10:27] Entonces, vamos a ver, aquí tenemos apfel, es uno, cuando son dos o más, eppel, ¿ok?
+[01:10:36] Cuando es uno, es saft, el jugo, saft, cuando son dos o más, säfte, ¿ok?
+[01:10:45] Brot, es el pan, grande, y el pequeño, Brötchen, ok?
+[01:10:53] Markt, mercado, dos o más, Märkte.
+[01:11:02] Entonces, aquí está, por ejemplo,
+[01:11:04] wir kaufen Müsli zum Frühstück.
+[01:11:09] Vamos a comprar cereal para el desayuno.
+[01:11:12] Uno. Ich kaufe Brötchen in der Bäckerei. Compro pan en la panadería.
+[01:11:21] Wir brauchen Öl, Käse, Gemüse und Getränke.
+[01:11:30] Ok? Ok, vamos a ver, vamos a escuchar el audio de esto.
+[01:11:54] Apfel, Äpfel. Saft, Säfte. Brot, Brötchen. Markt, Märkte.
+[01:12:13] Wir kaufen Müsli zum Frühstück. Wir kaufen Müsli zum Frühstück.
+[01:12:20] Ich kaufe Brötchen in der Bäckerei. Ich kaufe Brötchen in der Bäckerei.
+[01:12:26] Wir brauchen Öl, Käse, Gemüse und Getränke. Wir brauchen Öl, Käse, Gemüse und Getränke.
+[01:12:49] Entonces, ahora vamos a escuchar otro audio.
+[01:13:16] Einladung.
+[01:13:18] Einladung.
+[01:13:20] Gäste.
+[01:13:22] Gäste.
+[01:13:25] Hören.
+[01:13:27] Hören.
+[01:13:29] Hobby.
+[01:13:30] Hobby.
+[01:13:33] Glück.
+[01:13:34] Glück.
+[01:13:37] Zug.
+[01:13:38] Zug.
+[01:13:41] Kommen.
+[01:13:43] Kommen.
+[01:13:46] Wörterbuch.
+[01:13:51] Universität.
+[01:14:01] Ok.
+[01:14:02] Entonces algunas de estas palabras tenían umlaut y otros no.
+[01:14:07] Ok?
+[01:14:14] Siempre que tenga el umlaut, quiere decir que son dos, ¿verdad?
+[01:14:19] ¿Cómo dos? O sea, dos objetos o dos, dos seres, pues.
+[01:14:26] El plural, no, no, no siempre. Por ejemplo, en esta lista, aquí apfel y epfel sí, singular y plural.
+[01:14:35] Singular, plural. Pero este no es el singular, este no es el plural de este. Son diferentes, solamente que es, son similares las palabras, pero uno tiene umlaut y el otro no. Brot es el pan, el normal, el que usted compra que es como grande, tamaño normal, con el que puede, por ejemplo, cortarlo y hacer sándwich. Brötchen son pequeños, entonces
+[01:15:05] No es que este es el plural de este, son dos cosas diferentes.
+[01:15:08] Aquí sí, singular, plural.
+[01:15:13] Eh, este, cereal y desayuno.
+[01:15:17] Sí.
+[01:15:19] Pero no, no siempre cuando tienen los dos puntos es el plural.
+[01:15:23] Es, eh, depende de la palabra.
+[01:15:29] Y no todos los plural tienen también umlaut.
+[01:15:33] Sólo algunos.
+[01:15:37] Ok.
+[01:15:39] Entonces, continuamos aquí.
+[01:15:44] Einkaufen im Supermarkt.
+[01:15:47] Vamos a escuchar el audio.
+[01:15:49] Y vamos a ver cuál de estas fotos.
+[01:15:58] Ok. Creo que así los...
+[01:16:03] Ok. Tal vez. Ok.
+[01:16:19] Tomate. Köchin. Markt.
+[01:16:49] Ok, das ist diese Entschuldigung. Ich brauche einen Euro für den Einkaufswagen.
+[01:16:56] Einkaufswagen es el carrito que usamos cuando vamos al súper para colocar todo lo que estamos comprando en ese carrito. En alemán se llama Einkaufswagen, entonces le está pidiendo si tiene un, para cambiar, para tener un euro, porque en Europa hay que colocar un euro para separarlos. Están como todos unidos con una cadena, entonces si no se coloca, entonces no se puede separar y eso es para garantizar que las personas van a llevar
+[01:17:26] ¿Puedo cambiarlo otra vez? ¿Dónde tiene que estar y no dejarlo solamente en el estacionamiento? Ok. Entonces, ä, können Sie wechseln bitte? ¿Puede cambiarlo, por favor? Él tiene, no tiene el euro, necesita las monedas, entonces necesita cambiar dinero y ella dice sí, ok, un momento, aquí está, gracias. Ok, vamos con el siguiente.
+[01:17:57] Entschuldigung, was kostet der Apfelsaft? 99 Cent.
+[01:18:03] Und wie viel kostet der Orangensaft? 1,09 Euro.
+[01:18:10] Ok, perdón, cuánto, disculpe, cuánto cuesta el jugo de manzana, 99 cents, y el jugo de naranja, un euro nueve. Ok, siguiente.
+[01:18:31] Tres. ¿Quién viene? Yo, por favor. ¿Qué quieren? Quiero un pedacito de Emmental, por favor. ¿Alguna otra cosa? Sí, tomo 150 gramos de pan.
+[01:18:54] ¿Es das alles? Ja, danke.
+[01:19:01] Ok, wer kommt dran? ¿Quién sigue? Ich bitte, yo por favor, was möchten Sie? ¿Qué, qué, qué quiere?
+[01:19:11] Primero, ich möchte ein Stück Emmentaler, bitte, Kirchhund Emmentaler. Sonst noch etwas, algo más. Ja, ich nehme noch hundertfünfzig Gramm Schinken. También voy a comprar ciento cincuenta gramos de jamón. ¿Es das alles? ¿Esto es todo? Ja, danke. Sí, gracias. Ok, siguiente.
+[01:19:36] Vier.
+[01:19:40] Entschuldigung, wo finde ich Reis?
+[01:19:42] Dort rechts.
+[01:19:44] Danke.
+[01:19:47] Ok, entschuldigung, donde, disculpe, donde encuentro el arroz?
+[01:19:51] ¿Qué significa dort rechts o rechts? ¿Qué significa?
+[01:19:59] A la derecha, pero dort no sé qué.
+[01:20:02] Dort ist allá. Entonces, allá a la derecha.
+[01:20:08] Ok, danke. Y el siguiente.
+[01:20:32] Das ist aber teuer. Das ist aber teuer. Also gut.
+[01:20:35] Das macht dann 18,65 Euro. Brauchen Sie den Kassenzettel?
+[01:20:40] Ja, bitte.
+[01:20:44] Danke, auf Wiedersehen.
+[01:20:46] Auf Wiedersehen.
+[01:20:52] Okay, entonces, ich brauche noch eine Tüte, bitte.
+[01:20:57] Necesito, por favor, una bolsa, por favor.
+[01:21:02] 35 Cent, aquí tiene, le cuesta 35 Cent. Wie bitte? Perdón, 35 Cent, pero esto es bien caro.
+[01:21:12] Ok, está bien. Das, dann macht es 18,65 Euro. Entonces, su total es 18,65 Euro.
+[01:21:25] Brauchen Sie den Kassensättel?
+[01:21:30] Ya vete. Necesita, ok? Necesita el recibo? Sí, por favor.
+[01:21:37] Ok? Ok. Entonces, ¿tenemos preguntas con esto?
+[01:21:49] ¿Algunas palabras que no entendemos?
+[01:21:54] No? Ok.
+[01:22:06] Ok, entonces vamos a investigar. Ustedes pueden investigar. Vamos a hacer cinco minutos. Pueden investigar cuál es el precio de algún, algo, por ejemplo, pan, huevos, tomate, algo de eso.
+[01:22:30] Y después vamos a decir, por ejemplo, vamos a hacer un diálogo, y vamos a decir el precio, y...
+[01:22:40] Pero vamos a investigar, o piensen en algo, y cuánto puede ser el precio, cuando decimos esto cuesta, das kostet.
+[01:22:54] Ok.
+[01:23:03] Ok, entonces, con eso de das kostet, con los precios, cuando es singular, das kostet o es kostet, para singular, cuando es plural, kosten, ok?
+[01:23:32] Kostet, es para singular. Kostet, eh, perdón, kosten, es plural. Plural, por ejemplo.
+[01:24:01] Kostet 2,50€. Ok?
+[01:24:11] Y en, este es en singular y en plural, die Bananen kosten vier Euro dreißig, por ejemplo, ok? Así se usa esto.
+[01:24:39] Así. Entonces, Kostet para singular, Kostel para plural.
+[01:24:48] Ok.
+[01:24:51] Entonces, vamos a continuar.
+[01:24:53] Continuar.
+[01:25:04] Ok, entonces, ¿cómo se leen los precios?
+[01:25:09] Ok, recordamos que los precios los colocamos no con punto, ok, los colocamos con una coma.
+[01:25:19] Por ejemplo, uno coma cero nueve dos coma veinte cero punto coma noventa y nueve, ¿ok? En lugar del punto, porque el punto es para indicar los mil, ¿ok? Entonces, se lee igual como cuando usted lee la hora en en formato de veinticuatro horas, que cuando lo ve así, por ejemplo, vamos a hacer este, que es un euro nueve, entonces, ein, oigo,
+[01:25:49] Neun, ok? Ein Euro neun, zwei Euro zwanzig, neunneunneunzig Cent, ok?
+[01:26:01] Así se leen entonces esto, igual como el ahora.
+[01:26:05] ¿Tenemos preguntas hasta el momento?
+[01:26:09] No? Ok.
+[01:26:45] Ok, entonces ya estamos aquí en The Grill Party.
+[01:26:51] Ok, Schmeckt's. Tiene buen sabor en lo que están cocinando. Vamos a ver.
+[01:27:26] Fünf. Ich brauche noch eine Tüte, bitte.
+[01:27:31] Eins. Guten Appetit! Danke, gleichfalls.
+[01:27:36] Schmeckt's? Mmm, ja. Das Fleisch schmeckt sehr gut.
+[01:27:53] Guten Appetit, es lo que se dice cuando alguien está comiendo, es un español buen provecho. Danke, gleichfalls, gracias, igual. Schmeckt's? Tiene buen sabor? Ja, das Fleisch schmeckt sehr gut, la carne tiene buen sabor. Ok, el siguiente...
+[01:28:15] Möchtet ihr noch ein Würstchen? Ja, gerne. Die Würstchen sind wirklich lecker.
+[01:28:22] Und du, Lucas? Nein, danke, ich bin satt.
+[01:28:35] Möchtet ihr noch ein Würstchen? Quiere una salchicha? Ja, gerne. Die Würstchen sind wirklich lecker.
+[01:28:44] Las salchichas están realmente, tienen buen sabor. Und du, Lucas? Nein, danke, ich bin satt. No, gracias, estoy satt. Es cuando ya comemos mucho, ya no queremos más.
+[01:29:00] Ok. Entonces, continuamos.
+[01:29:09] 3. Möchtest du Salad? Nein, danke. Ich esse keine Gurken.
+[01:29:21] Möchtest du Salat? Nein, danke, ich esse keine Gurke. Quiere ensalada? No, gracias, no como pepinos.
+[01:29:34] Entonces...
+[01:29:38] Cuando queremos preguntar a alguien si quiere algo, vamos a usar möchten, ok? Möchten es un verbo, ese se le llama los verbos modales, los que se usan en una oración también se pueden usar con otros verbos, ok?
+[01:29:59] En este caso, por ejemplo, lo vamos a usar como quiere algo. Möchtet ihr? Quieren ustedes? Y noch es si todavía quieren algo más.
+[01:30:12] Möchtet ihr? Möchtet ihr Kaffee? Möchtet ihr Käse? Möchtet ihr noch Fleisch? Möchtet ihr noch Brot?
+[01:30:25] Y cuando es con du, möchtest du? Se puede usar möchtest du o möchtest du noch? O quiere, eh, cuando alguien ya comió, por ejemplo, le damos un pastel a alguien, ok? Y le vamos, le queremos preguntar si quiere más pastel. Möchtest du noch kuchen? Entienda, así se usa el noch, ok? Entonces, eh, danke, ja, bitte.
+[01:30:56] Guten Appetit! Danke, gleichfalls. Möchtest du oder ihr, depende. Ja, bitte. Schmeckt's? Sehr gut.
+[01:31:10] Das Kuchen schmeckt sehr gut. Aquí lo que es. Ja, gerne. Aquí war lo que es. Ist sehr lecker. Nein, danke. Ich esse kein, no, yo no como y otro ingrediente.
+[01:31:25] Nein, danke, ich bin satt, ok? Entonces, vamos a hacer una conversación y vamos a preguntarnos estas cosas, ok? Ángel, vamos a imaginar que estamos en el grill party comiendo, ok? Ángel, Guten Appetit!
+[01:31:43] Danke, gleichfalls. Möchtest du noch Kuchen?
+[01:31:50] Ja, bitte. Schmeckt's? Sehr gut.
+[01:31:55] Ja, entonces tiene que decir, der Kuchen.
+[01:32:00] ¿Cómo, perdón?
+[01:32:01] Tiene que, ja, bitte, y aquí lo que es, der Kuchen schmeckt sehr gut.
+[01:32:08] Aquí están estos tres puntos, porque es depende del, del, del, la ingrediente o la, la comida o bebida de la que está hablando.
+[01:32:17] Ok. Usted no dijo ninguna comida.
+[01:32:22] Sí, yo le pregunté si quería pastel. Möchtest du Kuchen?
+[01:32:26] Ah, disculpe. Sí, no problema.
+[01:32:30] Ja, bitte. Ja, bitte. Kuchen gut.
+[01:32:38] Schmeckt sehr gut.
+[01:32:40] Schmeckt sehr gut.
+[01:32:42] Schmeckt sehr gut. Schmeckt es singular, schmecken plural. Ist es singular, sind plural. Depende de lo, de lo que se está hablando. Ok, eh, muy bien. Ahora usted seleccione a alguien para preguntar.
+[01:32:58] Wilson. Wilson, Guten Appetit! Danke, gleichfalls.
+[01:33:12] Sanne? B, perdón. Kuchen.
+[01:33:16] Sí, pero vamos a usar en este caso, Möchtest du? Porque le está preguntando él directamente.
+[01:33:22] Möchtest ihr? Es cuando usted está hablando con un grupo de personas.
+[01:33:25] Perdón, perdón.
+[01:33:26] No hay problema.
+[01:33:28] Möchtest du Kuchen?
+[01:33:34] Ja, bitte, der Kuchen schmeckt sehr gut.
+[01:33:39] Ajá.
+[01:33:42] Ahora usted pregúntele a alguien.
+[01:33:46] Le voy a preguntar a... a Sibila.
+[01:33:52] Guten Appetat.
+[01:33:54] Appetit.
+[01:33:55] Appetit.
+[01:33:57] Sibila.
+[01:33:58] Danke, gleichfalls.
+[01:34:02] Möchtest du...
+[01:34:07] die Tomate?
+[01:34:10] Nein, danke, ich esse keine Tomaten.
+[01:34:15] Aha, muy bien.
+[01:34:22] Anni, guten Appetit!
+[01:34:27] Danke, gleichfalls.
+[01:34:31] Möchtest du...
+[01:34:36] Ehh, Würstchen?
+[01:34:43] ¿Cuál dijo?
+[01:34:45] Würstchen.
+[01:34:48] Salchichas.
+[01:34:54] Ehh, ja, bitte.
+[01:34:57] Ay, se me olvida esa palabra.
+[01:34:58] Die Würstchen.
+[01:35:03] Ja, bitte, die Würste.
+[01:35:07] Es schmeckt sehr gut.
+[01:35:09] Schmecken sehr gut.
+[01:35:14] No sé quién falta.
+[01:35:18] Hazel falta, Sebastian falta y Kenzie.
+[01:35:23] Ah, gehen Sie. Guten Appetit.
+[01:35:34] No está, entonces selecciona otra persona.
+[01:35:38] ¿Quién más falta, disculpe?
+[01:35:42] Eh, Sebastian y Hazel.
+[01:35:45] Bueno, Sebastian, guten Appetit.
+[01:35:50] Es cierto? Danke, gleichfalls.
+[01:35:54] Möchtest du die Mermelade?
+[01:36:02] Ja, bitte. Mermelade schmeckt sehr gut.
+[01:36:07] Mhm.
+[01:36:14] Hazel, guten Appetit! Hallo, danke, gleichfalls.
+[01:36:24] Möchtest du Kaffee? Kaffee?
+[01:36:30] Ja, bitte. Das Kaffee schmeckt sehr gut.
+[01:36:38] Ok, muy bien. Eh, ya participaron todos, ¿no? Ok, muy bien. ¿Tenemos preguntas?
+[01:36:49] No? Ok.
+[01:36:55] Entonces, aquí por ejemplo vamos a escuchar el audio. Der Mann möchte ein.
+[01:37:02] Nein, el hombre quiere un. Y aquí die Frau trinkt gern. Estas dos no son igual. Möchten es cuando una persona quiere algo y cuando tenemos la palabra gern es que nos gusta. Por ejemplo, trinkt, que ella le gusta tomar. Puede ser café, puede ser té, ¿no?
+[01:37:31] Y aquí está Möchten, otra vez. Entonces, vamos a escuchar.
+[01:37:41] Gutgesagt beim Essen.
+[01:37:45] Prost!
+[01:37:46] Zum Wohl!
+[01:37:48] Eins.
+[01:37:51] Guten Tag, was darf ich Ihnen bringen?
+[01:37:54] Tja, ich weiß auch nicht.
+[01:37:56] No. Wir haben heute ganz frischen Fisch. Ach nein, ich esse nicht gerne Fisch. Ich nehme lieber das Steak. Gerne. Und zu trinken? Eine Cola, bitte. Ok. Zwei.
+[01:38:25] Hallo, Maria. Komm doch rein. Wie geht's denn? Gut, ich komme gerade vom Sport. Mensch, habe ich Durst.
+[01:38:33] Was möchtest du denn trinken? Magst du Orangensaft? Ja, Orangensaft wäre super.
+[01:38:38] Super. Moment, bin gleich wieder da.
+[01:38:52] Endlich Pause. Möchtest du auch ein Stück Schokolade? Nein, danke.
+[01:38:59] Was? Du magst keine Schokolade? Doch, ich esse sehr gerne Schokolade, aber ich mache gerade eine Diät.
+[01:39:09] Bueno, entonces puedo comer más.
+[01:39:17] Bien, entonces...
+[01:39:20] Sabemos la diferencia cuando decimos
+[01:39:23] möchte, alguien möchte
+[01:39:26] und alguien trinkt etwas gern
+[01:39:29] oder gern essen
+[01:39:32] entre gern y möchten, entendemos la diferencia.
+[01:39:34] Conferencia? Sí? Ok. Muy bien.
+[01:39:49] Entonces, con gern tenemos aquí essen, trinken Sie gern, por ejemplo, essen Sie gern pizza, trinken Sie gern Orangensaft.
+[01:40:02] Aquí con du. Isst du gern Pizza? Trinkst du gern Orangensaft?
+[01:40:09] Was essen Sie gern? Isst du gern?
+[01:40:17] Oder was essen Sie gern? Was isst du gern? Cuando es formal.
+[01:40:22] Formal. Was trinken Sie gern? Und was essen Sie, eh, was trinkst du gern? Ok?
+[01:40:38] Entonces, aquí está, este es formal, este es informal, formal otra vez, y este es informal, ok?
+[01:40:47] Ok, entonces. Ja, sehr gern. Cuando sí, me gusta. Por ejemplo, trinkst du gern Orangensaft? Ja, sehr gern. Ok.
+[01:40:57] Isst du gern Pizza? Ja, ich esse Pizza gern. Ja, ich, trinkst du Orangensaft? Ja, ich trinke Orangensaft gern.
+[01:41:08] Cuando no? Nein, nicht so gern. No me gusta.
+[01:41:12] Trinkst du Apfelsaft? Nein, nicht so gern. No me gusta mucho tomar jugo de manzana.
+[01:41:19] Ich esse Pizza. Nicht gern. Ich trinke Orangensaft. Nicht gern.
+[01:41:28] Ok?
+[01:41:31] Entonces, vamos a hacer un, vamos a escribir esto en el cuaderno, la conjugación de möchten.
+[01:42:42] OK. ¿Tenemos preguntas hasta el momento? No? OK. Entonces, vamos a ver aquí.
+[01:42:58] Was essen Sie? Maria, Nicola und Lina Hepp. Wir frühstücken morgens zusammen. Desayunamos en las mañanas juntos.
+[01:43:12] Mein Mann und ich essen Brot mit Käse oder Schinken. Mi esposo y yo comemos Pan con Queso o con Jamón.
+[01:43:26] ist Müsli mit Milch. Lina come Cereal con Leche. Am Mittag ist Lina im Kindergarten. En el, en el, eh, en el mediodía come Lina en el Kinder und Nicolás ist in der Arbeit. Y Nicolás come en el trabajo.
+[01:43:52] trabajo. Nur ein Brötchen, solamente come un Brötchen. Ich esse in der Kantine oft Nudeln oder eine Suppe. Ella kommt in der Kantine, Kantine ist lo que, que aquí se llama Cafeteria, en alemán Kantine, come generalmente Nudel con una sopa.
+[01:44:12] Nachmittags esse ich manchmal ein Stück Schokolade. En las tardes, algunas veces, como un pedazo de chocolate.
+[01:44:22] Abends, um sieben, essen wir dann alle zusammen. En la noche, a las siete, comemos todos juntos.
+[01:44:32] Juntos. Wir mögen gerne Fisch oder Fleisch mit Gemüse und Reis oder Kartoffeln.
+[01:44:40] Nos gusta comer mucho pescado o carne con vegetales y arroz o papas.
+[01:44:53] Und wir trinken gern Saft und Wasser. Y nos gusta tomar agua y jugo.
+[01:45:02] Ok. Am Montag, von Montag bis Freitag verstecke ich nur schnell und allein. De lunes a viernes desayuno rápido y sola.
+[01:45:15] Ich bin schon um halb sechs wach. Ya estoy despierta a las seis, a las cinco y media. Ya estoy despierta. Vormittags esse ich dann oft noch einen Joghurt.
+[01:45:32] Antes del mediodía como generalmen, ok, como frecuentemente un yoghurt,
+[01:45:37] aber am Wochenende essen wir zusammen,
+[01:45:40] pero en los fines de semana comemos juntos.
+[01:45:43] Zum Frühstück mag ich sehr gerne Obst.
+[01:45:46] En el desayuno me gustan mucho frutas,
+[01:45:52] Apfel, Birne oder Bananen.
+[01:45:56] Manzana, Peras o Bananas.
+[01:45:59] Obst schmeckt gut und ist gesund. Los frutas tienen buen sabor y son saludables. Lars mag Brötchen mit Marmelade. Lars le gusta el, Lars le gusta el, el, eh, Brötchen con mermelada.
+[01:46:19] Salada.
+[01:46:19] Mittags essen wir meistens nicht.
+[01:46:22] Generalmente no comemos en el mediodía.
+[01:46:24] Am Nachmittag mögen wir gern Kuchen.
+[01:46:28] Nos gusta comer Pastel und abends essen wir oft Brot.
+[01:46:34] Y en las noches comemos generalmente Pan, Salad oder eine Suppe.
+[01:46:40] Ensalada o una sopa.
+[01:46:42] Ok, entonces son ellos dos, Lars y Ben.
+[01:46:45] Aquí está Emma Baumeister.
+[01:46:49] Zum Frühstück esse ich zwei Brötchen.
+[01:46:53] Desayuno como dos Brötchen.
+[01:46:55] Mit Butter, mit Butter, Käse und Wurst.
+[01:46:59] Con mantequilla, queso y salchicha.
+[01:47:02] Am Wochenende frühstücke ich am Morgen nicht.
+[01:47:08] En los fines de semana no desayuno en la mañana.
+[01:47:11] Ich schlafe lang, porque duermo hasta tarde.
+[01:47:15] Mittags kaufe ich einen Döner oder eine Pizza. Para almuerzo compro un Döner o una Pizza.
+[01:47:25] Ich habe nur wenig Zeit und esse allein. Tengo muy poco tiempo y como sola.
+[01:47:32] Am Abend koche ich oft Fleisch, ä, Fisch, perdón, en las noches cocino pescado, manchmal mache ich auch Sushi, algunas veces también hago Sushi. Ich mag asiatisches Essen, lecker, me gusta la comida asiática.
+[01:47:49] Ok. Entonces, aquí tenemos de mögen la conjugación.
+[01:47:58] Möchten y mögen no es la misma cosa, es diferente, ¿ok? Möchten es preguntarle a alguien si quiere algo y mögen es que a alguien le gusta algo, ¿ok? Entonces esta es la conjugación, vamos a escribirla, por favor.
+[01:49:38] Ok, listo. Entonces, ¿tenemos alguna pregunta hasta el momento?
+[01:49:55] Ok, entonces voy a recordar las reglas de la clase solo porque algunos de ustedes conectaron tarde, entonces tal vez no las escucharon, ok? En este curso necesitamos mantener todo el tiempo la cámara encendida durante estamos en clase,
+[01:50:15] Si tenemos la cámara apagada, no, no, no podemos estar así porque también estar, estar aquí en el, en la clase es parte de la participación, ¿ok? Los puntos se dividen en cincuenta por ciento es participación en clase, veinte por ciento examen oral, veinte por ciento examen escrito, y el diez por ciento tareas, ¿ok? Entonces, si usted no viene,
+[01:50:58] Hoy no tenemos los, los, no está el curso hasta el momento, pero esperamos que para la próxima semana ya va a estar listo, ya van a poder entrar, si tenemos la cámara apagada durante la clase, no vamos a tener
+[01:51:15] Todos los puntos, ¿ok? Si no, si participan un poco, tal vez tienen un poco de puntos, pero no van a ser muchos, y recuerden que este curso se pasa con ochenta, eh, ochenta por ciento, ¿ok? Eso puede afectar en el final, eh, su nota final, ¿ok? Entonces, desde la siguiente clase, espero que todos tengan la cámara encendida. Si no puede venir a clase, entonces, necesita un una excusa médica,
+[01:51:53] Esta semana, porque no podemos entrar a la plataforma, no hay tarea, pero la siguiente semana sí, y las tareas van a tener una fecha límite también, ¿ok? Ok, ¿tenemos preguntas hasta el momento? ¿No? Ok. Yo tenía una con las tareas.
+[01:52:17] Siempre va a ser con la plataforma anterior o vamos a hacer una nueva? Porque esa plataforma da muchos problemas a lo largo de las tareas, todos los problemas porque no se suben o porque no hay nada para subir o cosas así, entonces tenés la consulta.
+[01:52:31] Pero la plataforma es, usted solo va a la tarea y hace click y ahí como que usted puede arrastrar el documento o lo puede abrir.
+[01:52:52] Ahorita vamos a esperar que ya está, cuando ya está listo el curso, vamos a entrar y ya les voy a explicar. Ok? Entonces, si no hay más preguntas, vemos en la siguiente semana. Siempre es el mismo link que van a usar para conectarse, ok? Ok, tschüss!
+[01:53:17] Adiós.
+
+</script>
+
+<script>
+// ---------- Vocabulario ----------
+const G = { der: 'bg-red-100 text-red-800 dark:bg-red-900/50 dark:text-red-200',
+            die: 'bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-200',
+            das: 'bg-green-100 text-green-800 dark:bg-green-900/50 dark:text-green-200',
+            pl:  'bg-purple-100 text-purple-800 dark:bg-purple-900/50 dark:text-purple-200' };
+const VOCAB = [
+  { titulo: 'das Frühstück', es: 'desayuno', t: 591, items: [
+    ['die','Banane','banano','Bananen'], ['der','Orangensaft','jugo de naranja'], ['das','Müsli','cereal'],
+    ['der','Joghurt','yogur'], ['der','Tee','té'], ['die','Milch','leche'], ['der','Käse','queso'],
+    ['die','Marmelade','mermelada'], ['das','Ei','huevo','Eier'], ['das','Brötchen','panecito','Brötchen'],
+    ['die','Butter','mantequilla'], ['der','Schinken','jamón'] ]},
+  { titulo: 'Kaffee und Kuchen', es: 'café y pastel (la merienda)', t: 771, items: [
+    ['der','Kaffee','café (la bebida)'], ['der','Kuchen','pastel','Kuchen'], ['die','Sahne','crema / nata'],
+    ['die','Schokolade','chocolate'], ['der','Keks','galleta','Kekse'], ['der','Zucker','azúcar'] ]},
+  { titulo: 'das Mittagessen', es: 'almuerzo', t: 853, items: [
+    ['der','Apfelsaft','jugo de manzana'], ['die','Kartoffel','papa','Kartoffeln'], ['das','Salz','sal'],
+    ['der','Pfeffer','pimienta'], ['das','Gemüse','verduras'], ['das','Wasser','agua'], ['der','Essig','vinagre'],
+    ['das','Öl','aceite'], ['die','Cola','Coca-Cola'], ['das','Fleisch','carne'] ]},
+  { titulo: 'das Abendessen', es: 'cena', t: 960, items: [
+    ['das','Brot','pan','Brote'], ['die','Tomate','tomate','Tomaten'], ['die','Gurke','pepino','Gurken'],
+    ['der','Salat','lechuga / ensalada'], ['die','Suppe','sopa','Suppen'], ['die','Wurst','salchicha / embutido','Würste'],
+    ['das','Würstchen','salchichita','Würstchen'] ]},
+  { titulo: 'Más palabras de la clase', es: 'audios y lecturas', t: 4548, items: [
+    ['der','Fisch','pescado'], ['der','Reis','arroz'], ['das','Obst','fruta'], ['der','Apfel','manzana','Äpfel'],
+    ['die','Birne','pera','Birnen'], ['die','Nudeln','pasta','—', true], ['die','Getränke','bebidas','—', true],
+    ['die','Lebensmittel','comestibles','—', true], ['der','Einkaufszettel','lista de compras'],
+    ['der','Einkaufswagen','carrito'], ['die','Tüte','bolsa'], ['der','Kassenzettel','recibo / ticket'],
+    ['die','Einladung','invitación'], ['die','Kantine','comedor del trabajo'] ]},
+];
+// ---------- Pronunciación: la misma de la guía (Kap. 4 · Vocabulario) ----------
+const K4 = DE.leccion('k4-vocabulario');
+const PRON = {};
+if (K4) K4.datos.categorias.forEach(c => c.palabras.forEach(p => { if (p.fon) PRON[p.de] = p; }));
+// Las que no están en la guía, con su misma convención
+Object.assign(PRON, {
+  'das Frühstück':      { fon: 'FRIU-shtiuk', fonFacil: 'FRIU-shtiuk (ü = "iu"; st = "sht")' },
+  'Kaffee und Kuchen':  { fon: 'KA-fe unt KUU-jen', fonFacil: 'KA-fe unt KU-chen (d final = "t"; ch áspera tras u)' },
+  'das Mittagessen':    { fon: 'MI-taak-e-sen', fonFacil: 'MI-tak-e-sen (g final = "k")' },
+  'das Abendessen':     { fon: 'AA-bent-e-sen', fonFacil: 'A-bent-e-sen (d final = "t")' },
+  'das Obst':           { fon: 'OOPST', fonFacil: 'OPST (o larga; b final = "p")' },
+  'die Getränke':       { fon: 'ge-TREN-ke', fonFacil: 'gue-TREN-ke (g = "gu"; ä = "e")' },
+  'die Lebensmittel':   { fon: 'LEE-bens-mi-tel', fonFacil: 'LE-bens-mi-tel (e larga)' },
+  'die Einladung':      { fon: 'AIN-laa-dung', fonFacil: 'AIN-la-dung (ei = "ai")' },
+  'am Wochenende':      { fon: 'am VO-jen-en-de', fonFacil: 'am VO-chen-en-de (w = "v"; ch áspera tras o)' },
+  'von Montag bis Freitag': { fon: 'fon MOON-taak bis FRAI-taak', fonFacil: 'fon MON-tak bis FRAI-tak (v = "f"; g final = "k")' }
+});
+const pron = (...claves) => claves.map(k => PRON[k]).find(Boolean);
+// La línea va en un <span class="block"> para que también sirva dentro de etiquetas en línea.
+const lineaPron = p => p ? `<span class="pron block mt-0.5 text-xs font-mono font-normal italic text-teal-700 dark:text-teal-300 leading-snug">
+    <span class="not-italic font-sans text-[10px] uppercase tracking-wide text-stone-500">Pron.</span> ${p.fon}
+    <span class="not-italic font-sans text-[10px] uppercase tracking-wide text-stone-500 ml-2">Fácil</span> ${p.fonFacil}</span>` : '';
+
+const leyenda = (K4 && K4.datos.leyenda) || [];
+document.getElementById('leyendaPron').innerHTML = leyenda.map(l => `<p><b>${l.titulo}:</b> ${l.texto}</p>`).join('');
+
+const grid = document.getElementById('vocabGrid');
+for (const g of VOCAB) {
+  const card = document.createElement('div');
+  card.className = 'p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700';
+  card.innerHTML = `<div class="mb-3">
+      <div><span class="font-bold text-lg" data-voz>${g.titulo}</span> <span class="es text-sm text-stone-500">· ${g.es}</span></div>
+      ${lineaPron(pron(g.titulo))}</div>
+    <ul class="grid grid-cols-1 gap-y-2.5 text-sm">${g.items.map(([a,w,es,pl,esPl]) => {
+      const cls = esPl ? G.pl : G[a];
+      return `<li class="min-w-0">
+        <div class="flex flex-wrap items-baseline gap-x-2">
+          <span class="px-1.5 rounded text-xs font-mono font-bold ${cls}">${a}</span>
+          <span class="font-medium" data-voz="${a} ${w}">${w}</span>
+          <span class="es text-stone-500">${es}${pl && pl !== '—' ? ` <span class="text-purple-700 dark:text-purple-400">· pl. ${pl}</span>` : ''}</span>
+        </div>
+        ${lineaPron(pron(`${a} ${w}`, `die ${pl}`, w))}</li>`;
+    }).join('')}</ul>`;
+  grid.appendChild(card);
+}
+// Tiendas y palabras de tiempo: misma línea de pronunciación
+document.querySelectorAll('[data-pron]').forEach(el => {
+  const p = pron(el.dataset.pron);
+  if (p) el.insertAdjacentHTML(el.tagName === 'SPAN' ? 'beforeend' : 'afterend', lineaPron(p));
+});
+
+let esOculto = false;
+document.getElementById('toggleEs').addEventListener('click', e => {
+  esOculto = !esOculto;
+  document.querySelectorAll('.es').forEach(el => el.classList.toggle('invisible', esOculto));
+  e.target.textContent = esOculto ? 'Mostrar español' : 'Ocultar español (modo repaso)';
+});
+
+function fmt(s) { const h = Math.floor(s/3600), m = Math.floor(s%3600/60), x = s%60;
+  return (h ? h + ':' + String(m).padStart(2,'0') : String(m).padStart(2,'0')) + ':' + String(x).padStart(2,'0'); }
+
+// ---------- Ejercicios ----------
+const EJ = [
+  ['Ich kaufe ___ Apfel.', 'einen', 'der Apfel · kaufen = Akkusativ'],
+  ['Wir brauchen ___ Gurke.', 'eine', 'die Gurke · femenino no cambia'],
+  ['___ Käse ist sehr teuer.', 'der', 'con "ist" = Nominativ'],
+  ['Ich esse ___ Fleisch. (kein)', 'kein', 'das Fleisch · neutro no cambia'],
+  ['Hast du ___ Schinken? (ein)', 'einen', 'der Schinken · haben = Akkusativ'],
+  ['Wir haben ___ Käse mehr. (kein)', 'keinen', 'der Käse · Akkusativ masculino'],
+  ['Möchtest du noch ___ Kuchen? (ein)', 'einen', 'der Kuchen'],
+  ['Die Würstchen ___ sehr gut. (schmecken)', 'schmecken', 'plural'],
+  ['___ ihr noch Brot? (möchten)', 'möchtet', 'ihr → möchtet'],
+  ['Lars ___ Brötchen mit Marmelade. (mögen)', 'mag', 'er → mag'],
+  ['Die Bananen ___ vier Euro dreißig. (kosten)', 'kosten', 'plural'],
+  ['Was ___ du gern? (essen)', 'isst', 'du → isst (irregular)'],
+  ['Ich gehe ___ Markt. (a / al)', 'zum', 'zu + dem = zum'],
+  ['7,40 € se lee: sieben Euro ___', 'vierzig', '40 = vierzig'],
+];
+const norm = s => s.trim().toLowerCase().replace(/ae/g,'ä').replace(/oe/g,'ö').replace(/ue/g,'ü');
+const cont = document.getElementById('ejercicios');
+let score = 0;
+document.getElementById('total').textContent = EJ.length;
+EJ.forEach(([frase, sol, pista], i) => {
+  const [antes, despues] = frase.split('___');
+  const d = document.createElement('div');
+  d.className = 'p-3 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-sm';
+  d.innerHTML = `<form class="flex flex-wrap items-center gap-2 font-mono">
+      <span>${antes}</span><input id="ej${i}" autocomplete="off" class="w-28 px-2 py-1 rounded border border-stone-300 dark:border-stone-600 bg-stone-50 dark:bg-stone-900"><span>${despues}</span>
+      <button class="ml-auto font-sans text-xs px-2 py-1 rounded bg-stone-200 dark:bg-stone-700 hover:bg-stone-300 dark:hover:bg-stone-600">Revisar</button></form>
+    <div class="msg mt-1 text-xs" hidden></div>`;
+  const f = d.querySelector('form'), inp = d.querySelector('input'), msg = d.querySelector('.msg');
+  let ok = false;
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const bien = norm(inp.value) === norm(sol);
+    msg.hidden = false;
+    msg.className = 'msg mt-1 text-xs ' + (bien ? 'text-green-700 dark:text-green-400' : 'text-red-700 dark:text-red-400');
+    msg.textContent = bien ? `✔ Correcto · ${pista}` : `✘ Era "${sol}" · ${pista}`;
+    if (bien && !ok) { ok = true; score++; document.getElementById('score').textContent = score; }
+  });
+  cont.appendChild(d);
+});
+
+// ---------- Transcripción ----------
+const lineas = document.getElementById('txData').textContent.split('\n')
+  .map(l => l.match(/^\[(\d\d):(\d\d):(\d\d)\] (.*)$/)).filter(Boolean)
+  .map(m => ({ t: (+m[1])*3600 + (+m[2])*60 + (+m[3]), txt: m[4] }));
+const txBox = document.getElementById('tx');
+const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function pintar(q) {
+  const re = q ? new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi') : null;
+  const vis = q ? lineas.filter(l => l.txt.toLowerCase().includes(q.toLowerCase())) : lineas;
+  txBox.innerHTML = vis.map(l => `<div class="flex gap-3 px-3 py-1.5">
+      <span class="font-mono text-xs text-stone-500 shrink-0 pt-0.5 tabular-nums">${fmt(l.t)}</span>
+      <span class="min-w-0">${re ? esc(l.txt).replace(re, '<mark class="bg-yellow-200 dark:bg-yellow-700/60 dark:text-white rounded px-0.5">$1</mark>') : esc(l.txt)}</span></div>`).join('');
+  document.getElementById('conteo').textContent = q ? `${vis.length} líneas con "${q}"` : `${lineas.length} líneas`;
+}
+pintar('');
+document.getElementById('buscar').addEventListener('input', e => pintar(e.target.value.trim()));
+</script>
+
+<!-- ---------- Audio en alemán: mismo motor que la guía (assets/js/core/voz.js) ---------- -->
+<div id="toast" hidden class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-lg shadow-lg text-sm bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900"></div>
+<style>
+  /* voz.js marca con .sonando el botón mientras habla (igual que en la guía) */
+  .voz-btn.sonando { animation: pulso .7s ease-in-out infinite; background: #b91c1c; color: #fff; }
+  @keyframes pulso { 50% { transform: scale(1.18); } }
+  @media (prefers-reduced-motion: reduce) { .voz-btn.sonando { animation: none; } }
+</style>
+<script>
+(function () {
+  const ICONO = '<svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  const EN_LINEA = new Set(['SPAN', 'I', 'B']);
+
+  // Texto que se pronuncia: el de data-voz o, si está vacío, el del elemento sin las traducciones.
+  function textoAleman(el) {
+    if (el.dataset.voz) return el.dataset.voz;
+    const c = el.cloneNode(true);
+    c.querySelectorAll('.es, .font-sans, .voz-btn, .pron').forEach(n => n.remove());
+    c.querySelectorAll('br').forEach(br => br.replaceWith(' | '));
+    return c.textContent
+      .replace(/([.?!])?\s*\|\s*/g, (m, p) => (p || '.') + ' ')   // cada renglón, una frase
+      .replace(/\s[–·/]\s/g, ', ').replace(/^–\s*/, '').replace(/…/g, '')
+      .replace(/([.?!])\s*,\s*/g, '$1 ')                          // "bitte., Noch" → "bitte. Noch"
+      .replace(/\s+/g, ' ').trim();
+  }
+
+  document.querySelectorAll('[data-voz]').forEach(el => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'voz-btn inline-flex items-center justify-center align-middle w-6 h-6 ml-1 rounded-full text-red-700 dark:text-red-400 hover:bg-red-100 dark:hover:bg-red-900/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-red-700';
+    b.setAttribute('aria-label', 'Escuchar en alemán');
+    b.title = 'Escuchar';
+    b.innerHTML = ICONO;
+    b.addEventListener('click', e => { e.preventDefault(); DE.voz.hablar(textoAleman(el), b); });
+    if (EN_LINEA.has(el.tagName)) el.insertAdjacentElement('afterend', b); else el.appendChild(b);
+  });
+
+  // Velocidad compartida con la guía (se guarda en el mismo almacenamiento)
+  const vel = document.getElementById('velocidad-voz');
+  vel.value = DE.store.obtener('velocidadVoz') || 0.9;
+  vel.addEventListener('input', () => DE.store.fijar('velocidadVoz', Number(vel.value)));
+
+  // Aviso si no hay voz alemana (no se reproduce con voz inglesa, como en la guía)
+  const aviso = document.getElementById('aviso-voz');
+  function revisarVoz() {
+    const e = DE.voz.estado();
+    aviso.hidden = DE.store.obtener('permitirVozAjena') || !(e.nivel === 'aviso' || e.nivel === 'error');
+  }
+  document.addEventListener('de:voces', revisarVoz);
+  revisarVoz();
+  setTimeout(revisarVoz, 1500);   // las voces cargan de forma asíncrona
+  document.getElementById('permitir-voz').addEventListener('click', () => {
+    DE.store.fijar('permitirVozAjena', true);
+    aviso.hidden = true;
+  });
+})();
+</script>
+</body>
+</html>

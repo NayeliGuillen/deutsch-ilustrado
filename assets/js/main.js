@@ -19,6 +19,7 @@
     'Libro · Kapitel 3',
     'Libro · Kapitel 4',
     'Libro · Kapitel 5',
+    'Clases',
     'Vocabulario y uso',
     'Domina el tema',
     'Examen de la semana',
@@ -76,6 +77,18 @@
 
     var html = '';
     ORDEN_GRUPOS.forEach(function (grupo) {
+      if (grupo === 'Clases') {
+        var clases = DE.clasesExternas || [];
+        if (!clases.length) return;
+        html += '<li class="nav-grupo">Clases</li>';
+        clases.forEach(function (c) {
+          html += '<li><a class="nav-link" href="' + d.esc(c.url) + '">' +
+            '<span class="nav-icono">' + DE.icono(c.icono || 'libro') + '</span>' +
+            '<span class="nav-texto">' + d.esc(c.titulo) + '</span>' +
+          '</a></li>';
+        });
+        return;
+      }
       var delGrupo = visibles.filter(function (l) { return l.grupo === grupo; });
       if (!delGrupo.length) return;
 

@@ -10,7 +10,7 @@
    los navegadores seguirían sirviendo la versión antigua.
    ============================================================ */
 
-const VERSION = 'deutsch-ilustrado-v14';
+const VERSION = 'deutsch-ilustrado-v15';
 
 const RECURSOS = [
   './',
@@ -37,6 +37,8 @@ const RECURSOS = [
   'assets/js/core/numeros-de.js',
   'assets/js/core/reloj.js',
   'assets/js/core/reloj-visual.js',
+  'assets/js/core/casos-visual.js',
+  'assets/js/core/generadores-casos.js',
   'assets/js/core/generadores.js',
   'assets/js/core/generadores-vocab.js',
   'assets/js/core/generadores-hora.js',
@@ -45,6 +47,8 @@ const RECURSOS = [
   'assets/js/data/pronunciacion.js',
   'assets/js/data/generos.js',
   'assets/js/data/casos.js',
+  'assets/js/data/gramatica-nom-akk.js',
+  'assets/js/data/entrenamiento-nom-akk.js',
   'assets/js/data/verbos-regulares.js',
   'assets/js/data/verbos-separables.js',
   'assets/js/data/numeros.js',
@@ -74,6 +78,7 @@ const RECURSOS = [
   'assets/js/data/libro-kap5-hora.js',
   'assets/js/data/entrenamiento-kap5-hora.js',
   'assets/js/data/libro-kap5-termine.js',
+  'assets/js/data/clases.js',
   'assets/js/data/entrenamiento-kap5-termine.js',
   'assets/js/data/quiz.js',
   'assets/js/data/vocabulario-tiempo.js',
@@ -166,7 +171,6 @@ self.addEventListener('fetch', function (evento) {
       );
       return;
     }
-
     evento.respondWith(
       caches.match('index.html').then(function (cacheada) {
         return cacheada || fetch(peticion);

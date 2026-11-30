@@ -345,3 +345,11 @@ en MAYÚSCULAS.
 - `k5-hora` / `k5-hora-entrenamiento`: la hora a fondo, 12 niveles.
 - `k5-termine` / `k5-termine-entrenamiento`: p. 57 (calendario, mein/meine, la "r").
 - Bloques visuales nuevos en las láminas: `reloj-zonas`, `reloj-galeria`, `reloj-lab` ([`core/reloj-visual.js`](assets/js/core/reloj-visual.js)).
+
+## Nominativ y Akkusativ
+
+- `nom-akk` / `nom-akk-entrenamiento` (grupo Gramática esencial): wer? / wen o was?, verbos con y sin objeto, 8 niveles. Generadores `caso-*` en `core/generadores-casos.js`; bloque visual `frase-casos` en `core/casos-visual.js`.
+
+## Clases (páginas sueltas)
+
+Las páginas de `clases/` salen en el menú, sección "Clases", desde `assets/js/data/clases.js`: al subir una clase nueva, añade ahí una línea.

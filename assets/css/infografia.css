@@ -340,3 +340,16 @@
 .rl-otra { margin: 4px 0 0; }
 .rl-ctl { display: block; margin-top: 12px; font-weight: 700; }
 .rl-ctl input { display: block; width: 100%; margin-top: 4px; accent-color: var(--c-turquesa); }
+
+/* ---- Frases con casos (core/casos-visual.js) ---- */
+.fc-fila { margin-bottom: 12px; }
+.fc-linea { display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-start; }
+.fc { display: inline-flex; flex-direction: column; align-items: center; border-radius: 10px; padding: 4px 9px 3px; border: 2px solid var(--fc); background: var(--bg-elev); }
+.fc-t { font-weight: 800; font-size: 1rem; }
+.fc-r { font-size: .66rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: var(--fc); min-height: .8rem; }
+.fc-nom { --fc: var(--c-verde); } .fc-akk { --fc: var(--c-azul); } .fc-verbo { --fc: var(--c-rojo); } .fc-otro { --fc: var(--txt-tenue); border-style: dashed; }
+.fc-es { margin: 4px 0 0; font-size: .85rem; color: var(--txt-tenue); }
+.fc-leyenda { font-size: .75rem; color: var(--txt-tenue); margin: 6px 0 0; }
+.fc-pt { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin: 0 4px 0 8px; }
+.fc-pt:first-child { margin-left: 0; }
+.fc-pt.nom { background: var(--c-verde); } .fc-pt.akk { background: var(--c-azul); } .fc-pt.verbo { background: var(--c-rojo); }

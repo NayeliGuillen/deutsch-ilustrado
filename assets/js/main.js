@@ -12,6 +12,8 @@
   /* Orden de las secciones del menú lateral. */
   var ORDEN_GRUPOS = [
     'Inicio',
+    'Clases',
+    'Entrenamiento',
     'Primeros pasos',
     'Gramática esencial',
     'Verbos',
@@ -19,8 +21,6 @@
     'Libro · Kapitel 3',
     'Libro · Kapitel 4',
     'Libro · Kapitel 5',
-    'Clases',
-    'Entrenamiento',
     'Vocabulario y uso',
     'Domina el tema',
     'Examen de la semana',

@@ -21,6 +21,7 @@ function por_capitulo() {
     nivel('n13', 'Medio', 'Solo Kapitel 4', 'Guten Appetit: comida, supermercado, preferencias.', ['k4-vocabulario']),
     nivel('n14', 'Medio', 'Solo Kapitel 5', 'Alltag und Familie: el día, la familia y la hora.', ['k5-vocabulario']),
     nivel('n15', 'Medio', 'Tiempo: hora, días y meses', 'Vocabulario del tiempo del Kapitel 5 y la guía.', ['vocabulario-tiempo']),
+    nivel('n17', 'Medio', 'Familia y comida (ampliación)', 'Parientes, estado civil, mesa, sabores y restaurante: unas 85 palabras nuevas.', ['vocab-familia-comida']),
     nivel('n16', 'Difícil', 'Verbos nuevos', 'Los 64 verbos de la guía: significado, dictado y frases.', ['verbos-a1'], true)
   ];
 }

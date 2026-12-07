@@ -10,7 +10,7 @@
    los navegadores seguirían sirviendo la versión antigua.
    ============================================================ */
 
-const VERSION = 'deutsch-ilustrado-v16';
+const VERSION = 'deutsch-ilustrado-v18';
 
 const RECURSOS = [
   './',
@@ -39,6 +39,9 @@ const RECURSOS = [
   'assets/js/core/reloj-visual.js',
   'assets/js/core/casos-visual.js',
   'assets/js/core/generadores-casos.js',
+  'assets/js/core/posesivos.js',
+  'assets/js/core/modales.js',
+  'assets/js/core/clases-extra.js',
   'assets/js/core/generadores.js',
   'assets/js/core/generadores-vocab.js',
   'assets/js/core/generadores-hora.js',
@@ -81,6 +84,17 @@ const RECURSOS = [
   'assets/js/data/entrenamiento-escritura.js',
   'assets/js/data/clases.js',
   'assets/js/data/entrenamiento-kap5-termine.js',
+  'assets/js/data/libro-kap5-posesivos.js',
+  'assets/js/data/libro-kap5-modalverben.js',
+  'assets/js/data/libro-kap5-tarea1.js',
+  'assets/js/data/vocabulario-familia-comida.js',
+  'assets/js/data/entrenamiento-kap5-posesivos.js',
+  'assets/js/data/entrenamiento-kap5-modalverben.js',
+  'assets/js/data/entrenamiento-kap5-tarea1.js',
+  'assets/js/data/clase-alltag-familia.js',
+  'assets/js/data/clase-guten-appetit.js',
+  'assets/js/data/entrenamiento-clase-alltag.js',
+  'assets/js/data/entrenamiento-clase-appetit.js',
   'assets/js/data/quiz.js',
   'assets/js/data/vocabulario-tiempo.js',
   'assets/js/data/verbos-a1.js',

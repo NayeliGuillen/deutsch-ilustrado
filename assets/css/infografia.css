@@ -366,3 +366,39 @@
 .rp-de { font-weight: 800; }
 .rp-es { font-size: .9rem; }
 .rp-fon { font-size: .82rem; color: var(--txt-tenue); }
+
+/* ---- Posesivos (core/posesivos.js) ---- */
+.ps-rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+.ps-tabla { border: 2px solid var(--g); border-radius: 12px; overflow: hidden; background: var(--bg-elev); }
+.ps-m { --g: var(--art-der); --fg: var(--fart-der); } .ps-f { --g: var(--art-die); --fg: var(--fart-die); }
+.ps-n { --g: var(--art-das); --fg: var(--fart-das); } .ps-pl { --g: var(--art-pl); --fg: var(--fart-pl); }
+.ps-titulo { margin: 0; padding: 6px 10px; background: var(--fg); color: var(--g); font: 800 1.05rem var(--f-titulo); }
+.ps-titulo small { font-weight: 600; opacity: .8; font-size: .72rem; }
+.ps-tabla table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+.ps-tabla th { text-align: left; font-size: .68rem; text-transform: uppercase; letter-spacing: .04em; color: var(--txt-tenue); padding: 4px 8px; }
+.ps-tabla td { padding: 3px 8px; border-top: 1px solid var(--borde, rgba(128,128,128,.25)); }
+.ps-tabla td:nth-child(n+2) { font-weight: 700; }
+.ps-cambia { color: var(--g); font-weight: 900 !important; }
+.ps-lab label { display: grid; gap: 3px; font-weight: 700; font-size: .88rem; margin-top: 8px; }
+.ps-lab select { width: 100%; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--borde, #ccc); background: var(--bg-elev); color: inherit; font: inherit; }
+.ps-gran { font: 800 1.9rem var(--f-titulo); margin: 12px 0 6px; line-height: 1.15; }
+.ps-raiz { color: var(--c-turquesa); }
+.ps-fin { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.ps-pasos { margin: 0; padding-left: 20px; font-size: .9rem; }
+.ps-ej { margin: 8px 0 0; font-weight: 700; }
+
+/* ---- Modalverben: paréntesis de la frase ---- */
+.mk-fila { margin-top: 10px; }
+.mk-tit { margin: 0 0 4px; font-weight: 800; font-size: .84rem; }
+.mk-linea { display: flex; flex-wrap: wrap; gap: 6px; }
+.mk-p { display: inline-flex; flex-direction: column; padding: 6px 10px; border-radius: 10px; font-weight: 800; border: 2px solid transparent; background: var(--bg-sunken, rgba(128,128,128,.12)); }
+.mk-p small { font-weight: 600; font-size: .62rem; opacity: .85; }
+.mk-m { border-color: var(--c-naranja); background: color-mix(in srgb, var(--c-naranja) 18%, transparent); }
+.mk-i { border-color: var(--c-turquesa); background: color-mix(in srgb, var(--c-turquesa) 18%, transparent); }
+.mk-a { border-color: var(--c-morado); background: color-mix(in srgb, var(--c-morado) 14%, transparent); }
+
+/* ---- Laboratorios de clase (core/clases-extra.js) ---- */
+.v2-lab label, .pr-lab label { display: grid; gap: 3px; font-weight: 700; font-size: .88rem; margin-top: 8px; }
+.v2-lab select, .pr-lab input { width: 100%; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--borde, #ccc); background: var(--bg-elev); color: inherit; font: inherit; }
+.v2-btns { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+.v2-txt, .pr-res { margin: 10px 0 0; font-weight: 800; font-size: 1.05rem; }

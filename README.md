@@ -344,6 +344,12 @@ en MAYÚSCULAS.
 
 - `k5-hora` / `k5-hora-entrenamiento`: la hora a fondo, 12 niveles.
 - `k5-termine` / `k5-termine-entrenamiento`: p. 57 (calendario, mein/meine, la "r").
+- `k5-posesivos` / `k5-posesivos-entrenamiento`: Possessivartikel (core/posesivos.js: tablas, laboratorio, generadores poses-*).
+- `k5-modalverben` / `k5-modalverben-entrenamiento`: Modalverben (core/modales.js: diagrama del paréntesis, generadores modal-*).
+- `k5-tarea1` / `k5-tarea1-entrenamiento`: ejercicios 7a-8d resueltos (pp. 58-59).
+- `vocab-familia-comida`: ~85 palabras de familia y comida (con fon + fonFacil); nivel n17 en el entrenador de vocabulario.
+- `alltag-familia` / `alltag-familia-entrenamiento`: lección completa de la clase del 23 nov (core/clases-extra.js: laboratorio del verbo en posición 2, generadores v2-*).
+- `guten-appetit` / `guten-appetit-entrenamiento`: lección completa de la clase del 16 nov (lector de precios, generador precio-leer).
 - Bloques visuales nuevos en las láminas: `reloj-zonas`, `reloj-galeria`, `reloj-lab` ([`core/reloj-visual.js`](assets/js/core/reloj-visual.js)).
 
 ## Nominativ y Akkusativ

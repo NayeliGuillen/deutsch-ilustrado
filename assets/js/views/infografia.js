@@ -188,6 +188,9 @@
     var nodo = d.crear(html);
     activarLecturas(nodo);
     if (DE.activarRelojLab) DE.activarRelojLab(nodo);
+    if (DE.activarPosesivoLab) DE.activarPosesivoLab(nodo);
+    if (DE.activarV2Lab) DE.activarV2Lab(nodo);
+    if (DE.activarPrecioLab) DE.activarPrecioLab(nodo);
     return nodo;
   }
 

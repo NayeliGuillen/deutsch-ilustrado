@@ -1,0 +1,1400 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Familie und Termine · Clase 7 dic</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 dark:bg-stone-900 dark:text-stone-200 antialiased">
+
+<!-- Barra superior -->
+<header class="sticky top-0 z-20 border-b border-stone-200 dark:border-stone-700 bg-stone-50/95 dark:bg-stone-900/95 backdrop-blur">
+  <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+    <a href="../index.html" class="text-sm text-stone-500 hover:underline">← Deutsch Ilustrado</a>
+    <div class="font-bold">Alemán A1.2 · <span class="text-red-700 dark:text-red-400">Familie und Termine</span></div>
+    <label class="flex items-center gap-2 text-sm text-stone-500" title="Velocidad de la voz">
+      <span>Voz</span>
+      <input type="range" id="velocidad-voz" min="0.5" max="1.2" step="0.05" value="0.9" class="w-24 accent-red-700">
+    </label>
+    <nav class="flex flex-wrap gap-1 text-sm">
+      <a href="#vocab" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Vocabulario</a>
+      <a href="#kalender" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Calendario</a>
+      <a href="#posesivos" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">mein, dein, sein</a>
+      <a href="#erre" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">La "r"</a>
+      <a href="#modal" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Modalverben</a>
+      <a href="#errores" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Correcciones</a>
+      <a href="#practica" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Práctica</a>
+      <a href="#transcripcion" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Transcripción</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Aviso de audio: solo aparece si falta la voz alemana -->
+<div id="aviso-voz" hidden class="max-w-5xl mx-auto px-4 pt-4">
+  <div class="p-4 rounded-lg border text-sm bg-red-50 border-red-200 text-red-900 dark:bg-red-900/20 dark:border-red-800 dark:text-red-200">
+    <b>No hay voz alemana en este equipo.</b> El audio sonaría con acento inglés, así que está pausado.
+    En Windows 11: <i>Configuración → Hora e idioma → Idioma y región → Agregar idioma → Deutsch (Deutschland)</i>, marcando <b>Voz</b>; después cerrá el navegador por completo y volvé a abrirlo.
+    En Chrome o Edge con internet también funciona sin instalar nada.
+    <button id="permitir-voz" class="mt-2 block underline">Oír igual (sonará en inglés)</button>
+  </div>
+</div>
+
+<main class="max-w-5xl mx-auto px-4 py-8 space-y-14">
+
+<!-- Resumen -->
+<section class="space-y-4">
+  <div class="flex flex-wrap items-center justify-between gap-2 text-sm text-stone-500">
+    <p>Clase del 7 dic 2026 · Zoom · 1 h 55 min · Libro: Netzwerk neu A1, Kapitel 5 "Familie und Termine" (págs. 57–59)</p>
+    <a href="2026-11-23-alltag-und-familie.html" class="hover:underline">← Clase anterior: Alltag und Familie</a>
+  </div>
+  <h1 class="text-3xl sm:text-4xl font-bold tracking-tight">El calendario de los Dobart, mein / dein / sein y los verbos modales</h1>
+  <div class="grid sm:grid-cols-3 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Vocabulario</b><br>Familia (Sohn, Tochter, Bruder, Schwester, Mann), citas del calendario y clases (Geigenunterricht).</div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Gramática</b><br><i>am / um / von … bis</i>, los Possessivartikel (mein, dein, sein…) y los Modalverben: <i>Ich kann Fußball spielen.</i></div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Para hablar</b><br>Decir cuándo y cuánto tiempo, presentar a tu familia y decir lo que podés, tenés que o querés hacer.</div>
+  </div>
+  <div class="flex flex-wrap items-center gap-2 text-sm">
+    <span class="text-stone-500">Colores de género (los mismos de la guía):</span>
+    <span class="px-2 py-0.5 rounded bg-red-100 text-red-800 dark:bg-red-900/50 dark:text-red-200">der · masculino</span>
+    <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-200">die · femenino</span>
+    <span class="px-2 py-0.5 rounded bg-green-100 text-green-800 dark:bg-green-900/50 dark:text-green-200">das · neutro</span>
+    <span class="px-2 py-0.5 rounded bg-purple-100 text-purple-800 dark:bg-purple-900/50 dark:text-purple-200">die · plural</span>
+  </div>
+
+  <details class="rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800">
+    <summary class="cursor-pointer px-4 py-3 font-medium">Avisos del curso (plataforma, tarea)</summary>
+    <div class="px-4 pb-4 text-sm grid sm:grid-cols-2 gap-4">
+      <ul class="list-disc pl-5 space-y-1">
+        <li><b>Usuario:</b> tu código de estudiante (el número de 6 dígitos que está arriba de tu nombre en el documento de la matrícula) + <b>@svp.com</b> en minúscula.</li>
+        <li><b>Contraseña:</b> el mismo código. La primera vez podés cambiarla.</li>
+        <li><b>Dónde:</b> el link de la plataforma lo mandó la profe por el chat (…/login). Elegí <b>Periodo 4 · 2026</b>, el curso <b>A1.2 lunes 7–9, Vanessa Jaehring</b> y después <b>Aula Virtual</b> → Semana 1, Semana 2…</li>
+      </ul>
+      <ul class="list-disc pl-5 space-y-1">
+        <li><b>Si no ves el curso:</b> escribí al WhatsApp de soporte (está en la imagen del link que les mandaron) con captura de pantalla, tu usuario y contraseña. Responden al día siguiente, de 8 a 10.</li>
+        <li><b>Tarea:</b> desde esta clase sí hay. Se sube a la plataforma y se entrega <b>hasta el lunes siguiente</b>.</li>
+        <li>La profe sube a la plataforma las imágenes de la gramática (Possessivartikel y Modalverben) y esta página del libro.</li>
+        <li><b>Tip para el chat:</b> agregá el teclado alemán al celular/compu para que el autocorrector no cambie lo que escribís.</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<!-- VOCABULARIO -->
+<section id="vocab" class="space-y-5 scroll-mt-24">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <h2 class="text-2xl font-bold">1. Vocabulario de la clase</h2>
+      <p class="text-sm text-stone-500">Los verbos van en infinitivo; al lado, cómo cambian con <i>er</i> (él) o con <i>ich</i> en los modales.</p>
+    </div>
+    <button id="toggleEs" class="text-sm px-3 py-1.5 rounded border border-stone-300 dark:border-stone-600 hover:bg-stone-200 dark:hover:bg-stone-700">Ocultar español (modo repaso)</button>
+  </div>
+  <div id="leyendaPron" class="p-3 rounded-lg bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-xs text-stone-600 dark:text-stone-300 space-y-1"></div>
+  <div id="vocabGrid" class="grid md:grid-cols-2 gap-4"></div>
+  <div class="grid md:grid-cols-3 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Tip: "clase de …" = …unterricht</b><br>
+      Ponés la materia adelante y <i>Unterricht</i> (clase) atrás: <span class="font-mono" data-voz>der Geigenunterricht</span> <span class="es text-stone-500">(de violín)</span>, <span class="font-mono" data-voz>der Deutschunterricht</span> <span class="es text-stone-500">(de alemán)</span>, <span class="font-mono" data-voz>der Schwimmunterricht</span> <span class="es text-stone-500">(de natación)</span>.
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Tip: mein Mann, meine Frau</b><br>
+      <i>der Mann</i> es "el hombre", pero <span class="font-mono" data-voz>mein Mann</span> = mi esposo (forma corta de <i>der Ehemann</i>). Igual <span class="font-mono" data-voz>meine Frau</span> = mi esposa (<i>die Ehefrau</i>).
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Tip: lernen o studieren</b><br>
+      <i>lernen</i> = estudiar/aprender materias del colegio o un idioma: <span class="font-mono" data-voz>Ich lerne für die Schule.</span> <i>studieren</i> = estudiar una carrera en la universidad: <span class="font-mono" data-voz>Ich studiere Medizin.</span>
+    </div>
+  </div>
+</section>
+
+<!-- CALENDARIO -->
+<section id="kalender" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">2. Der Kalender der Familie Dobart <span class="text-base font-normal text-stone-500">(¿cuándo? y ¿cuánto tiempo?)</span></h2>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[640px] text-sm bg-white dark:bg-stone-800 rounded-lg overflow-hidden">
+      <thead><tr class="text-left bg-stone-100 dark:bg-stone-700/50"><th class="p-2">Día</th><th class="p-2">Florian</th><th class="p-2">Lena</th><th class="p-2">Hannes</th><th class="p-2">Mara</th></tr></thead>
+      <tbody class="font-mono">
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans font-bold" data-voz="Freitag">Freitag</td><td class="p-2">9:00 Dr. Schwarz</td><td class="p-2">Mathe-Test</td><td class="p-2">17:20 Friseur</td><td class="p-2">Arbeit 9:00–17:00</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans font-bold" data-voz="Samstag">Samstag</td><td class="p-2">14:00 Spiel</td><td class="p-2">Geburtstag Suni</td><td class="p-2">Mutter</td><td class="p-2">Arbeit 7:00–14:00</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans font-bold" data-voz="Sonntag">Sonntag</td><td class="p-2">11:30 Onkel</td><td class="p-2">Onkel</td><td class="p-2">Hamburg</td><td class="p-2">Arbeit 7:00–14:00</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans font-bold" data-voz="Montag">Montag</td><td class="p-2">16:45 Training</td><td class="p-2">17:00 Geige</td><td class="p-2">Hamburg</td><td class="p-2">—</td></tr>
+        <tr><td class="p-2 font-sans font-bold" data-voz="Dienstag">Dienstag</td><td class="p-2">16:30 Trompete</td><td class="p-2">Englisch-Test</td><td class="p-2">Hamburg</td><td class="p-2">19:30 Annalisa</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="text-xs text-stone-500">El calendario del libro está escrito a mano; algunas horas se leen con dificultad. Más en la guía: <a href="../index.html#/k5-termine" class="underline">Kap. 5 · Familie und Termine</a>.</p>
+
+  <div class="grid md:grid-cols-3 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>am</b> → días y momentos del día<br>
+      <span class="font-mono" data-voz>am Montag</span> · <span class="font-mono" data-voz>am Vormittag</span> <span class="es text-stone-500">(antes del mediodía)</span> · <span class="font-mono" data-voz>am Nachmittag</span> · <span class="font-mono" data-voz>am Abend</span>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>um</b> → la hora (un momento exacto)<br>
+      <span class="font-mono" data-voz>um drei Uhr</span> · <span class="font-mono" data-voz>um Viertel nach vier</span><br>
+      <span class="text-stone-500">Con una sola hora va <i>um</i>; <i>von</i> necesita su <i>bis</i>.</span>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>von … bis</b> → cuánto tiempo (<i>Wie lange?</i>)<br>
+      Sirve para días y para horas: <span class="font-mono" data-voz>von Sonntag bis Dienstag</span> · <span class="font-mono" data-voz>von neun bis siebzehn Uhr</span>
+    </div>
+  </div>
+
+  <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3 text-sm">
+    <h3 class="font-bold">Las frases del ejercicio 7a, como quedaron en clase</h3>
+    <ol class="space-y-1.5 font-mono list-decimal pl-5">
+      <li><span data-voz>Hannes ist von Sonntag bis Dienstag in Hamburg.</span> <span class="es font-sans text-stone-500">Hannes está del domingo al martes en Hamburgo.</span></li>
+      <li><span data-voz>Mara arbeitet am Freitag von neun bis siebzehn Uhr und am Samstag und Sonntag von sieben bis vierzehn Uhr.</span> <span class="es font-sans text-stone-500">Dos horarios distintos → dos frases, unidas con <i>und</i>.</span></li>
+      <li><span data-voz>Florian hat am Freitag, Sonntag, Montag und Dienstag kein Spiel.</span> <span class="es font-sans text-stone-500">Solo los días; las horas no hacen falta.</span></li>
+      <li><span data-voz>Lena hat am Montag um siebzehn Uhr Geigenunterricht.</span> <span class="es font-sans text-stone-500">Un solo día → día y hora.</span></li>
+      <li><span data-voz>Mara trifft am Dienstag um neunzehn Uhr dreißig Annalisa.</span> <span class="es font-sans text-stone-500"><i>treffen</i> = encontrarse con (no "descanso").</span></li>
+    </ol>
+    <div class="grid sm:grid-cols-2 gap-3">
+      <div class="p-3 rounded bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800"><b>Primero el día, después la hora.</b> <span class="font-mono" data-voz>am Dienstag um halb acht</span></div>
+      <div class="p-3 rounded bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800"><b>Los días van con mayúscula</b> (son sustantivos): <i>Montag</i>, no <i>montag</i>.</div>
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>El verbo sigue en la posición 2</b> <span class="text-stone-500">(pregunta de clase)</span>
+      <ul class="font-mono mt-2 space-y-1">
+        <li><span data-voz>Mara arbeitet am Freitag.</span> <span class="font-sans text-stone-500">· afirmación</span></li>
+        <li><span data-voz>Am Freitag arbeitet Mara.</span> <span class="font-sans text-stone-500">· empieza con el día: verbo 2.º, sujeto detrás</span></li>
+        <li><span data-voz>Arbeitet Mara am Freitag?</span> <span class="font-sans text-stone-500">· verbo primero = pregunta</span></li>
+      </ul>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Palabras del calendario</b>
+      <ul class="mt-2 space-y-1">
+        <li><span class="font-mono" data-voz>der Mathe-Test</span> <span class="es text-stone-500">examen de matemáticas</span></li>
+        <li><span class="font-mono" data-voz>der Geburtstag</span> <span class="es text-stone-500">cumpleaños</span></li>
+        <li><span class="font-mono" data-voz>der Friseur</span> / <span class="font-mono" data-voz>die Friseurin</span> <span class="es text-stone-500">peluquero / peluquera, estilista</span></li>
+        <li><span class="font-mono" data-voz>die Geige</span> <span class="es text-stone-500">violín</span> · <span class="font-mono" data-voz>die Trompete</span> <span class="es text-stone-500">trompeta</span></li>
+        <li><span class="font-mono" data-voz>das Spiel</span> <span class="es text-stone-500">partido, juego</span> · <span class="font-mono" data-voz>das Training</span> <span class="es text-stone-500">entrenamiento</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3 text-sm">
+    <h3 class="font-bold">Audio: Mara llama a la escuela de música (ejercicio 7b)</h3>
+    <div class="grid md:grid-cols-2 gap-x-6 gap-y-2">
+      <div class="font-mono space-y-1.5" data-voz>
+        <p>Musikschule Stadt Frankfurt, guten Tag. Wir können Ihren Anruf leider nicht persönlich entgegennehmen, aber Sie können uns gern eine Nachricht hinterlassen.</p>
+        <p>Hier ist Mara Dobart, die Mutter von Florian und Lena. Meine Kinder können diese Woche leider nicht zum Musikunterricht kommen.</p>
+        <p>Meine Tochter Lena ist krank. Sie kann auch nicht in die Schule gehen. Und mein Sohn Florian kann am Dienstag auch nicht zum Trompetenunterricht kommen. Er ist den ganzen Tag in der Schule. Die Klasse macht ein Projekt bis 18 Uhr. Tut mir leid. Können Sie bitte die Lehrer informieren? Danke.</p>
+      </div>
+      <div class="es text-stone-500 space-y-1.5">
+        <p>Escuela de Música de la ciudad de Frankfurt, buenos días. Lamentablemente no podemos atender su llamada en persona, pero puede dejarnos un mensaje.</p>
+        <p>Habla Mara Dobart, la mamá de Florian y Lena. Lamentablemente mis hijos no pueden venir esta semana a la clase de música.</p>
+        <p>Mi hija Lena está enferma; tampoco puede ir al colegio. Y mi hijo Florian tampoco puede venir el martes a la clase de trompeta: está todo el día en el colegio, el curso hace un proyecto hasta las 18. Lo siento. ¿Puede avisarles a los profesores, por favor? Gracias.</p>
+      </div>
+    </div>
+    <div class="overflow-x-auto">
+      <table class="w-full min-w-[520px] text-sm">
+        <thead class="text-left text-stone-500"><tr><th class="py-1 font-normal">Frase</th><th class="py-1 font-normal">¿richtig o falsch?</th></tr></thead>
+        <tbody>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1 font-mono" data-voz>Mara Dobart telefoniert mit der Musikschule.</td><td class="text-green-700 dark:text-green-400 font-bold">richtig</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1 font-mono" data-voz>Die Tochter Lena ist am Montag bis 19:00 Uhr in der Schule.</td><td class="text-red-700 dark:text-red-400 font-bold">falsch <span class="font-normal text-stone-500">— Lena está enferma</span></td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1 font-mono" data-voz>Der Sohn Florian kommt am Dienstag zum Trompetenunterricht.</td><td class="text-red-700 dark:text-red-400 font-bold">falsch <span class="font-normal text-stone-500">— tiene un proyecto en el colegio</span></td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1 font-mono" data-voz>Florian ist krank und bleibt zu Hause.</td><td class="text-red-700 dark:text-red-400 font-bold">falsch <span class="font-normal text-stone-500">— la enferma es Lena</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><b>La familia:</b> <span class="font-mono" data-voz>die Eltern</span> = <span class="font-mono" data-voz>der Vater</span> + <span class="font-mono" data-voz>die Mutter</span> · <span class="font-mono" data-voz>die Kinder</span> = Lena und Florian. Los audios del libro suenan rápido porque imitan cómo habla la gente; escuchalos dos veces.</p>
+  </div>
+</section>
+
+<!-- POSESIVOS -->
+<section id="posesivos" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">3. Die Possessivartikel: mein, dein, sein…</h2>
+  <p>Dicen <b>de quién es</b> algo. La palabra cambia según <b>el dueño</b> (ich → mein, du → dein…) y la terminación según <b>el sustantivo</b> (der, das, die o plural), igual que <i>ein / eine</i>. Más práctica en la guía: <a href="../index.html#/k5-posesivos" class="underline">Possessivartikel a fondo</a>.</p>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[640px] text-sm bg-white dark:bg-stone-800 rounded-lg overflow-hidden">
+      <thead><tr class="text-left bg-stone-100 dark:bg-stone-700/50">
+        <th class="p-2">Dueño</th>
+        <th class="p-2"><span class="px-1.5 rounded bg-red-100 text-red-800 dark:bg-red-900/50 dark:text-red-200">der</span> Nom.</th>
+        <th class="p-2"><span class="px-1.5 rounded bg-red-100 text-red-800 dark:bg-red-900/50 dark:text-red-200">der</span> Akk.</th>
+        <th class="p-2"><span class="px-1.5 rounded bg-green-100 text-green-800 dark:bg-green-900/50 dark:text-green-200">das</span></th>
+        <th class="p-2"><span class="px-1.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-200">die</span></th>
+        <th class="p-2"><span class="px-1.5 rounded bg-purple-100 text-purple-800 dark:bg-purple-900/50 dark:text-purple-200">plural</span></th>
+      </tr></thead>
+      <tbody class="font-mono">
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans">ich</td><td class="p-2" data-voz>mein</td><td class="p-2 font-bold" data-voz>meinen</td><td class="p-2">mein</td><td class="p-2" data-voz>meine</td><td class="p-2">meine</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans">du</td><td class="p-2" data-voz>dein</td><td class="p-2 font-bold" data-voz>deinen</td><td class="p-2">dein</td><td class="p-2" data-voz>deine</td><td class="p-2">deine</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans">er / es</td><td class="p-2" data-voz>sein</td><td class="p-2 font-bold" data-voz>seinen</td><td class="p-2">sein</td><td class="p-2" data-voz>seine</td><td class="p-2">seine</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans">sie (ella)</td><td class="p-2" data-voz>ihr</td><td class="p-2 font-bold" data-voz>ihren</td><td class="p-2">ihr</td><td class="p-2" data-voz>ihre</td><td class="p-2">ihre</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans">wir</td><td class="p-2" data-voz>unser</td><td class="p-2 font-bold" data-voz>unseren</td><td class="p-2">unser</td><td class="p-2" data-voz>unsere</td><td class="p-2">unsere</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans">ihr (ustedes)</td><td class="p-2" data-voz>euer</td><td class="p-2 font-bold" data-voz>euren</td><td class="p-2">euer</td><td class="p-2" data-voz>eure</td><td class="p-2">eure</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-sans">sie (ellos)</td><td class="p-2">ihr</td><td class="p-2 font-bold">ihren</td><td class="p-2">ihr</td><td class="p-2">ihre</td><td class="p-2">ihre</td></tr>
+        <tr><td class="p-2 font-sans">Sie (usted)</td><td class="p-2" data-voz>Ihr</td><td class="p-2 font-bold" data-voz>Ihren</td><td class="p-2">Ihr</td><td class="p-2">Ihre</td><td class="p-2">Ihre</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="grid md:grid-cols-3 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Cómo memorizarla</b><br>
+      der y das son iguales (<i>mein</i>); die y plural también (<i>meine</i>). En Akkusativ <b>solo cambia der</b>: se agrega <b>-en</b> → <i>meinen, deinen, seinen…</i>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Ejemplos de la clase</b>
+      <ul class="font-mono mt-1 space-y-1">
+        <li><span data-voz>mein Stuhl, dein Stuhl, unser Stuhl</span> <span class="font-sans text-stone-500 es">(der Stuhl, la silla)</span></li>
+        <li><span data-voz>mein Buch, sein Buch</span> <span class="font-sans text-stone-500 es">(das Buch)</span></li>
+        <li><span data-voz>meine Tasche, deine Tasche</span> <span class="font-sans text-stone-500 es">(die Tasche, la cartera)</span></li>
+        <li><span data-voz>meine Autos, eure Bücher</span> <span class="font-sans text-stone-500 es">(plural: siempre die)</span></li>
+      </ul>
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>ihr, Ihr, ihr…</b><br>
+      <i>ihr</i> = de ella y de ellos. <i>Ihr</i> con mayúscula = de usted (formal). Y <i>ihr</i> como pronombre es "ustedes", cuyo posesivo es <i>euer</i>.
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 space-y-2">
+      <b>Mara Dobart beschreibt ihre Familie</b> <span class="text-stone-500">(ejercicio 8a)</span>
+      <p class="font-mono leading-relaxed" data-voz>Ich bin Ärztin und habe zwei Kinder. Meine Kinder gehen hier in Frankfurt in die Schule. Mein Sohn Florian ist 12, meine Tochter Lena ist 14. Mein Mann heißt Hannes. Er ist Techniker. Am Wochenende besuche ich oft meinen Bruder. Er ist verheiratet und wohnt auch in Frankfurt. Meine Schwester sehe ich leider nicht so oft. Sie ist ledig und wohnt in Kiel.</p>
+      <p class="es text-stone-500">Soy médica y tengo dos hijos. Mis hijos van aquí en Frankfurt al colegio. Mi hijo Florian tiene 12, mi hija Lena 14. Mi esposo se llama Hannes; es técnico. Los fines de semana visito seguido a mi hermano: está casado y también vive en Frankfurt. A mi hermana lamentablemente no la veo tan seguido: es soltera y vive en Kiel.</p>
+      <p class="text-stone-500"><i>besuchen</i> lleva Akkusativ → <b>meinen</b> Bruder (der).</p>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 space-y-2">
+      <b>La página web de los Dobart</b> <span class="text-stone-500">(ejercicio 9)</span>
+      <ul class="font-mono space-y-1">
+        <li><span data-voz>Hannes und sein Motorrad</span> <span class="font-sans text-stone-500 es">Hannes y su moto</span></li>
+        <li><span data-voz>Mara und ihr Sport</span> <span class="font-sans text-stone-500 es">Mara y su deporte</span></li>
+        <li><span data-voz>Der Computer ist mein Hobby.</span> <span class="font-sans text-stone-500 es">La compu es mi hobby.</span></li>
+        <li><span data-voz>Lena und ihre Geige</span> <span class="font-sans text-stone-500 es">Lena y su violín</span></li>
+        <li><span data-voz>Unser Hund Otto liebt seinen Ball.</span> <span class="font-sans text-stone-500 es">Nuestro perro Otto ama su pelota.</span></li>
+      </ul>
+      <p class="font-mono" data-voz>Hey Lena, euer Hund Otto ist süß. Ich habe zwei Mäuse, Mimi und Momo. Und mein Bruder hat einen Hamster, Charlie.</p>
+      <p class="es text-stone-500">Hola Lena, su perro Otto es muy lindo. Tengo dos ratones, Mimi y Momo. Y mi hermano tiene un hámster, Charlie.</p>
+      <p class="font-mono" data-voz>Unsere Tochter Nadine spielt jetzt Saxofon.</p>
+      <p class="es text-stone-500">Nuestra hija Nadine ahora toca el saxofón.</p>
+    </div>
+  </div>
+
+  <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 text-sm">
+    <b>¿Nominativ o Akkusativ?</b> <span class="text-stone-500">(pregunta de clase)</span><br>
+    No es la oración la que está en un caso, sino <b>cada sustantivo</b> según su papel. <b>Nominativ</b> = el sujeto, quien hace la acción o de quien se habla; con <i>sein</i> (ist) todo va en Nominativ. <b>Akkusativ</b> = el objeto, lo que responde a <i>¿qué?</i> con verbos como <i>haben, brauchen, kochen, besuchen, lieben</i>.
+    <span class="font-mono" data-voz>Unser Hund Otto liebt seinen Ball.</span> → <i>Otto</i> es el sujeto (Nominativ); ¿qué ama? <i>seinen Ball</i> (Akkusativ: der Ball → sein → seinen).
+  </div>
+</section>
+
+<!-- LA R -->
+<section id="erre" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">4. Aussprache: la "r" alemana</h2>
+  <p>La "r" alemana no se hace con la punta de la lengua como en español: sale <b>de atrás, de la garganta</b>. Y cuando va <b>al final</b> (sobre todo en <i>-er</i>), casi no suena: se oye como una <b>"a"</b>.</p>
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Suena como "a"</b> <span class="text-stone-500">(r al final)</span>
+      <ul class="font-mono mt-2 space-y-1">
+        <li><span data-voz>Tochter</span> <span class="font-sans text-stone-500">→ TOJ-ta</span></li>
+        <li><span data-voz>Vater</span> <span class="font-sans text-stone-500">→ FAA-ta</span></li>
+        <li><span data-voz>Uhr</span> <span class="font-sans text-stone-500">→ UU-a</span></li>
+        <li><span data-voz>Schwester</span> <span class="font-sans text-stone-500">→ SHVES-ta</span></li>
+        <li><span data-voz>Computer</span> <span class="font-sans text-stone-500">→ kom-PIUU-ta</span></li>
+      </ul>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Suena como "r"</b> <span class="text-stone-500">(r al inicio de sílaba o con consonante)</span>
+      <ul class="font-mono mt-2 space-y-1">
+        <li><span data-voz>hören</span></li>
+        <li><span data-voz>krank</span></li>
+        <li><span data-voz>treffen</span></li>
+        <li><span data-voz>Büro</span></li>
+        <li><span data-voz>Trompete</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- MODALVERBEN -->
+<section id="modal" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">5. Die Modalverben: können, müssen, wollen…</h2>
+  <p>Son 6 verbos que dicen <b>cómo</b> es la acción: si podés, si tenés que, si querés… Con la misma frase y otro modal, el significado cambia. Más práctica en la guía: <a href="../index.html#/k5-modalverben" class="underline">Modalverben a fondo</a>.</p>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[560px] text-sm bg-white dark:bg-stone-800 rounded-lg overflow-hidden">
+      <thead><tr class="text-left bg-stone-100 dark:bg-stone-700/50"><th class="p-2">Modalverb</th><th class="p-2">Significa</th><th class="p-2">Ejemplo</th></tr></thead>
+      <tbody>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono font-bold" data-voz>können</td><td class="p-2">poder, saber hacer (habilidad, posibilidad)</td><td class="p-2 font-mono" data-voz>Ich kann Fußball spielen.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono font-bold" data-voz>dürfen</td><td class="p-2">tener permiso</td><td class="p-2 font-mono" data-voz>Ich darf Fußball spielen.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono font-bold" data-voz>müssen</td><td class="p-2">tener que (obligación: quieras o no)</td><td class="p-2 font-mono" data-voz>Ich muss Fußball spielen.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono font-bold" data-voz>wollen</td><td class="p-2">querer</td><td class="p-2 font-mono" data-voz>Ich will Fußball spielen.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono font-bold" data-voz>mögen</td><td class="p-2">gustar</td><td class="p-2 font-mono" data-voz>Ich mag Fußball.</td></tr>
+        <tr><td class="p-2 font-mono font-bold" data-voz>sollen</td><td class="p-2">deber (un consejo)</td><td class="p-2 font-mono" data-voz>Ich soll Fußball spielen.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[560px] text-sm bg-white dark:bg-stone-800 rounded-lg overflow-hidden">
+      <thead><tr class="text-left bg-stone-100 dark:bg-stone-700/50">
+        <th class="p-2">Posición 1</th><th class="p-2 bg-amber-100 dark:bg-amber-900/40">Posición 2 · modal conjugado</th><th class="p-2">…</th><th class="p-2 bg-amber-100 dark:bg-amber-900/40">Final · verbo en infinitivo</th><th class="p-2"></th>
+      </tr></thead>
+      <tbody class="font-mono">
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Ich</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">spiele</td><td class="p-2">Fußball.</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 text-stone-400">—</td><td class="p-2" data-voz="Ich spiele Fußball."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Ich</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">kann</td><td class="p-2">Fußball</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">spielen.</td><td class="p-2" data-voz="Ich kann Fußball spielen."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Du</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">kannst</td><td class="p-2">Fußball</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">spielen.</td><td class="p-2" data-voz="Du kannst Fußball spielen."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Ich</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">muss</td><td class="p-2">morgen</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">arbeiten.</td><td class="p-2" data-voz="Ich muss morgen arbeiten."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Morgen</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">muss</td><td class="p-2">ich</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">arbeiten.</td><td class="p-2" data-voz="Morgen muss ich arbeiten."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Wir</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">können</td><td class="p-2">nicht ins Kino</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">gehen.</td><td class="p-2" data-voz="Wir können nicht ins Kino gehen."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Am Abend</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">muss</td><td class="p-2">ich nicht</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">einkaufen.</td><td class="p-2" data-voz="Am Abend muss ich nicht einkaufen."></td></tr>
+        <tr><td class="p-2 font-bold">Wollen</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20">wir</td><td class="p-2">zum Yoga</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">gehen?</td><td class="p-2" data-voz="Wollen wir zum Yoga gehen?"></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>1. El modal se conjuga, el otro verbo no</b><br>
+      El modal toma la posición 2 y se conjuga según el sujeto. El verbo principal "sale de la fila", se va <b>al final</b> y queda <b>en infinitivo</b>: <span class="font-mono" data-voz>Mara kann morgen arbeiten.</span> (no <i>arbeitet</i>).
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>2. Negar: nicht después del modal</b><br>
+      <span class="font-mono" data-voz>Ich kann nicht Fußball spielen.</span> <span class="font-mono" data-voz>Mara kann nicht ins Kino gehen.</span>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>3. Preguntar: el modal adelante</b><br>
+      Se mueve solo el modal; el infinitivo se queda al final: <span class="font-mono" data-voz>Kannst du zum Yoga gehen?</span> <span class="font-mono" data-voz>Wollt ihr kommen?</span>
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Conjugación</b>
+      <div class="overflow-x-auto">
+      <table class="w-full font-mono mt-2">
+        <tr class="border-b border-stone-200 dark:border-stone-700 font-sans text-stone-500"><td class="py-1"></td><td>können</td><td>müssen</td><td>wollen</td><td>sollen</td><td>dürfen</td><td>mögen</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1 font-sans text-stone-500">ich</td><td class="font-bold" data-voz="ich kann">kann</td><td class="font-bold" data-voz="ich muss">muss</td><td class="font-bold" data-voz="ich will">will</td><td class="font-bold" data-voz="ich soll">soll</td><td class="font-bold" data-voz="ich darf">darf</td><td class="font-bold" data-voz="ich mag">mag</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1 font-sans text-stone-500">du</td><td>kannst</td><td>musst</td><td>willst</td><td>sollst</td><td>darfst</td><td>magst</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1 font-sans text-stone-500">er/sie/es</td><td class="font-bold">kann</td><td class="font-bold">muss</td><td class="font-bold">will</td><td class="font-bold">soll</td><td class="font-bold">darf</td><td class="font-bold">mag</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1 font-sans text-stone-500">wir</td><td>können</td><td>müssen</td><td>wollen</td><td>sollen</td><td>dürfen</td><td>mögen</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1 font-sans text-stone-500">ihr</td><td>könnt</td><td>müsst</td><td>wollt</td><td>sollt</td><td>dürft</td><td>mögt</td></tr>
+        <tr><td class="py-1 font-sans text-stone-500">sie/Sie</td><td>können</td><td>müssen</td><td>wollen</td><td>sollen</td><td>dürfen</td><td>mögen</td></tr>
+      </table>
+      </div>
+      <p class="mt-2 text-stone-500"><b>ich = er/sie/es</b>: sin -e con ich y sin -t con er (<i>ich kann, er kann</i>). Con ich, du y er la vocal cambia (ö → a, ü → u, o → i); con wir, ihr, sie se queda la del infinitivo. Para recordarlos: dos con o (wollen, sollen), dos con ö/ü (können, müssen) y dürfen y mögen. <span class="es">dürfen y mögen se nombraron en clase; la tabla del libro trae los otros cuatro.</span></p>
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 space-y-2">
+      <b>müssen o sollen</b> <span class="text-stone-500">(la pregunta que más se repitió)</span>
+      <p><b>müssen</b> = una orden u obligación: lo tenés que hacer, quieras o no. <span class="font-mono" data-voz>Ich muss jeden Tag arbeiten.</span></p>
+      <p><b>sollen</b> = un consejo, lo que "deberías" hacer (como lo que dice un médico o un profe): <span class="font-mono" data-voz>Du sollst Wasser trinken.</span> <span class="es text-stone-500">Deberías tomar agua.</span></p>
+      <p><b>dürfen</b> = tener permiso: <span class="font-mono" data-voz>Ich darf zur Party gehen.</span> <span class="es text-stone-500">Me dejan ir a la fiesta.</span></p>
+      <p class="text-stone-500">En alemán no se ponen dos verbos conjugados seguidos (como "estoy corriendo"): uno se conjuga y el otro va al final en infinitivo.</p>
+    </div>
+  </div>
+
+  <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3 text-sm">
+    <h3 class="font-bold">Die Verabredung: el email de Mara (ejercicio 10)</h3>
+    <p class="text-stone-500"><i>die Verabredung</i> = cuando quedás con alguien para hacer algo. Lo que se leyó en clase:</p>
+    <div class="grid md:grid-cols-2 gap-x-6 gap-y-2">
+      <div class="font-mono space-y-1.5" data-voz>
+        <p>Hallo Johanna, ich habe ein Problem. Wir können leider nicht ins Kino gehen. Stress, Stress, Stress!</p>
+        <p>Hannes ist bis Dienstag in Hamburg und ich muss jeden Tag arbeiten, auch am Wochenende.</p>
+        <p>Am Abend muss ich noch einkaufen und kochen. Und die Kinder müssen Hausaufgaben machen und viel für die Schule lernen.</p>
+        <p>Zum Arzt muss ich auch noch gehen.</p>
+      </div>
+      <div class="es text-stone-500 space-y-1.5">
+        <p>Hola Johanna, tengo un problema. Lamentablemente no podemos ir al cine. ¡Estrés, estrés, estrés!</p>
+        <p>Hannes está en Hamburgo hasta el martes y yo tengo que trabajar todos los días, también el fin de semana.</p>
+        <p>En la noche todavía tengo que hacer las compras y cocinar. Y los chicos tienen que hacer tareas y estudiar mucho para el colegio.</p>
+        <p>Y también tengo que ir al médico.</p>
+      </div>
+    </div>
+    <p>Después el email sigue: el domingo en la tarde Mara y los chicos <b>quieren</b> visitar a su hermano (<i>wollen … besuchen</i>), le pregunta si van a yoga el miércoles y se despide con <span class="font-mono" data-voz>Liebe Grüße</span> <span class="es text-stone-500">(saludos cariñosos)</span>.</p>
+    <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50">
+      <b>La respuesta de Johanna</b> (se completó en el chat):
+      <ul class="font-mono mt-1 space-y-1">
+        <li data-voz>Oh, so ein Stress! Wir können uns gern am Mittwoch treffen.</li>
+        <li data-voz>Ich muss bis sechs Uhr arbeiten, aber dann können wir uns sehen.</li>
+        <li data-voz>Kannst du zum Yoga gehen? Oder wollen wir joggen?</li>
+        <li data-voz>Am Freitag macht Albert eine Party. Wollt ihr kommen?</li>
+        <li data-voz>Wir können ja morgen telefonieren.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CORRECCIONES -->
+<section id="errores" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">6. Correcciones <span class="text-base font-normal text-stone-500">errores que aparecieron en clase</span></h2>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[640px] text-sm bg-white dark:bg-stone-800 rounded-lg overflow-hidden">
+      <thead><tr class="text-left bg-stone-100 dark:bg-stone-700/50"><th class="p-2">Se dijo</th><th class="p-2">Correcto</th><th class="p-2">Por qué</th></tr></thead>
+      <tbody>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Mara arbeitet am Freitag von neun bis fünfzehn Uhr</td><td class="p-2 font-mono font-bold" data-voz>Mara arbeitet am Freitag von neun bis siebzehn Uhr.</td><td class="p-2">En el calendario dice 9:00–17:00: 17 = <i>siebzehn</i> (<i>fünfzehn</i> es 15). En clase salieron las dos.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">am Samstag und Sonntag von sieben bis fünfzehn Uhr</td><td class="p-2 font-mono font-bold" data-voz>am Samstag und Sonntag von sieben bis vierzehn Uhr</td><td class="p-2">El fin de semana Mara trabaja de 7 a 14 (la profe dijo "de 7 a 2").</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Arbeitet Mara am Freitag … (como afirmación)</td><td class="p-2 font-mono font-bold" data-voz>Mara arbeitet am Freitag.</td><td class="p-2">Con el verbo primero es una <b>pregunta</b>. En una afirmación el verbo va en la posición 2.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Mara trifft am Dienstag von 19:30 …</td><td class="p-2 font-mono font-bold" data-voz>Mara trifft am Dienstag um neunzehn Uhr dreißig Annalisa.</td><td class="p-2">Una sola hora → <i>um</i>. <i>von</i> siempre necesita su <i>bis</i>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">trifft = break, descanso</td><td class="p-2 font-mono font-bold" data-voz>treffen · sie trifft</td><td class="p-2">Significa <b>encontrarse con</b> alguien (quedar a las 4 en un café).</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">mein Tasche, sein Tasche</td><td class="p-2 font-mono font-bold" data-voz>meine Tasche, seine Tasche</td><td class="p-2"><i>die</i> Tasche → <b>meine / seine</b> (se escapó al explicar).</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">ihr müsst → "er müsst"</td><td class="p-2 font-mono font-bold" data-voz>ihr müsst</td><td class="p-2">La forma con -t es la de <b>ihr</b> (ustedes); <i>er</i> es <i>muss</i>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Mara kann morgen arbeitet</td><td class="p-2 font-mono font-bold" data-voz>Mara kann morgen arbeiten.</td><td class="p-2">Ya se conjugó el modal (<i>kann</i>); el otro verbo va al final en infinitivo.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Mara muss nicht … (sin conjugar porque es un nombre)</td><td class="p-2 font-mono font-bold" data-voz>Mara muss jeden Tag arbeiten.</td><td class="p-2">Con un nombre también se conjuga: Mara = <i>sie</i> → <b>muss</b>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">sollen = una orden</td><td class="p-2 font-mono font-bold" data-voz>Du sollst lernen. · Du musst lernen.</td><td class="p-2"><i>sollen</i> es un consejo ("deberías"); la orden es <i>müssen</i>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">montag, freitag</td><td class="p-2 font-mono font-bold" data-voz>Montag, Freitag</td><td class="p-2">Los días de la semana son sustantivos: siempre con mayúscula.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">der Mann = esposo</td><td class="p-2 font-mono font-bold" data-voz>mein Mann · der Ehemann</td><td class="p-2"><i>der Mann</i> solo es "el hombre"; con posesivo (<i>mein Mann</i>) significa "mi esposo".</td></tr>
+        <tr><td class="p-2 font-mono line-through decoration-red-500">Ich studiere für die Schule</td><td class="p-2 font-mono font-bold" data-voz>Ich lerne für die Schule.</td><td class="p-2">Colegio, materias, idiomas → <i>lernen</i>. Carrera universitaria → <i>studieren</i>.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- PRÁCTICA -->
+<section id="practica" class="space-y-4 scroll-mt-24">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <h2 class="text-2xl font-bold">7. Práctica</h2>
+      <p class="text-sm text-stone-500">Escribí la palabra que falta y presioná Enter o "Revisar". Sin teclado alemán podés escribir ae, oe, ue.</p>
+    </div>
+    <div class="text-sm">Aciertos: <b id="score" class="tabular-nums">0</b> / <span id="total" class="tabular-nums">0</span></div>
+  </div>
+  <div id="ejercicios" class="grid md:grid-cols-2 gap-3"></div>
+  <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-sm">
+    <b>Para escribir</b>
+    <ul class="list-disc pl-5 mt-1 space-y-1">
+      <li>Tu semana: 3 frases con <span class="font-mono">am …</span>, <span class="font-mono">um … Uhr</span> y <span class="font-mono">von … bis …</span>. Ej.: <span class="font-mono">Ich arbeite von Montag bis Freitag.</span></li>
+      <li>Presentá a tu familia como Mara: <span class="font-mono">Mein Bruder heißt … Meine Mutter ist … Am Wochenende besuche ich oft meinen / meine …</span></li>
+      <li>Dos frases sobre el email de Mara: una que sí puede, tiene que o quiere hacer, y otra con <i>nicht</i>: <span class="font-mono">Mara muss jeden Tag arbeiten. Mara kann nicht ins Kino gehen.</span></li>
+      <li>La misma frase con los 6 modales: <span class="font-mono">Ich kann / darf / muss / will / soll … Deutsch lernen.</span> ¿Qué cambia en cada una?</li>
+    </ul>
+  </div>
+</section>
+
+<!-- TRANSCRIPCIÓN -->
+<section id="transcripcion" class="space-y-3 scroll-mt-24">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <h2 class="text-2xl font-bold">Transcripción completa</h2>
+      <p class="text-sm text-stone-500">Automática (Whisper). Las líneas marcadas <span class="text-teal-700 dark:text-teal-300">AUDIO</span> son los audios del libro, transcritos en alemán. Puede tener errores.</p>
+    </div>
+    <input id="buscar" type="search" placeholder="Buscar (ej. Dobart, muss, Plattform)…" class="w-full sm:w-72 px-3 py-2 rounded border border-stone-300 dark:border-stone-600 bg-white dark:bg-stone-800 text-sm">
+  </div>
+  <p id="conteo" class="text-xs text-stone-500"></p>
+  <div id="tx" class="max-h-[70vh] overflow-y-auto rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 divide-y divide-stone-100 dark:divide-stone-700 text-sm"></div>
+</section>
+
+</main>
+
+<footer class="max-w-5xl mx-auto px-4 py-8 text-xs text-stone-500 flex flex-wrap justify-between gap-2">
+  <span>Resumen hecho a partir de la grabación y la transcripción de la clase del 7 dic 2026.</span>
+  <a href="2026-11-23-alltag-und-familie.html" class="hover:underline">← Clase anterior: Alltag und Familie</a>
+</footer>
+
+<script type="text/plain" id="txData">
+Transcripción — clase de alemán (2026-12-07)
+Generada automáticamente con Whisper large-v3; puede tener errores.
+
+[00:00:21] Buenas noches, Miss. Buenas noches.
+[00:00:27] Miss, una pregunta.
+[00:00:31] Sí, diga.
+[00:00:33] La semana pasada teníamos tarea. ¿Por qué en la plataforma no aparece la tarea?
+[00:00:41] No, la semana pasada no, porque no todos tenían acceso a la plataforma, entonces no teníamos tarea.
+[00:00:50] Ok, tenía ese pendiente. Penses? Ok.
+[00:01:03] Ok, vamos a esperar que terminen de conectar todos y vamos a continuar.
+[00:01:25] Ok, vamos a comenzar. Encendemos todas nuestras cámaras, por favor. Y comenzamos. Ok, primero
+[00:01:34] Pero vamos a hablar sobre la plataforma y los usuarios, yo sé que la mayoría de ustedes ya tienen acceso a la plataforma, su usuario es su código de estudiante, esto cuando ustedes se matricularon recibieron un documento de servicio al cliente con donde está su nombre y arriba de su nombre hay un número que son seis
+[00:02:06] Entonces, eso, se lo voy a ver aquí. Voy a buscar un ejemplo.
+[00:02:26] ¿En qué momento estoy?
+[00:02:42] Ok.
+[00:02:45] Entonces.
+[00:02:56] Ahorita los muestro.
+[00:03:10] Ok, este es un ejemplo, no es un estudiante real.
+[00:03:23] Ok, entonces les voy a mostrar.
+[00:03:28] Cuando ustedes se matricularon, recibieron esto de servicio al cliente, ¿no? Aquí está su nombre y entonces arriba de su nombre hay un código, ¿ok? Entonces ese código, que normalmente son seis dígitos, pero puede ser que sean más en otros casos, ese es su código, ¿ok? Entonces con ese código
+[00:03:55] Vamos a ir a la red de código. Ustedes van a tomar este código, por ejemplo, este es 1, 9, 1, 9, 1, 9, 1, 9, 1, 9, 9, 1, 9, 1, 9, 1, 9, 1, 9, 1, 9, 1, 9, 1, 9, 1, 9, 1, 9, 1, 9, 1, 9, 1, 9, 1, 9.
+[00:04:03] Uno, dos, tres, cuatro veces. Entonces, ya voy a mostrar.
+[00:04:21] Ok, entonces, ese código es este, por ejemplo, usted para su usuario solo va a escribir ese código más el
+[00:04:35] El at svp en minúscula punto com, ¿ok? Y este es su usuario. Entonces, en la plataforma, usted coloca dónde está usuario, usted coloca esto. Y su contraseña es solamente el código, ¿ok? La primera vez que usted entre, usted lo puede cambiar, pero así es como ustedes pueden entrar a la plataforma para los que todavía tienen problemas con esto.
+[00:05:05] Ok. ¿Tenemos alguna pregunta?
+[00:05:13] ¿No?
+[00:05:23] Ok, solo déjenme ver si está...
+[00:05:29] El link de la plataforma.
+[00:05:32] ¿La plataforma?
+[00:05:32] La plataforma, sí. Ahorita la envío.
+[00:05:50] Entonces, el link...
+[00:06:02] Es este.
+[00:06:06] No sé si lo va a dejar hacer clic, pero en el caso es app.udequi.com
+[00:06:12] barra login. Y entonces ahí pueden entrar a la
+[00:06:17] plataforma. Después ustedes tienen que ir, ya les voy a mostrar.
+[00:06:32] Voy a entrar a mi plataforma ahorita y les voy a mostrar. Obviamente con ustedes se va a ver diferente, pero tienen que ver el periodo. Es el periodo 4-2026. Aquí va a ver su nombre.
+[00:06:58] Y tiene que ver en curso, tiene que buscar el curso donde estamos, que es lunes de 7 a 9 y Vanessa Yering, el A1.2. Ese es el curso. Si usted solamente recibe esta clase, entonces es el único que va a ver. Si recibe más clases, entonces va a ver todos los que usted está recibiendo.
+[00:07:22] Pero tiene que ser importante que está en el periodo 4 y en el curso. Si no, no está así, entonces no va a poder ver nada. Y entonces aquí, después, vamos a Aula Virtual.
+[00:07:41] Y entonces, otra vez el curso. Aquí pueden ver, ustedes obvio lo ven diferente, pero aquí está Semana 1, Semana 2.
+[00:07:53] Estas dos semanas, como ya les dije, no teníamos tareas porque no todos tenían
+[00:07:58] acceso a la plataforma, pero desde hoy sí vamos a tener tarea. Ok, ¿tenemos alguna pregunta?
+[00:08:10] Profesor, a mí no me sale eso, he querido...
+[00:08:16] ¿Pero con cuál usuario está entrando?
+[00:08:20] Con ese mismo, en los números, sino...
+[00:08:23] Con su código más at sbp.com.
+[00:08:27] Sí. Yo sé que se fue detenido.
+[00:08:32] Y no ve, ¿qué no ve, perdón?
+[00:08:39] Repite otra vez, ¿qué es?
+[00:08:40] Es del periodo 4 y las semanas que estamos ahorita, no me sale nada de eso, solo alemán principiante a 1.1.
+[00:08:48] No me sale nada más.
+[00:08:58] Envíeme en chat privado, solamente a mí, aquí en Zoom, su usuario y contraseña.
+[00:09:07] Maestra, a mí tampoco. Si hubo el mismo problema de la semana pasada, no me aparece nada, nada. Ni 1.1, ni nada.
+[00:09:16] Creo que vamos a ver algo. No sé, en ese caso... ¿Ese es el mismo problema que tiene usted, Sebastián?
+[00:09:27] Correcto, el mismo problema. Entonces vamos a ver si yo los veo aquí en el curso,
+[00:09:32] porque si no los veo en el curso es probable que no están.
+[00:09:42] Genzi. Sí, aquí está Genzi.
+[00:09:46] Y Sebastián.
+[00:09:52] Sí, aquí están los dos, entonces sí deberían de verlo.
+[00:09:58] Ok, voy a preguntar otra vez.
+[00:10:06] Voy a preguntar otra vez, voy a enviar, o no, en ese caso ustedes tienen que enviar,
+[00:10:13] un momento, quiero ver si le enviaron a ustedes esto.
+[00:10:18] Sí, maestra, mandaron un link, creo, para reportar cualquier problema.
+[00:10:22] Sí, ellos son los que encargan de hacer eso. Entonces, envíenlo a, hagan click donde está esa imagen, y ahí está un número de WhatsApp, 9275-9537,
+[00:10:37] Y a ellos envíenle un screenshot de pantalla con el problema que tiene, con su código y contraseña, su usuario y contraseña y díganle cuál es el problema.
+[00:11:01] a responder si lo envían hoy ellos le van a responder probablemente mañana de 8 a 10
+[00:11:12] eso es el coste si ok muy bien entonces vamos a comenzar
+[00:11:42] Ok, entonces la última vez estábamos con los horas, ¿no? Ahora vamos a ver calendario, ¿ok? Este es el calendario de la familia Dobart, ¿ok?
+[00:12:00] Ok, entonces ellos aquí los días de la semana, recordamos los días de la semana, ¿no?
+[00:12:09] Freitag, Samstag, Sonntag, Montag, Dienstag.
+[00:12:13] Ok, entonces está el que hace Florian, Lena, Hannes, Mara.
+[00:12:24] Y sí, Mara. Ok.
+[00:12:33] Entonces, vamos a ver, aquí tenemos que ver cuándo y a qué hora, por ejemplo, vamos a hacer el número uno.
+[00:12:45] Hannes, vamos a ver aquí Hannes, en Hamburg.
+[00:12:50] Hannes va a estar en Hamburg del domingo hasta el martes.
+[00:13:10] Entonces, cuando tenemos un periodo de tiempo desde hasta, entonces esto decimos así.
+[00:13:18] Así, von, entonces aquí por ejemplo, Hannes ist von Sonntag bis, hasta, bis, ¿qué día era?, Dienstag in Hamburg.
+[00:13:48] Hanes está desde el domingo hasta el martes en Hamburgo.
+[00:13:57] No sé por qué solo se escribió eso, pero ok. Entonces vamos a escribir en el cuaderno.
+[00:14:06] ¿Pueden ver todo esto? ¿O lo hago más pequeño?
+[00:14:11] Voy a intentar. Ah, no.
+[00:14:13] Así. Creo que así sí lo pueden ver todos, ¿no? Así.
+[00:14:24] Entonces, vamos a escribir lo que falta en esto.
+[00:14:28] Entonces, por ejemplo, Mara arbeitet. ¿Qué significa arbeitet?
+[00:14:36] Trabaja.
+[00:14:42] Entonces, aquí von bis, desde hasta los días y las horas.
+[00:14:49] Entonces, aquí sí sería una oración por cada día y por cada hora.
+[00:14:54] No puede ser este en una oración y este porque son las mismas horas en otro. Entonces vamos a escribirlo y después vamos a hablar sobre cómo. Escriba cómo piensa usted que se puede escribir. Recuerden que von es desde bis hasta. Entonces comienza del, cuando comienza von y donde termina bis.
+[00:15:24] Que es para días y para horas.
+[00:16:16] Ok, ya hicimos Mara, solo Mara ahorita,
+[00:16:28] Ok, entonces vamos a escribir en el chat. Mensaje privado para mí, por favor.
+[00:16:36] Es solo una oración, ¿verdad, Miss?
+[00:16:39] En este caso son dos porque si usted ve aquí son dos horas diferentes.
+[00:16:45] Aquí este es un horario diferente que estos dos días.
+[00:16:49] Estos dos días sí los puede colocar juntos, pero éste no se puede colocar en la misma oración.
+[00:16:56] Ah, ok. Gracias, Miss.
+[00:17:04] O lo podemos unir con und, y. Pero primero vamos a hacer las dos oraciones y después vamos a unirlo.
+[00:18:45] Ok, perdón, se desconectó el Zoom. Ok, entonces ahora voy a compartir otra vez.
+[00:18:58] Aquí está.
+[00:19:14] Miss, ¿en el Zoom se lo tenemos que mandar?
+[00:19:19] Sí, envíelo como mensaje privado en Zoom.
+[00:19:24] Es que dice que no está en la reunión.
+[00:19:29] Creo porque se desconectó. Intente otra vez. Estoy como 06 cursos.
+[00:19:38] No, es que dice que curso San Vicente de Paul no está en la reunión.
+[00:19:43] Ok, voy a intentar enviarles un mensaje a ustedes.
+[00:19:50] ¿Pueden ver mi mensaje?
+[00:19:56] ¿No lo ven?
+[00:19:57] Eh, sí se mira.
+[00:20:01] Ok, entonces intente buscar a ese... Ok, a usted.
+[00:20:05] Christel, a usted se lo voy a enviar, entonces...
+[00:20:10] Ok. Espere, no, no envíe ahorita.
+[00:20:13] Lo envíe general, pero ahorita lo estoy enviando solo a usted.
+[00:20:18] Ok.
+[00:20:18] Ok.
+[00:20:19] Ahí cayó, creo, el primero.
+[00:20:24] Ajá.
+[00:20:26] Ok.
+[00:20:31] Tampoco me permite enviarlo.
+[00:20:35] ¿Quién dijo eso?
+[00:20:36] Perdón, para enviárselo.
+[00:20:37] Yo, José.
+[00:20:39] José.
+[00:20:40] José Joaquín.
+[00:20:42] José Antonio Castañeda.
+[00:20:45] Está como José Castañeda, vamos a ver.
+[00:20:48] Sí.
+[00:20:51] Solo veo aquí José Joaquín, no veo.
+[00:20:54] Voy, voy.
+[00:20:55] ¿Cómo está aquí en Zoom?
+[00:20:57] Déjeme ver.
+[00:21:00] Que a veces me cambia esto siempre.
+[00:21:02] Ah, Castañeda José.
+[00:21:03] Ah, ok, sí.
+[00:21:07] Ok, listo.
+[00:21:09] Ok.
+[00:21:11] Entonces, a ese solo conteste.
+[00:21:29] Ok, vamos a ver, Helga, ¿está aquí?
+[00:21:37] Sí, señora, aquí estoy tratando de entender lo que están haciendo, lo siento.
+[00:21:42] Ok, no hay problema. Estamos ahorita con el calendario, con días y horas. Entonces vamos a hacer oraciones. Ya hicimos, por ejemplo, Hannes, aquí tiene que ver usted el horario de estas personas, de la familia Dobart.
+[00:21:58] Entonces, por ejemplo, Hannes, entonces usted va aquí a ver Hannes, dice Hamburg, cuándo va a estar él en Hamburgo. Entonces aquí, por ejemplo, él está del domingo, del Sonntag hasta el Dienstag.
+[00:22:11] Entonces, aquí pueden ver, von, desde, bis, hasta, ¿no?
+[00:22:18] Entonces, von Sonntag bis Dienstag, por ejemplo, del domingo hasta el martes.
+[00:22:24] Igual con las horas, von neun bis siebzehn Uhr.
+[00:22:30] ¿Ok?
+[00:22:33] Miss, yo le mandé el mensaje al privado, pero no sé si le cae, no sé si lo puede ver.
+[00:22:40] Lauren, ok, vamos a ver.
+[00:22:44] Sí, sí, sí.
+[00:22:53] Ok, vamos, voy a leerlos desde el comienzo, vamos a ver.
+[00:23:11] Ok.
+[00:23:25] Pon José Joaquín solo con una N y con D pequeño.
+[00:23:37] Mara Arbaite, Sebastian, creo que sí, Sebastian, Mara Arbaite.
+[00:24:02] Ok, entonces, esto es, cuando solo es un día, por ejemplo aquí con Mara, que ella el viernes trabaja, solo el viernes es de 9 a 5 y el resto del tiempo es de 7 a 2, entonces el único día, cuando solo hablamos de uno es am, am Montag, Dienstag, am Mittwoch, Antonastag,
+[00:24:32] Entonces, Mara arbeitet am Freitag von, lo voy a escribir aquí, Mara arbeitet am Dienstag, am Freitag, pero recuerden que es cuando solo es un día.
+[00:24:55] Am Freitag von neun bis fünfzehn ua.
+[00:25:17] Y el otro, entonces estos sí son dos, estos dos días es el mismo horario,
+[00:25:29] En este caso podemos, porque sólo son dos, am Samstag, un Sonntag, el sábado y el domingo,
+[00:25:45] si serían como tres, entonces del sábado al lunes, por ejemplo, en este caso podemos hacer
+[00:25:55] Am Samstag. Es la misma lógica que tiene en español, ¿no?
+[00:26:02] Entonces Mara arbeitet
+[00:26:10] am Samstag und Sonntag
+[00:26:23] Entonces, aquí están dos oraciones separadas. Si quiero unir estas dos oraciones, entonces Mara arbeitet am Freitag von neun bis fünfzehn Uhr und, entonces en lugar de esto, en lugar de Mara arbeitet otra vez und am Samstag und Sonntag von sieben bis fünfzehn Uhr und, entonces en lugar de esto, en lugar de Mara arbeitet otra vez und am Samstag und Sonntag von sieben
+[00:26:46] Así lo puedo unir. Ok. ¿Tenemos alguna pregunta?
+[00:26:55] Ok. Entonces, para Díaz. Yo tenía una consulta, profe.
+[00:27:02] Sí, diga. Aquí, ¿por qué nos usó la lógica
+[00:27:06] la vez pasada de poner primero el verbo y después el nombre? ¿No sería arbeitet, mara?
+[00:27:14] Ah, porque cuando es arbeitet, primero es para hacer una pregunta. Entonces, en ese caso, aquí estamos dando información, estamos viendo esa información y estamos diciendo, no estamos preguntándolo, entonces, en ese caso, si arbeitet, mara, am Freitag, von neun bis fünfzehn Uhr, es una pregunta, si usted coloca esto aquí.
+[00:27:36] Aquí. Pero para oraciones, si para oraciones, el verbo va en la segunda posición.
+[00:27:48] Listo. Se puede hacer de dos formas. El verbo siempre
+[00:27:53] en la segunda posición, ¿no? Mara arbeitet am Freitag von neun bis fünfzehn Uhr, se
+[00:27:58] Se puede así o también se puede comenzar con esto.
+[00:28:02] Am Freitag arbeitet Mara von neun bis siebzehn Uhr.
+[00:28:07] Entonces, se cambia este para acá y este para acá,
+[00:28:10] pero el verbo en una oración siempre está en la segunda posición, siempre.
+[00:28:17] Entonces, no importa si se hacen esos cambios,
+[00:28:20] el verbo siempre tiene que quedar en la segunda posición,
+[00:28:25] en oraciones, ya cuando es pregunta es diferente.
+[00:28:28] Entonces aquí, por ejemplo, cuando vemos cuándo, am Montag, am Dienstag, am Mittwoch, o también am Vormittag, con los diferentes tiempos del día, am Vormittag es como antes del mediodía, am Nachmittag es después del mediodía, am Abend, am Morgen, y así, todo es con am.
+[00:28:50] Cuando ya estamos hablando de tiempo, entonces es um, um drei ua, um viertel nach, cualquier hora que sea, um, okay?
+[00:29:00] Am es para días y momentos en el día y um es para horas. Y wie lange, cuánto tiempo, entonces von bis,
+[00:29:10] desde el domingo hasta el martes, por ejemplo, o desde, aquí sí se usan los dos, se usa von y bis
+[00:29:18] Es para los dos, para días y para horas.
+[00:29:26] Ok, ahora vamos a hacer Florian. Florian, ¿dónde está? Aquí está.
+[00:29:33] Entonces, kein Spiel. ¿Qué significa kein Spiel?
+[00:29:40] No juega.
+[00:29:41] Que no juega. Entonces aquí tenemos que ver cuando sí juega, que sería aquí, el sábado, Samstag, um Viertel nach vier, sábado a las 2, sí juega, y entonces el resto lo escribimos como que no juega.
+[00:30:02] Ok, entonces vamos a hacer la oración. Intenten hacerlo con UNT. Intenten unirlos con UNT para hacer una sola oración. Vamos a ver cómo va con eso.
+[00:30:21] O sea, en la oración tenemos que decir el día que juega y el día que no juega.
+[00:30:26] No, el que juega, aquí está, entonces esto no lo vamos a decir, tenemos que decir solo cuando no juega.
+[00:30:34] Ah, ok.
+[00:30:35] Por ejemplo, el momento que no juega. Por ejemplo, aquí Dr. Schwartz es que tiene
+[00:30:42] un, un, un, ¿cómo se dice eso? una cita con el Dr. Schwartz, ¿no? Entonces aquí,
+[00:30:52] Onkel Matt, visitar al Onkel Matt, entonces aquí tiene training y aquí trompete, trompete es trompeta, entonces está como tocando o practicando trompeta, entonces en esos momentos no está jugando, entonces el único aquí, entonces este no,
+[00:31:16] No, pero la oración va a decir que en esto y en esto no, no va a jugar, no juega.
+[00:31:25] O sea, decimos el, o sea, por ejemplo, decimos el lunes hace tal cosa.
+[00:31:32] Sí, en este caso no es qué hace, porque aquí ya lo que nos interesa saber es cuándo no juega.
+[00:31:39] Entonces, por ejemplo, Florian tiene el viernes a las nueve y del domingo al martes kein Spiel, por ejemplo.
+[00:31:59] Gracias, Miss.
+[00:32:00] De nada.
+[00:32:42] Ok, lo escribimos en el chat para revisar.
+[00:33:13] Ok, recuerden que las horas y días van en este espacio aquí, entonces hay que dejar
+[00:33:22] Esto, así como está, solamente aquí, Florian hat, eso queda ahí, solo aquí le agregan días y horas y después Kanspiel también queda donde está.
+[00:33:49] Pero aquí, por ejemplo, no dice desde qué hora y hasta qué hora. Entonces, ¿cómo ponemos solo la hora?
+[00:34:01] Sí, pero en este caso puede solo colocar los días en los que no juega.
+[00:34:14] Está bien, entonces nada más los días, no podemos poner las horas si no queremos.
+[00:34:19] Las horas no, solamente los días, porque igual, por ejemplo, a las nueve que tiene
+[00:34:25] No es que no significa que a las ocho estaba jugando, ¿no? Entonces, solo los días en los que no juega.
+[00:34:35] Pero sí, recuerden que la oración tiene que quedar así, Florian Hart, y entonces aquí agregan los días y queda, el Keinspiel queda donde está.
+[00:35:01] Y recuerden que los días de la semana sí se escriben con letra mayúscula.
+[00:35:22] Ok, muy bien. Entonces, Florian hat am Freitag, Sonntag, Montag und Dienstag, kein Spiel.
+[00:35:32] Ok, ahora vamos a hacer, antes de continuar, vamos a leer aquí un poco y vamos a ver las cosas que tal vez no conocemos.
+[00:35:44] Mathe Test, examen de matemáticas.
+[00:35:52] Geburtstag Suni, imagino que Suni es la amiga, entonces Geburtstag es cumpleaños.
+[00:35:59] Onkel Michi, va a visitar al Onkel Michi, imagino.
+[00:36:05] Geige es violín.
+[00:36:08] Englisch Test, examen de inglés.
+[00:36:10] Entonces, friseur es el que corta el pelo. Barbero o la mujer que corta pelo, que hace como cosas como el color y todo eso es friseur, es estilista.
+[00:36:37] Friseur es para hombre, friseurin es femenino, es la mujer, friseur es un hombre que hace estos procedimientos.
+[00:36:47] Mutter, Mama, Hamburg, Arbeit, trabajo, Annalisa, imagino que va a visitar la amiga Annalisa.
+[00:36:59] Ok, entonces, Lena hat Geigenunterricht.
+[00:37:05] ¿Qué significa Geigenunterricht?
+[00:37:07] Geige, como decimos aquí, es violín.
+[00:37:10] Entonces, Unterricht es clase.
+[00:37:12] Si usted quiere decir clase de cualquier clase,
+[00:37:15] lo que hace es que coloca el nombre de la clase antes
+[00:37:18] y le coloca atrás Unterricht, ok?
+[00:37:23] Entonces, Geigenunterricht, o si es clase de alemán, Deutschunterricht,
+[00:37:26] Es clase de nadar, Schwimmunterricht, y así, ok. Entonces, ¿cuándo tiene Lena Geigenunterricht?
+[00:37:37] Este sí con día y hora, porque solo es uno.
+[00:38:53] Muy bien.
+[00:39:05] Muy bien.
+[00:39:16] Muy bien.
+[00:39:18] Muy bien.
+[00:39:27] Perfecto. Ok.
+[00:39:32] Sí, todos están muy bien.
+[00:39:35] Entonces el último MAGA, TRIFT, es que se va a reunir o va a ver, a analiza.
+[00:39:45] Ok, entonces este también, día y hora.
+[00:40:10] Um, eh, quién? Ani, um.
+[00:40:15] Mis, cuál vino, disculpe?
+[00:40:18] El número cinco, Maratrift, con día y hora para análisis.
+[00:40:26] Ani, entonces es um, porque von necesita, von es de, entonces necesita un tiempo en que va a terminar también, pero cuando solo es una hora, entonces solamente um.
+[00:40:45] Drift. Drift es como break, descanso, ¿no?
+[00:40:51] No, es como meet, como encontrarse, como por ejemplo, si ustedes amigos dicen, nos vamos a ver a las cuatro en esta cafetería.
+[00:41:03] Ok.
+[00:41:04] Prefen.
+[00:41:07] Ok, gracias.
+[00:41:09] De nada. Recuerden que siempre es primero el día y después la hora.
+[00:41:40] Ok, perfecto.
+[00:41:51] ¿Tenemos dudas con esto? ¿No? Ah, ¿qué pasó? ¿Pueden ver mi pantalla siempre?
+[00:42:00] Sí.
+[00:42:03] Ok.
+[00:42:04] ¿Qué?
+[00:42:19] Muy bien, entonces vamos a continuar.
+[00:42:32] Ok, vamos a escuchar entonces aquí estas conversaciones y vamos a decir
+[00:42:41] Escriban en su cuaderno si son richtig, es verdadero y falsch, es falso, entonces si son verdadero o falso escriban solo del 1 al 4 y después lo van a, vamos a ver, ok.
+[00:43:10] [audio del libro] Musikschule Stadt Frankfurt. Guten Tag. Wir können Ihren Anruf leider nicht persönlich entgegennehmen, aber Sie können uns gern eine Nachricht hinterlassen.
+[00:43:26] [audio del libro] Hier ist Mara Dobert, die Mutter von Florian und Lena. Meine Kinder können diese Woche leider nicht zum Musikunterricht kommen.
+[00:43:34] [audio del libro] Meine Tochter Lena ist krank. Sie kann auch nicht in die Schule gehen. Und mein Sohn Florian kann am Dienstag auch nicht zum Trompetenunterricht kommen. Er ist den ganzen Tag in der Schule. Die Klasse macht ein Projekt bis 18 Uhr. Tut mir leid. Können Sie bitte die Lehrer informieren? Danke.
+[00:43:58] ¿Lo escuchamos?
+[00:44:02] No se escuchó.
+[00:44:09] ¿Y si se escuchó a mí?
+[00:44:13] Ok, entonces vamos a escucharlo otra vez.
+[00:44:17] Generalmente los audios son, se sienten rápido, pero porque son como la, como habla la gente normalmente, entonces por eso son así. Pero vamos a escuchar otra vez.
+[00:44:32] [audio del libro] Musikschule Stadt Frankfurt. Guten Tag.
+[00:44:35] [audio del libro] Wir können Ihren Anruf leider nicht persönlich entgegennehmen,
+[00:44:38] [audio del libro] aber Sie können uns gern eine Nachricht hinterlassen.
+[00:44:42] [audio del libro] Hier ist Mara Dobat, die Mutter von Florian und Lena.
+[00:44:47] [audio del libro] Meine Kinder können diese Woche leider nicht zum Musikunterricht kommen.
+[00:44:51] [audio del libro] Meine Tochter Lena ist krank.
+[00:44:54] [audio del libro] Sie kann auch nicht in die Schule gehen.
+[00:44:56] [audio del libro] Und mein Sohn Florian kann am Dienstag auch nicht zum Trompetenunterricht kommen.
+[00:45:01] [audio del libro] Er ist den ganzen Tag in der Schule.
+[00:45:04] [audio del libro] Die Klasse macht ein Projekt bis 18 Uhr.
+[00:45:07] [audio del libro] Tut mir leid.
+[00:45:08] [audio del libro] Können Sie bitte die Lehrer informieren?
+[00:45:11] [audio del libro] Danke.
+[00:45:15] Ok, entonces, Mara Doba telefonía de la Musikschule, ¿entendemos qué es esto?
+[00:45:26] Sí, ella sí llamó a la Escuela de Música.
+[00:45:29] Ajá, entonces, ¿eso es Richtig o Falsch?
+[00:45:33] Richtig.
+[00:45:34] Richtig.
+[00:45:45] La hija Lena va a estar el domingo en la escuela, pero no, ¿verdad?, porque se supone que está enferma y no va a ir.
+[00:45:55] Correcto, entonces eso es falso.
+[00:45:58] Falso.
+[00:46:00] El hijo de Florian viene el domingo para el ensayo de trompetas.
+[00:46:08] No, tiene un proyecto.
+[00:46:14] ¿Qué es el ensayo de trompetas?
+[00:46:17] El ensayo de trompetas.
+[00:46:21] Eso es malo, ¿no?
+[00:46:25] Florian ist krank und bleibt zu Hause?
+[00:46:29] No, es la niña.
+[00:46:32] Falsch, es la niña la que está, es Elena la que está enferma.
+[00:46:38] Ok, muy bien.
+[00:46:41] Entonces aquí tenemos de Elthan, los padres, de Afata, de Mota, de Quinda, los niños.
+[00:46:53] Vamos a escribir aquí cómo se llaman los niños.
+[00:46:59] Kindalina und?
+[00:47:04] Florian.
+[00:47:06] Florian.
+[00:47:08] Ok.
+[00:47:11] Entonces, vamos aquí a ver die Possessivartikel.
+[00:47:17] Ok.
+[00:47:18] Ok, entonces para esto antes voy a mostrarlo mejor. Vamos a comenzar primero con el nominative, ok, pero voy a mostrarlo a ustedes algo para más fácil.
+[00:47:44] Estos son en nominative.
+[00:47:53] Estos son los artículos posesivos en nominative.
+[00:47:57] Entonces, aquí tenemos los pronombres personales ich, du, er, sie, es, wir, ihr, sie.
+[00:48:09] Sie, okay? Entonces, por ejemplo,
+[00:48:20] okay, entonces, por ejemplo, para ich en masculino, para ich es mein, para du es dein,
+[00:48:29] para er es sein, para es es sein, para sie, femenino es ihr, para wir es unser,
+[00:48:36] Para IA es OEA, para ZI plural es IA y para ZI formal es IA.
+[00:48:44] ¿Cuál es la diferencia aquí?
+[00:48:46] Bien importante que siempre formal es con letra mayúscula, ¿ok?
+[00:48:54] Entonces, este es en masculino.
+[00:48:57] En femenino, para ich es meine, para du es deine, er y es seine, para sie es ihre, para wir es unsere, para ihr es eure, para sie, plural, es ihre, para sie, formal, ihre.
+[00:49:17] Igual, aquí vemos la diferencia en que ihre, formal, es con mayúscula.
+[00:49:24] Das, ich, es, mein, du, es, dein, er, es, sein, sie, es, ihr, wir, es, unser, ihr, es, euer, es, sie, ihr, ihr, igual, mayúscula, perdón, y en plural, meine, deine, seine, ihre, unsere, eure, ihre, y mayúscula.
+[00:49:49] Entonces, estos dos son iguales y estos dos son iguales.
+[00:49:56] Esto es en nominative. En acusative,
+[00:50:03] ¿cuál es el único que cambia en acusative?
+[00:50:09] De estos cuatro, ¿cuál cambia en acusativo?
+[00:50:13] Die.
+[00:50:14] No es die.
+[00:50:18] Der, meinen.
+[00:50:21] Dea es el que cambia en acusativo.
+[00:50:26] Entonces, por ejemplo, aquí solamente se le agrega el en a todo esto.
+[00:50:31] Meinen, deinen, seinen, ihren, unseren, euren, ihren.
+[00:50:40] Es todo lo que hay que hacer para acusativo. Entonces, ¿cómo usamos esto? Por ejemplo,
+[00:50:48] lo vamos a hacer en nominativo primero. Si estoy hablando de, vamos a usar Stuhl. Voy a decir
+[00:51:00] Es decir, mi silla, mein Stuhl, tu silla, dein Stuhl, la silla de nosotros, unser Stuhl, y así voy con según de quién es el dueño de esa silla.
+[00:51:16] Si la palabra es, por ejemplo, Buch, libro, libro es das, das Buch, ¿no?
+[00:51:23] Entonces, aquí, si es mi libro, mein Buch, dein Buch, sein Buch y así, según de quién es el dueño del libro.
+[00:51:32] Si es die, por ejemplo, die Tasche, la cartera. Mein Tasche, deine Tasche, sein Tasche. Entonces,
+[00:51:43] según el dueño de la cartera es como voy a colocar esto. Y en plural, si tengo, por ejemplo, autos,
+[00:51:54] Recuerden que en plural, no importa cuál artículo tenía la palabra antes,
+[00:52:02] normalmente auto es das, pero cuando es autos, die cambia a plural,
+[00:52:09] entonces el artículo va a cambiar a plural del noun.
+[00:52:16] Entonces es meine Autos, deine Autos y así.
+[00:52:19] O por ejemplo, Bücher, que también das, libros, libro, das Buch, die Bücher, meine Bücher, eure Bücher, y así, ¿ok?
+[00:52:32] Entonces, estos son los artículos posesivos.
+[00:52:36] ¿Tenemos alguna pregunta?
+[00:52:42] ¿No? Ok, entonces vamos a regresar a la otra página.
+[00:53:06] Ok, entonces aquí vamos a usar
+[00:53:20] Ok, entonces, Mara Dobat beschreibt ihre Familie, beschreibt, es describe, ella describe su familia.
+[00:53:31] Ok, entonces, ich bin Ärztin. Que es Ärztin?
+[00:53:37] Doktora. Doktora.
+[00:53:41] Y tengo dos hijos, mis hijos, porque es plural, el singular es el hijo, pero plural, los hijos, entonces mis hijos van aquí a la escuela en Frankfurt, fueron aquí a la escuela en Frankfurt, entonces, el hijo, el hijo es hijo, escriban en el chat
+[00:54:11] ¿Cómo vamos a escribir? ¿Qué palabra deberíamos escribir aquí? Escriban en el chat.
+[00:55:00] ¿Francia? Ese no, estamos en aquí, en esta, aquí, ok, entonces, Main, Main, Main, Main, Main, Main, Main, Main, Main, Main, Main, Main, Main, Main,
+[00:55:11] Son, porque son es der Sohn. Entonces, mein Sohn. Florian es 12, tiene 12 años.
+[00:55:20] Ahora aquí, Tochter. Tochter es hija. ¿Qué vamos a escribir en Tochter?
+[00:55:31] Meine.
+[00:55:34] Escríbanlo en el chat.
+[00:55:46] Creo José Castañeda que se le autocorrigió.
+[00:55:51] Sí, todo, he estado batallando con eso todo el tiempo.
+[00:55:57] Mira, a mí me pasa lo mismo, entonces lo que yo hice es que en el teclado agregué alemán.
+[00:56:03] Tengo inglés, español y alemán. Entonces, cuando sé inglés y alemán y me toca ponerlo en el chat, lo pongo con el teclado de alemán, así no me lo corrige.
+[00:56:12] Ok, gracias. Voy a intentar eso.
+[00:56:17] Ok, entonces, meine Tochterlina ist vierzehn. Ok, muy bien.
+[00:56:27] Bien, aquí, ¿qué vamos a colocar aquí? Man, man, man, voy a explicar porque esto todavía no lo aprendemos, pero man es hombre, ¿ok? Pero en este caso también significa esposo porque es como decir esposo, es e-man, pero para decirlo más corto se dice man, entonces, pero se dice el posesivo,
+[00:56:57] como mi hombre significa esposo no voy a decir ahorita en alemán porque eso es
+[00:57:02] lo que ustedes van a escribir en el chat ya después
+[00:57:14] si main man entonces eso es con man es es bien importante saber si escribo de
+[00:57:23] Der Mann, el hombre, puede ser cualquier hombre, pero si escribo mein Mann, estoy diciendo mi esposo porque es el corto, la forma corta de decir eh man. Voy a escribir aquí.
+[00:57:42] Normalmente es
+[00:57:47] eh man.
+[00:57:49] Mann. Ok, pero para no decir Ehemann se dice Mann y para esposa también es Eh Frau, pero entonces para decirlo más corto solo se dice meine Frau, mi esposa o mi mujer, por ejemplo, que significa mi esposa. Ok.
+[00:58:09] Ahorita, viendo el nominative y el accusative, me vino una duda. ¿Cuál es la diferencia entre esos dos? Ahorita me acabo de confundir, disculpen.
+[00:58:23] Es como usted los usa en la oración. El nominative y el accusative es cuál es el rol que va a tener el sustantivo en esa oración. Por ejemplo, eso tiene mucho que ver con el verbo.
+[00:58:39] El nominative es el que va a estar como el sujeto de la oración, es el que hace la acción o sobre quién es la oración, ¿no?
+[00:58:50] Entonces hay ciertos verbos, por ejemplo, ist siempre va a ser con nominative.
+[00:58:56] Pero otros verbos, por ejemplo, haben, kochen, brauchen, todos esos va a ser con acusative
+[00:59:10] El sustantivo ya no va a estar como el sujeto de la oración, va a estar como el objeto.
+[00:59:19] Entonces, por ejemplo, cuando usted dice, yo construyo una mesa, ¿ok?
+[00:59:25] Entonces, porque está, ¿qué está? Cuando responde a la pregunta, ¿qué está construyendo?
+[00:59:31] Entonces, la respuesta es una mesa, en ese caso es el objeto, no es el sustantivo,
+[00:59:40] Entonces, eso va a estar en acusativo. Pero si está como el sujeto, como qué o quién hace la acción, es nominativo.
+[00:59:51] Perfecto, gracias, gracias.
+[00:59:53] Ok, de nada. Ok, entonces aquí vamos a continuar. ¿Dónde está? Aquí.
+[00:59:59] My man heißt Hannes. Er ist Techniker, él es un Técnico. Am Wochenende besuche ich oft...
+[01:00:08] Ok, Bruda. ¿Recuerdan qué es Bruda? Hermano.
+[01:00:14] Hermano. Entonces, ¿cuál sería con Bruda?
+[01:00:17] Ok, escriban en el chat cuál es Bruda.
+[01:00:43] Ok, mein Bruder, er ist verheiratet. Verheiratet significa está casado.
+[01:00:54] Y también en Frankfurt. También vivo en Frankfurt. Entonces, Schwester. ¿Cuál es con Schwester?
+[01:01:05] Mi hermana no la veo desafortunadamente tan frecuente.
+[01:01:14] Sie ist ledig und wohnt in Kiel. Ledig significa soltera.
+[01:01:19] Está soltera y vive en Kiel.
+[01:01:24] Kiel es...
+[01:01:29] Está como cuatro horas de Berlín.
+[01:01:33] Ok.
+[01:01:56] Vamos a ver aquí la pronunciación de la R.
+[01:02:06] Como hablamos anteriormente,
+[01:02:08] La R no se pronuncia tan así fuerte como en español, como desde la punta de la lengua.
+[01:02:18] Es más como de atrás, ¿ok? Entonces vamos a escuchar todas estas palabras que tienen R y vamos a ver cómo suena.
+[01:02:26] Si suena como una R o como una A, ¿ok? Entonces vamos a escuchar.
+[01:02:31] [audio del libro] Okay, dann hören wir.
+[01:02:50] [audio del libro] Hören
+[01:03:00] [audio del libro] Tochter
+[01:03:03] [audio del libro] Vater
+[01:03:06] [audio del libro] Krank
+[01:03:08] [audio del libro] Treffen
+[01:03:11] [audio del libro] Uhr
+[01:03:14] [audio del libro] Schwester
+[01:03:17] [audio del libro] Büro
+[01:03:19] [audio del libro] Trompete
+[01:03:22] [audio del libro] Computer
+[01:03:29] Ok, entonces notamos que cuando la R, un momento, voy a hacer,
+[01:03:37] Notamos que cuando la r está en el final es como una a. Toch-ta, fa-ta, u-a, Schwes-ta, kom-piu-ta, más como r es hö-ren, krank, treffen, büro, trom-pete, entonces más como una r.
+[01:04:09] Ok. Entonces, ¿entendemos? ¿Sí? Muy bien. ¿Tenemos preguntas hasta el momento? ¿No? Muy bien. Continuamos entonces.
+[01:04:26] Entonces, vamos a ver la siguiente página.
+[01:04:50] Ok, entonces en la siguiente página
+[01:04:57] La familia Dobart tiene este website, este homepage de la familia Dobart. Entonces aquí podemos ver varias cosas, por ejemplo, Hannes und sein Motorrad, Motorrad es motocicleta,
+[01:05:18] Mara und ihr Sport, Mara y su deporte, der Computer ist mein Hobby, la computadora es mi hobby, Lena und ihre Geige, Lena y su violín, unser Hund Otto liebt seinen Ball, aquí es un ejemplo perfecto de cómo podemos ver.
+[01:05:48] Y los dos son sustantivos. Este es, y recuerden que yo les dije que no es que una oración es nominativo o es nominativo acusativo, es las partes, los nouns, los sustantivos que están en la oración. Por ejemplo, junta en este caso lo estamos usando como nominativo, porque es de este perro, es del que se está hablando en esta oración, nuestro perro.
+[01:06:19] liebt, que él ama su pelota. Entonces, pelota responde a la pregunta ¿qué ama Otto? Su pelota.
+[01:06:28] Entonces, por eso esto es en acusativo. En este caso, ball, que normalmente es der Ball,
+[01:06:36] o sería su pelota sein Ball, cambia a seinen Ball.
+[01:06:48] Entonces, continuamos.
+[01:06:52] Ok. Entonces aquí,
+[01:06:59] por ejemplo,
+[01:07:08] Heylena Oyahuntotto, aquí, ok. Entonces aquí están las personas que visitaron
+[01:07:14] Ellos enviaron este homepage, esta website, entonces ellos enviaron estos comentarios.
+[01:07:21] Por ejemplo, Hey Lena, euer Hund Otto ist süß.
+[01:07:26] Su perro es muy dulce.
+[01:07:29] Ich habe zwei Mäuse. Mäuse son ratones.
+[01:07:33] Mimi und Momo.
+[01:07:37] Und mein Bruder hat einen Hamster.
+[01:07:42] Charlie. Ok. Ok. ¿Quién de ustedes quiere leer el siguiente comentario?
+[01:07:54] Yo. Ok, lea entonces.
+[01:07:57] Hello, Hannes. I like your motorcycle. It's really cool. When are we going on a tour together?
+[01:08:11] Your family photo is also very nice.
+[01:08:16] Nice.
+[01:08:18] What do we understand from here?
+[01:08:22] Que le gusta su moto, que es super cool, y que quiere hacer un tour, si hacen un tour juntos, y que la foto de familia de él, creo, es bien bonita, el oyer, no sé.
+[01:08:46] De ustedes. Ah, ok.
+[01:08:50] Sí, él habla de esta foto de familia. Es muy bonita, muy bien.
+[01:08:57] ¿Quiere alguien leer Ana? ¿Quiere alguien leer la parte de Ana? Ok.
+[01:09:04] ¿Y yo? Ah, bueno.
+[01:09:08] No, no, está bien.
+[01:09:38] Wochen. Wochen. Wochen. Wochen. Ajá. ¿Qué significa esto?
+[01:09:44] Eh, como que le está diciendo que, como que por cuánto tiempo se va a quedar la hermana, me parece.
+[01:09:54] Ok, cuánto tiempo, que, hallo, Mara, hallo, Hannes, toll, Lena, qué bonito el, el, que, el, Lena y su violín, desde hace cuánto tiempo toca el violín?
+[01:10:13] Unsere Tochter Nadine, qué significa Unsere Tochter Nadine spielt jetzt Saxofón?
+[01:10:23] O sea, que la hermana, creo que habla del saxofón, que lo usa.
+[01:10:31] Nuestra hija Nadine está ahora tocando el saxofón y desde hace cuatro semanas.
+[01:10:42] Una idea tenía yo al menos.
+[01:10:44] Sí, sí, estaba, no estaba, no estaba mal. Ok.
+[01:10:49] Ok, entonces, vamos a ver.
+[01:11:00] Ok.
+[01:11:07] Entonces, vamos a continuar aquí. Die Verabredung. Verabredung es, por ejemplo, si alguien se
+[01:11:16] Se pone de acuerdo con otra persona para hacer algo, entonces es un Verabredung.
+[01:11:23] Ok.
+[01:11:25] Please read the email, mark it in the modalverben.
+[01:11:28] Ok, entonces ahora vamos a aprender modalverben.
+[01:11:32] ¿Qué son modalverben?
+[01:11:34] Son unos tipos de verbos que nos dicen, por ejemplo, cuánto tenemos que,
+[01:11:42] ¿Cuánta obligación tenemos, por ejemplo, de hacer algo o cuánto? Ya los voy a mostrar, un momento.
+[01:12:09] Ok, un momento, no lo veo aquí.
+[01:12:12] Aquí.
+[01:13:24] Ok, estos son los Modalverben. Entonces, estos se usan con los verbos, pero estos ya voy a mostrar cómo usamos esto y los verbos juntos,
+[01:13:38] Perfectamente verbos. Estos, por ejemplo, son können, que yo puedo, tengo la habilidad de hacer algo, müssen, que yo estoy obligada a hacer algo, wollen, es que yo quiero hacer algo, sollen, es que yo debería hacer algo, dürfen, es que yo tengo la autorización para hacer algo, y mögen, es que me gusta hacer algo, o me gusta algo.
+[01:14:07] Entonces esto, ya lo voy a mostrar otra vez, pero antes vamos a ir aquí para mostrarles cómo se usan cuando hacemos oraciones.
+[01:14:28] Ok, entonces al momento de hacer oraciones con eso generalmente tenemos el verbo en la
+[01:14:36] Pero si yo tengo un modalverb, entonces va a ser diferente. Normalmente, una oración normal es
+[01:14:44] Ich spiele Fußball. Yo juego fútbol. Entonces, aquí está el verbo en posición número dos,
+[01:15:00] Pero con un Modalverb va a ser diferente. Va a ser ich. Por ejemplo, vamos a usar can.
+[01:15:08] Ich kann Fußball spielen. Entonces, ¿qué pasó aquí? Que estaba, el verbo estaba aquí,
+[01:15:19] pero como el verbo, el Modalverb ahora está aquí, entonces el verbo se fue al final.
+[01:15:28] Y como el verbo se fue al final, entonces, en ese caso, el verbo se queda en infinitivo, no lo tengo que conjugar. El que sí tengo que conjugar es el modalverb, ¿ok? El modalverb se tiene que conjugar. Entonces, esa era la conjugación que les mostré un momento atrás. Ya lo voy a mostrar otra vez. Entonces, ich kann Fußball spielen.
+[01:15:50] Lo que quiero decir aquí es que yo puedo jugar fútbol, que yo tengo la habilidad, yo sé cómo jugar fútbol.
+[01:15:59] Entonces esto cambia según el modalverb que ustedes usen.
+[01:16:04] Por ejemplo, ich darf Fußball spielen no es lo mismo que ich kann Fußball spielen.
+[01:16:17] Y entonces darf es que yo tengo la autorización de jugar. Me permiten jugar eso, ¿ok?
+[01:16:26] Y, por ejemplo, ich muss
+[01:16:46] Entonces, la definición de esta oración cambia según cuál es el modalverb que se está usando, porque ahora ya no es que yo tengo la habilidad o que me permiten hacerlo, ahora que yo estoy obligada a hacerlo, ¿ok?
+[01:17:01] Ok, entonces otro, por ejemplo, ich will.
+[01:17:13] Ich will Fußball spielen. Yo quiero jugar fútbol.
+[01:17:17] Entonces aquí cambió ya la definición de esta oración otra vez.
+[01:17:25] Ok, entonces aquí ich mag.
+[01:17:35] Me gusta jugar fútbol.
+[01:17:42] Y son seis verbos, son seis modalverben, entonces aquí ya tengo cinco, me falta uno, ich soll
+[01:17:57] Ok, entonces aquí tengo los seis. Con la misma oración, solo cambiándole el Modalverb,
+[01:18:06] son seis definiciones diferentes de la misma oración. Ok, entonces, por ejemplo, aquí
+[01:18:12] yo puedo jugar fútbol, que significa que yo tengo la habilidad de jugar fútbol, yo
+[01:18:17] Yo me permiten, yo puedo, como que tengo la autorización de jugar fútbol, yo estoy obligada a jugar fútbol, yo quiero jugar fútbol, me gusta jugar fútbol, y yo debería jugar fútbol.
+[01:18:31] Entonces, cada uno de estos significa algo diferente según el modalverb que se use.
+[01:18:38] Entonces, lo que se conjuga en estos casos es el modalverb, que se conjuga según el pronombre personal que se está usando aquí.
+[01:18:50] Y el verbo, como ustedes notan aquí, no importa cuál se usa o con cuál pronombre personal,
+[01:18:58] siempre se va a ir al final, y cuando se va al final, entonces queda en infinitivo, ya no se
+[01:19:05] Se conjuga, ¿ok? Se conjuga lo que está en la segunda posición, que es esto.
+[01:19:10] Esto ya no se conjuga. Entonces, esto lo dejamos siempre en infinitivo y así, en el final, ¿ok?
+[01:19:19] ¿Tenemos alguna pregunta?
+[01:19:24] Perdón, solo una consulta. ¿Se conjuga según el artículo que tenga el verbo?
+[01:19:35] No, no, no, se conjuga según el pronombre personal que usted use. Por ejemplo, aquí está, ich kann Fußball spielen, si es con du, lo voy a escribir aquí en el lado.
+[01:19:50] Un ST al final, sería entonces.
+[01:19:53] Sí, pero en este, ¿no?
+[01:19:55] Du kannst Fußball spielen.
+[01:20:00] Exacto. Ah ok, es igual a lo que hicimos en el módulo pasado, que lo conjugábamos con ST, EN, así.
+[01:20:11] Exacto, solo que no se conjuga el verbo principal, se conjuga el modalverb, pero sí,
+[01:20:19] se conjuga con esa misma, du kannst, ya lo voy a mostrar a ustedes, porque hay unos que sí cambian
+[01:20:26] Pero sí, se conjuga así, se conjuga esto. Y el verbo queda en infinitivo al final. Ok, entonces ahorita voy a mostrar otra vez la conjugación.
+[01:20:51] Ahorita lo muestro, un momento.
+[01:20:56] Aquí está la conjugación. Ich kann, du kannst, er, sie, es, kann, wir können, ihr könnt,
+[01:21:08] Me escucha, es que desde que entré he estado batallando con el micrófono. Gracias.
+[01:21:15] Sí, ok. Entonces, ich muss, du musst, er, sie, es muss, wir müssen, er muss, er müsst, sie müssen.
+[01:21:25] Ich will, du willst, er, sie, es will, wir wollen, ihr wollt, sie wollen.
+[01:21:31] Ich soll, du sollst, er, sie, es soll. Aquí, como ustedes pueden observar, el con ich no tiene una e, pues normalmente ich termina en e, pero en los modalverben no se hace eso. En el modalverben ustedes lo pueden notar así, lo pueden memorizar así, que ich y er, sie, es va a ser igual.
+[01:21:57] Son igual. Aquí como notan, son igual. Ese es el único cambio, uno de los cambios, perdón, que hay que no, que con ich no termina en e. Es igual como es y es.
+[01:22:17] Entonces, y así es, no tiene una T. Ese también es otro de las cosas diferentes. Entonces, estos conjugan un poco diferente en eso, que aquí falta la E, aquí falta la T. Entonces, aquí sí es E-N-T-E-N, pero en estos dos sí cambian.
+[01:22:40] Básicamente solo sería el Verbstamm. Te le quita el N y los dos puntos si tiene y se coloca así.
+[01:22:51] Entonces para memorizarlos también hay dos de cada uno. Hay dos con E, aquí está uno dos,
+[01:22:58] hay dos con Ü, este y este, y hay dos con O, este y este. Y son seis, solo son estos seis.
+[01:23:08] Ok, ¿tenemos preguntas?
+[01:23:14] ¿Sol? ¿Cuál sería la definición para eso?
+[01:23:18] Debería.
+[01:23:19] Ah, ok.
+[01:23:21] Como, debería de usar protector solar, por ejemplo.
+[01:23:25] Es como una orden, ¿verdad?
+[01:23:29] Es como, es más, la orden es muss, muss es más como un consejo.
+[01:23:37] Ah, como un médico que le da un consejo al paciente.
+[01:23:41] Como que usted le da un consejo, como que usted, un maestro le da un consejo al estudiante,
+[01:23:46] debería estudiar para este examen, así, un consejo. Ese es más un consejo, este ya es una orden.
+[01:23:54] Entonces, depende de, tiene como un diferente grado de, por ejemplo, este ya es una orden, este ya es si la persona lo quiere hacer o no, es un consejo.
+[01:24:09] Ok, ¿tenemos preguntas?
+[01:24:11] Miss Wollen significaba querer, ¿verdad?
+[01:24:15] Wollen, sí. Yo quiero hacer algo.
+[01:24:18] ¿Y dürfen y mögen?
+[01:24:22] Dürfen y mögen. Dürfen es que me permiten hacer algo, que yo tengo el permiso para hacer algo, por ejemplo, ich darf zur Party gehen, tengo permitido ir a la Party, a la fiesta, y mögen es que me gusta algo.
+[01:24:45] Ok, dejen mis. Ok, de nada.
+[01:24:51] Sollen, ¿para qué, en qué momento se usa? ¿Cuál, perdón?
+[01:24:57] Sollen. Sollen es debería, por ejemplo,
+[01:25:01] cuando, es como dar un consejo, como usted debería tomar agua, usted debería estudiar,
+[01:25:10] Usted debería no ver tanto televisión. Usted, así, como un consejo. No es tanto la obligación.
+[01:25:20] Müssen ya es como usted tiene que hacer esto. Quiere o no, no nos interesa. Usted lo tiene que hacer.
+[01:25:30] Ok, muy bien. Entonces vamos a continuar.
+[01:25:39] Okay, entonces aquí está este email. Ya lo vamos a ver. Entonces Laura lo va a leer. Aquí está.
+[01:25:59] Hallo Johanna, ich habe ein Problem. Wir können leider nicht ins Kino gehen. Stress, stress, stress. Eso es tráfico, verdad?
+[01:26:15] Es estrés, Staudgrafiko.
+[01:26:20] Hannes ist bis Dienstag in Hamburg und ich muss jeden Tag arbeiten, auch am Wochenende.
+[01:26:28] Auch am Wochenende. Am Abend muss ich noch einkaufen und kochen, kochen, kochen, kochen.
+[01:26:40] Und die Kinder müssen Hausaufgaben machen und viel für die Schule lernen.
+[01:27:01] Ok, muy bien. Entonces aquí, como podemos notar, está, por ejemplo,
+[01:27:18] Machen. El verbo al final en infinitivo. Son los días de la semana.
+[01:27:24] Wollen die Kinder und ich, der Bruder, besuchen. Verbo al final.
+[01:27:30] ¿Qué entendemos sobre esta carta?
+[01:27:35] Que no van a poder ir al cine.
+[01:27:38] Que Hannes estará desde el domingo en Hamburg.
+[01:27:46] Hasta el martes.
+[01:27:50] Ah, sí, cierto, martes, perdón.
+[01:27:55] Dice que ella tiene que trabajar hasta tarde, el fin de semana, y que luego, no sé, que tiene que comprar cosas para cocinar.
+[01:28:06] Ajá.
+[01:28:07] O que no ha comprado, o que no ha hecho el súper para cocinar, algo así interpreto yo, no sé.
+[01:28:11] Sí, que en la noche tiene que ir a comprar cosas para cocinar. Tiene que comprar y cocinar.
+[01:28:20] Ajá, y dice que el niño tiene que hacer tareas. Ajá, sí. Y aprender. Esto de lernen es un poco confuso con los... oh, termine, ya lo voy a explicar después, lernen.
+[01:28:39] Ok. Luego dice que, bueno, lo de zum Arzt muss ich auch noch gehen. Dice que no fueron al doctor, no? Pero, o no?
+[01:28:49] Todavía tiene que ir al doctor. Ah, ok. Todavía tiene que ir al doctor y que el santa en la tarde va a ir a dejar a su niño o niña donde su hermano.
+[01:29:04] Ah, no, va a ir a visitar. Ajá, va a ir a visitar a su hermano.
+[01:29:08] Quieren, quieren, volen, quieren ir a visitar al hermano.
+[01:29:12] Y que sí hacen yoga el miércoles, o si no, que otro, o si tiene que trabajar, que mucho gusto, que mar, o que hasta pronto, que es Liebe Grüße.
+[01:29:25] Sí, sí, muy bien. Liebe Grüße es saludos.
+[01:29:31] Ok, entonces con lernen tenemos que tener cuidado porque, por ejemplo, lernen es lo que se hace en la escuela y estos son para cosas como matemáticas, alemán o inglés, español, ciencias, todo lo que es una clase en la escuela se le llama lernen,
+[01:29:56] Lernen, que básicamente en español eso se dice estudiar, pero en alemán se dice lernen, todo lo que se hace en la escuela, y estudiar, studieren, se usa para carreras de la universidad.
+[01:30:10] Por ejemplo, lernen sería aprender, pero eso se usa, por ejemplo, para matemáticas, ciencias y todo.
+[01:30:19] Y estudieren es para medicina, arquitectura, diseño gráfico y todos estos.
+[01:30:27] Entonces, por eso decimos ich lerne für die Schule.
+[01:30:33] O decimos también específicamente cuál clase es la que se está como estudiando.
+[01:30:40] Y usando lernen, pero para la universidad, ich studiere,
+[01:30:49] Medicina, estudiar arquitectura, estudiar otra carrera, estudiar
+[01:31:01] estudiar el negocio y todo eso, ¿ok? Muy bien.
+[01:31:09] Entonces, aquí básicamente lo que les expliqué.
+[01:31:12] Wir können nicht ins Kino gehen.
+[01:31:16] Entonces, si no se puede, solo se le agrega nicht.
+[01:31:20] Por ejemplo, con el ejemplo que di de Fußball spielen,
+[01:31:26] ich kann Fußball spielen,
+[01:31:27] o ich kann nicht Fußball spielen, no puedo jugar.
+[01:31:30] Ich will nicht.
+[01:31:32] Si no, se le agrega nicht.
+[01:31:37] Con el Modalverb.
+[01:31:41] Y para preguntas, mismo procedimiento como se hace una pregunta normal, que el
+[01:31:48] Modalverb se coloca al frente, no el verbo. Cuando el verbo va al final, el
+[01:31:53] verbo lo olvidamos. Allá queda en infinitivo y eso no se vuelve a mover. Se
+[01:31:58] mueve entonces siempre lo que está en la segunda posición. Por ejemplo, aquí Wir
+[01:32:02] Wir können nicht ins Kino gehen.
+[01:32:04] Y aquí, wollen wir zum Yoga gehen.
+[01:32:08] Entonces, el modalverb es el que se coloca en primera posición.
+[01:32:15] Ok, entonces, was muss Mara machen?
+[01:32:18] Was kann sie nicht machen?
+[01:32:19] Was will sie machen?
+[01:32:21] Vamos a escribir...
+[01:32:26] Nicht ins Kino gehen, Mara muss...
+[01:32:29] Vamos a escribir dos oraciones, algo que de este texto, algo que Mara sí puede hacer o quiere hacer o debe hacer y otro que no, uno usando nicht, entonces el nicht sería después del modalverb, entonces escribo en el cuaderno y después en el chat.
+[01:33:03] Perdón, me perdí. ¿Qué hay que hacer?
+[01:33:08] Este texto que leímos aquí, entonces usted va a seleccionar dos oraciones, ok?
+[01:33:13] Una en la que sí puede hacer algo o debe o quiere hacer algo y el otro el que
+[01:33:24] usando nicht, ok? Básicamente después del Modalverb nicht y así.
+[01:33:33] Mara kann nicht ins Kino gehen, por ejemplo.
+[01:33:41] Ok, gracias.
+[01:33:43] De nada. Sí, voy a subir las imágenes que le mostré a la plataforma, no se preocupen.
+[01:34:33] Mis, la que le mandé, no sé si está buena, porque no sabría cómo conjugar el bus.
+[01:34:41] ¿Sí o sí?
+[01:34:43] Ah, ok.
+[01:34:45] Solo para sacarme la duda, en ese caso no se conjuga, a no ser que estuviese usando yo un pronombre como i, du, ea, ist, así, ¿verdad?
+[01:34:57] Solo así se va a conjugar. Si solo lo estoy diciendo como, como Sofía, por decirlo así, y lo siguiente, eso no se conjuga.
+[01:35:06] Sí, sí se conjuga. Solamente, por ejemplo, Mara muss Tientag arbeiten, ¿no? Entonces, Mara, usted no le está hablando a Mara, está hablando sobre Mara, ¿no?
+[01:35:18] Ah, ok.
+[01:35:19] Entonces, en los pronombres personales, ¿cuál sería ese?
+[01:35:23] ¿El sí?
+[01:35:24] Sí, correcto, entonces se conjuga con sí.
+[01:35:28] Ah, ok, ok, gracias, me entiendo.
+[01:35:31] De nada.
+[01:35:39] Ajá, muy bien.
+[01:35:45] Hazel, hay que conjugar el Modalverb.
+[01:35:50] Modalverb. Ese sí se conjuga. El que no se conjuga, el que se deja en infinitivo, es el verbo principal.
+[01:36:04] Ok, ok.
+[01:36:12] Am Abend muss ich nicht einkaufen und kochen.
+[01:36:35] Sí, en caso de que ustedes decidan,
+[01:36:49] vamos aquí otra vez para explicar.
+[01:36:59] Ok, si ustedes quieren escribir, por ejemplo, con un adverbio de tiempo, también se puede,
+[01:37:07] solamente que tienen que recordar que el, ok, am Abend, vamos a, yo leí una ahí, vamos
+[01:37:17] Vamos a hacerla normal primero.
+[01:37:20] Ich muss nicht einkaufen.
+[01:37:28] Ich muss nicht einkaufen.
+[01:37:29] No tengo que ir a comprar.
+[01:37:31] Ok.
+[01:37:36] Nicht am Abend.
+[01:37:37] Aquí sería.
+[01:37:40] Ok.
+[01:37:43] Ich muss nicht am Abend einkaufen.
+[01:37:45] No tengo que ir a comprar en la noche. Entonces, se puede hacer así o también puedo tomar esta parte y la puedo llevar al comienzo, pero entonces hay que cambiar.
+[01:38:05] Entonces, esto viene aquí y esto viene aquí. Se cambian de lugar. En algunos sólo se mueve,
+[01:38:19] estos sí se tienen que cambiar de lugar, entonces queda así.
+[01:38:43] Am Abend muss ich nicht einkaufen.
+[01:38:56] Entonces, el verbo siempre tiene que quedar en el segundo lugar, que es este.
+[01:39:02] En este caso, el verbo principal es este, pero como tenemos el modalverbe, entonces el modalverbe es el que tiene el segundo lugar.
+[01:39:09] Entonces, aquí sí hay que colocar este, no, este sería aquí, perdón, no, aquí, aquí,
+[01:39:16] muss ich nicht einkaufen. Entonces, am Abend muss, entonces,
+[01:39:21] quién? Ich. Entonces, en el caso de nichts, sería después, einkaufen.
+[01:39:45] Arbeiten, Kristel, no arbeitet, porque no se conjuga ese, se conjuga, ya se conjugó can, entonces arbeiten queda en infinitivo.
+[01:40:00] Una oración no puede tener dos verbos que vamos a ir otra vez aquí una oración no puede tener dos
+[01:40:10] verbos que se pueden usar los dos verbos pero hay que usarlos no directamente como dos verbos como
+[01:40:19] por ejemplo que se dice en inglés es running por ejemplo así no no funciona en alemán
+[01:40:29] o está corriendo porque esos son dos verbos entonces en alemán no se puede
+[01:40:34] hacer eso en alemán lo que se hace si se va a usar dos verbos se usan uno se
+[01:40:42] cambia adjetivo y el otro se deja como verbo también se puede usar un verbo y
+[01:40:51] el otro se hace un modal verbo o se hace un verbo auxiliar pero directamente dos
+[01:40:59] En una oración no, no se puede. Entonces, ¿por qué estamos, por ejemplo, ich arbeite morgen?
+[01:41:19] Yo trabajo mañana, ¿ok? Entonces, aquí el verbo principal es arbeite. Entonces, este lo conjugué según el sujeto, ¿no? Que es ich arbeite morgen.
+[01:41:38] Entonces, cuando tengo un modalverbo, porque no puedo tener otro verbo, no puedo, si hay forma de escribir
+[01:41:49] dos acciones pero no se escriben así simplemente dos verbos en una oración
+[01:41:55] entonces voy a colocarle un modal ver por ejemplo que yo tengo que trabajar no
+[01:42:04] entonces sería y bus morgan
+[01:42:11] arbeiten
+[01:42:16] Entonces, lo que hice es, este verbo lo llevé al final, porque ahora tengo este, este está en segunda posición, entonces conjugué este según esto, y este queda en el final, y como está en el final, queda en infinitivo, entonces ya no tiene nada que ver con esto, ya no importa qué pronombre personal, ya no importa qué tengo aquí, porque esto ya no está en el final.
+[01:42:41] Ya no. Entonces, ahora lo que voy a conjugar es esto. Imagine como que usted está haciendo una fila y alguien lo saca de la fila y entonces no le puede venir a decir, usted tiene que hacer eso, usted va a decir, no, ya no me interesa porque me sacó de aquí, ¿no? Entonces, ahora la nueva persona que está en mi lugar es el que va a hacer eso. Entonces, así funciona esto.
+[01:43:06] Entonces, si conjugamos este, no conjugamos este, ¿ok? Entonces, ich muss morgen arbeiten.
+[01:43:13] Y si hacemos esta, morgen, muss ich arbeiten. Pero entonces, siempre queda esto en el final.
+[01:43:22] ¿Entendemos?
+[01:43:24] Miss, entonces podría quedar como, Mara kann morgen arbeiten.
+[01:43:30] Sí, arbeiten.
+[01:43:31] Arbeiten.
+[01:43:32] Ah, ok.
+[01:43:32] Y la otra, Marra, Moos, Nis, Morgen, Arbeiten.
+[01:43:38] Ajá, Arbeiten.
+[01:43:40] Exacto.
+[01:43:40] O sea, pero como que hay que separarla prácticamente.
+[01:43:44] Hay que enviarlo al final y no se conjuga.
+[01:43:48] Ok.
+[01:43:50] Usted imagine como que usted está en un lugar y alguien le dice que usted no retire,
+[01:43:55] si usted no puede estar aquí, en su lugar va a estar esta otra persona.
+[01:43:58] Entonces usted dice, bueno, entonces si no quieren nada conmigo,
+[01:44:01] Voy y yo no voy a hacer nada. Ya no tengo más obligaciones con este lugar. Entonces, que le digan a la nueva persona que haga todo. Entonces, así es, ¿no? El verbo va al final y ya no se conjuga, ya no se hace nada con ese verbo. ¿Quién dijo mis?
+[01:44:17] Yo, yo. Me puede revisar los míos.
+[01:44:22] Ok, ahorita reviso.
+[01:44:27] Genzi. Ich will nicht ins Kino gehen.
+[01:44:34] El primero no, creo que es el segundo y el tercero.
+[01:44:38] Kann leider nicht ins Kino, ajá, sí, está bien.
+[01:44:43] Sí, sí está bien, el último sí.
+[01:44:46] Yo le mandé los mensajes pero en privado, ahí mismo pero en privado.
+[01:44:52] Ajá, vamos a ver.
+[01:44:56] Helga, Mara, sí, así es.
+[01:45:05] Ok, tenemos preguntas con esto, no? Ok, entonces es bien importante recordar porque también
+[01:45:17] vamos a aprender otro tipo de verbos, los verbos auxiliares, que es la misma regla,
+[01:45:23] Que cada vez que sustituimos al verbo y que enviamos al verbo al final, entonces lo que se conjuga es lo que está en la segunda posición.
+[01:45:33] Ok.
+[01:45:38] Entonces...
+[01:46:01] Ok, vamos a hacer rápido esto, ok? Entonces aquí está, oye, so ein Stress, que Stress, wir können uns gern am Mittwoch treffen, ich, que sería aquí? Escriban en el Chat.
+[01:46:26] ¿Cuál de los Modalverben?
+[01:46:35] Ajá, sí, correcto. Ajá, sí, muss.
+[01:46:41] Ich muss bis sechs Uhr arbeiten, aber dann...
+[01:46:46] ¿Qué podemos aquí? Aber dann...
+[01:47:06] Pero después, pero recordamos que el pronombre personal es via, entonces hay que conjugar con
+[01:47:14] Convia, aquí pueden ver en esta tabla de lado,
+[01:47:21] que así se ve mejor, con, ajá, können, und dann können wir uns sehen, nos podemos ver, so um siebzehn Uhr, como a las cinco.
+[01:47:38] Aquí, que sería du, son, yo, ka, ota.
+[01:47:45] Aquí, ¿qué puede ser?
+[01:47:57] Que sí puede.
+[01:47:59] Ajá, que sí puede.
+[01:48:01] Sollen.
+[01:48:04] Sollen es debería.
+[01:48:06] Ah, sí, sí.
+[01:48:07] Si puede es können, pero con du
+[01:48:16] ¿Cannst du zum Yoga gehen, oder?
+[01:48:27] Quiere. En este caso sería...
+[01:48:31] Aha, wollen.
+[01:48:34] Wollen wir joggen, aha.
+[01:48:37] Am Freitag macht Albert eine Party.
+[01:48:46] ¿Qué sería aquí? Escriban en el chat.
+[01:48:55] ¿Quieren venir? Sería pero en alemán con IA. Aquí lo pueden ver en esta tabla que
+[01:49:02] está aquí. ¿Cómo es? ¿Qué quieren?
+[01:49:11] Wollt ihr kommen?
+[01:49:14] Wir...
+[01:49:17] Aquí podemos hablarnos mañana en el teléfono.
+[01:49:21] ¿Cómo sería eso?
+[01:49:33] Können...
+[01:49:33] Wir können ja morgen telefonieren.
+[01:49:40] Podemos hablar en teléfono mañana.
+[01:49:43] Muy bien.
+[01:49:47] Entonces, voy a enviar en el, voy a subir a la plataforma esta página,
+[01:50:06] Y la tarea, no la tengo aquí, voy a subirla a la plataforma, ok? Hoy es lunes, entonces la tarea tienen para subirla hasta el lunes de la otra semana, ok?
+[01:50:27] Esperen, no se desconecten. Tengo que ver asistencia, por favor.
+[01:50:36] Ok. Ahorita voy a subir la tarea, entonces mañana ya va a estar
+[01:50:42] listo la tarea en la plataforma. Hoy es 30, ¿no? Ok. ¿Amy? ¿Castro?
+[01:51:01] Okay. Ángel? Presente.
+[01:51:10] Ani Torres? Presente. Okay. Alessandra? Presente.
+[01:51:20] Okay. Bárbara?
+[01:51:24] Y ahora, Dillson.
+[01:51:27] Presente.
+[01:51:30] Douglas.
+[01:51:41] Presente.
+[01:51:44] Helga.
+[01:51:47] Here.
+[01:51:51] Isaac.
+[01:51:57] Isaac.
+[01:52:00] Okay.
+[01:52:03] Jenzy. Presente.
+[01:52:05] José Castañeda.
+[01:52:13] José Joaquín.
+[01:52:17] Presente.
+[01:52:21] Kenzi.
+[01:52:23] Presente.
+[01:52:26] Christel.
+[01:52:28] Hier.
+[01:52:30] Lauren.
+[01:52:35] Nayeli.
+[01:52:36] Presente, Laura.
+[01:52:38] Okay, sí, sí, ya la marqué.
+[01:52:40] Nayeli.
+[01:52:42] Presente.
+[01:52:46] Santiago.
+[01:52:50] Presente.
+[01:52:52] Okay.
+[01:52:56] Sebastián.
+[01:52:58] Presente.
+[01:53:01] Sibila.
+[01:53:03] Here.
+[01:53:08] Ok. Ok, muy bien, entonces.
+[01:53:18] ¿Cuál se llama? Anaís Martínez.
+[01:53:21] Anaís, ah. ¿Tiene usted acceso a la plataforma, Anaís?
+[01:53:26] No, todavía no. Intenté meterme, pero no pude, entonces escribí al número que usted dijo.
+[01:53:34] Sí, porque no está. Entonces, imagino que si no está, no va a tener acceso a la plataforma. Sí, pero escribió con su usuario, ¿no? Con su código.
+[01:53:45] Sí, mandé mi nombre completo y mi código.
+[01:53:48] Ok, muy bien. Ya le van a contestar mañana. Ok.
+[01:53:56] Faltó francerazo también, Miss.
+[01:53:59] Ajá. ¿Y usted tiene acceso a la plataforma, Francia?
+[01:54:03] Fíjese que sí tenía, pero aquí intenté, no me permite, entonces también voy a volver a escribir si tal vez hay algún problema en la plataforma.
+[01:54:11] Sí, escriba, porque si yo no la veo es que no está en la plataforma para este período, entonces por eso no puede ver nada.
+[01:54:19] Escriba entonces al número.
+[01:54:21] Sí.
+[01:54:23] Ok, muy bien. ¿Alguien más que no mencioné?
+[01:54:29] ¿No? Ok, muy bien, entonces nos vemos el lunes de la próxima semana.
+[01:54:36] Aufwiedersehen. Tschüss. Tschüss.
+
+</script>
+
+<!-- Guía: voz y pronunciaciones (Kap. 5, Kap. 4 y familia) + piezas comunes de las clases -->
+<script src="../assets/js/core/app.js"></script>
+<script src="../assets/js/core/store.js"></script>
+<script src="../assets/js/core/voz.js"></script>
+<script src="../assets/js/data/libro-kap5-vocabulario.js"></script>
+<script src="../assets/js/data/libro-kap4-vocabulario.js"></script>
+<script src="../assets/js/data/vocabulario-familia-comida.js"></script>
+<script src="clase.js"></script>
+<script>
+// ---------- Datos de la clase ----------
+Clase.iniciar({
+  lecciones: ['k5-vocabulario', 'k4-vocabulario', 'vocab-familia-comida'],
+  leyenda: 'k5-vocabulario',
+  pronExtra: {
+    'der Kalender':     { fon: 'ka-LEN-da', fonFacil: 'ka-LEN-der (er final = "a")' },
+    'der Termin':       { fon: 'ter-MIIN', fonFacil: 'ter-MIN (acento al final)' },
+    'die Verabredung':  { fon: 'fer-AP-ree-dung', fonFacil: 'fer-AP-re-dung (v = "f")' },
+    'am Vormittag':     { fon: 'am FOOR-mi-taak', fonFacil: 'am FOR-mi-tak (v = "f")' },
+    'am Nachmittag':    { fon: 'am NAJ-mi-taak', fonFacil: 'am NACH-mi-tak (ch áspera tras a)' },
+    'von … bis':        { fon: 'fon … bis', fonFacil: 'fon … bis (v = "f")' },
+    'Wie lange?':       { fon: 'vii LAN-ge', fonFacil: 'vi LAN-gue (w = "v")' },
+    'der Friseur':      { fon: 'fri-ZÖÖR', fonFacil: 'fri-SÖR (s = "z"; ö = "e" con labios de "o")' },
+    'die Friseurin':    { fon: 'fri-ZÖÖ-rin', fonFacil: 'fri-SÖ-rin (ö = "e" con labios de "o")' },
+    'die Geige':        { fon: 'GAI-ge', fonFacil: 'GAI-gue (ei = "ai")' },
+    'der Geigenunterricht': { fon: 'GAI-gen-un-ta-rijt', fonFacil: 'GAI-guen-un-ter-rijt (ch suave)' },
+    'die Trompete':     { fon: 'trom-PEE-te', fonFacil: 'trom-PE-te (e larga)' },
+    'das Spiel':        { fon: 'SHPIIL', fonFacil: 'SHPIL (sp = "shp")' },
+    'die Musikschule':  { fon: 'mu-ZIIK-shuu-le', fonFacil: 'mu-SIK-shu-le (sch = "sh")' },
+    'der Unterricht':   { fon: 'UN-ta-rijt', fonFacil: 'UN-ter-rijt (ch suave tras i)' },
+    'die Eltern':       { fon: 'EL-tern', fonFacil: 'EL-tern' },
+    'der Vater':        { fon: 'FAA-ta', fonFacil: 'FA-ta (v = "f"; er final = "a")' },
+    'die Mutter':       { fon: 'MU-ta', fonFacil: 'MU-ta (er final = "a")' },
+    'der Sohn':         { fon: 'ZOON', fonFacil: 'SON (s inicial = "z"; o larga)' },
+    'die Tochter':      { fon: 'TOJ-ta', fonFacil: 'TOCH-ta (ch áspera tras o)' },
+    'der Bruder':       { fon: 'BRUU-da', fonFacil: 'BRU-da (er final = "a")' },
+    'die Schwester':    { fon: 'SHVES-ta', fonFacil: 'SHVES-ta (sch = "sh"; w = "v")' },
+    'der Mann':         { fon: 'MAN', fonFacil: 'MAN' },
+    'die Frau':         { fon: 'FRAU', fonFacil: 'FRAU' },
+    'die Ärztin':       { fon: 'EERTS-tin', fonFacil: 'ERTS-tin (ä = "e"; z = "ts")' },
+    'der Techniker':    { fon: 'TEJ-ni-ka', fonFacil: 'TECH-ni-ka (ch suave)' },
+    'krank':            { fon: 'KRANK', fonFacil: 'KRANK (r de garganta)' },
+    'das Motorrad':     { fon: 'MOO-tor-raat', fonFacil: 'MO-tor-rat (d final = "t")' },
+    'die Mäuse':        { fon: 'MOI-ze', fonFacil: 'MOI-se (äu = "oi")' },
+    'der Ball':         { fon: 'BAL', fonFacil: 'BAL' },
+    'können':           { fon: 'KÖ-nen', fonFacil: 'KÖ-nen (ö = "e" con labios de "o")' },
+    'müssen':           { fon: 'MIU-sen', fonFacil: 'MÜ-sen (ü = "i" con labios de "u")' },
+    'wollen':           { fon: 'VO-len', fonFacil: 'VO-len (w = "v")' },
+    'sollen':           { fon: 'ZO-len', fonFacil: 'SO-len (s inicial = "z")' },
+    'dürfen':           { fon: 'DIUR-fen', fonFacil: 'DÜR-fen (ü = "i" con labios de "u")' },
+    'mögen':            { fon: 'MÖÖ-gen', fonFacil: 'MÖ-guen (ö larga)' },
+    'einkaufen':        { fon: 'AIN-kau-fen', fonFacil: 'AIN-kau-fen (ei = "ai")' },
+    'kochen':           { fon: 'KO-jen', fonFacil: 'KO-chen (ch áspera tras o)' },
+    'die Hausaufgaben': { fon: 'JAUS-auf-gaa-ben', fonFacil: 'JAUS-auf-ga-ben (h aspirada)' },
+    'studieren':        { fon: 'shtu-DII-ren', fonFacil: 'shtu-DI-ren (st = "sht")' },
+    'Liebe Grüße':      { fon: 'LII-be GRIUU-se', fonFacil: 'LI-be GRÜ-se (ie = i larga; ß = "s")' }
+  },
+  vocab: [
+    { titulo: 'Die Familie', es: 'la familia', items: [
+      { de: 'die Eltern', gen: 'pl', es: 'los padres' },
+      { de: 'der Vater', gen: 'der', es: 'el padre' },
+      { de: 'die Mutter', gen: 'die', es: 'la madre' },
+      { de: 'die Kinder', gen: 'pl', es: 'los hijos, los niños', nota: 'das Kind' },
+      { de: 'der Sohn', gen: 'der', es: 'el hijo' },
+      { de: 'die Tochter', gen: 'die', es: 'la hija' },
+      { de: 'der Bruder', gen: 'der', es: 'el hermano' },
+      { de: 'die Schwester', gen: 'die', es: 'la hermana' },
+      { de: 'der Onkel', gen: 'der', es: 'el tío' },
+      { de: 'der Mann', gen: 'der', es: 'el hombre; mein Mann = mi esposo' },
+      { de: 'die Frau', gen: 'die', es: 'la mujer; meine Frau = mi esposa' },
+      { de: 'der Ehemann', gen: 'der', es: 'el esposo' },
+      { de: 'die Ehefrau', gen: 'die', es: 'la esposa' } ]},
+    { titulo: 'Personas y estado', es: 'cómo describir a alguien', items: [
+      { de: 'die Ärztin', gen: 'die', es: 'la médica', nota: 'der Arzt' },
+      { de: 'der Techniker', gen: 'der', es: 'el técnico' },
+      { de: 'der Friseur', gen: 'der', es: 'el peluquero' },
+      { de: 'die Friseurin', gen: 'die', es: 'la peluquera, estilista' },
+      { de: 'verheiratet', es: 'casado/a', tipo: 'adj.' },
+      { de: 'ledig', es: 'soltero/a', tipo: 'adj.' },
+      { de: 'krank', es: 'enfermo/a', tipo: 'adj.' },
+      { de: 'süß', es: 'dulce, lindo', tipo: 'adj.' } ]},
+    { titulo: 'Termine', es: 'citas y horarios', items: [
+      { de: 'der Kalender', gen: 'der', es: 'el calendario' },
+      { de: 'der Termin', gen: 'der', es: 'la cita' },
+      { de: 'die Verabredung', gen: 'die', es: 'el plan con alguien, la cita' },
+      { de: 'der Geburtstag', gen: 'der', es: 'el cumpleaños' },
+      { de: 'das Spiel', gen: 'das', es: 'el partido, el juego' },
+      { de: 'Wann?', es: '¿Cuándo?', tipo: 'pregunta' },
+      { de: 'Wie lange?', es: '¿Cuánto tiempo?', tipo: 'pregunta' },
+      { de: 'am Vormittag', es: 'antes del mediodía', tipo: 'adv.' },
+      { de: 'am Nachmittag', es: 'en la tarde', tipo: 'adv.' },
+      { de: 'um', es: 'a las (um drei Uhr)', tipo: 'prep.' },
+      { de: 'von … bis', es: 'desde … hasta', tipo: 'prep.' } ]},
+    { titulo: 'Clases y hobbies', es: 'Musikschule', items: [
+      { de: 'die Musikschule', gen: 'die', es: 'la escuela de música' },
+      { de: 'der Unterricht', gen: 'der', es: 'la clase' },
+      { de: 'der Geigenunterricht', gen: 'der', es: 'la clase de violín' },
+      { de: 'die Geige', gen: 'die', es: 'el violín' },
+      { de: 'die Trompete', gen: 'die', es: 'la trompeta' },
+      { de: 'das Motorrad', gen: 'das', es: 'la moto' },
+      { de: 'der Hund', gen: 'der', es: 'el perro' },
+      { de: 'der Ball', gen: 'der', es: 'la pelota' },
+      { de: 'die Mäuse', gen: 'pl', es: 'los ratones', nota: 'die Maus' } ]},
+    { titulo: 'Die Modalverben', es: 'conjugados con ich', items: [
+      { de: 'können', es: 'poder, saber hacer', nota: 'ich kann' },
+      { de: 'müssen', es: 'tener que', nota: 'ich muss' },
+      { de: 'wollen', es: 'querer', nota: 'ich will' },
+      { de: 'sollen', es: 'deber (consejo)', nota: 'ich soll' },
+      { de: 'dürfen', es: 'tener permiso', nota: 'ich darf' },
+      { de: 'mögen', es: 'gustar', nota: 'ich mag' } ]},
+    { titulo: 'El email de Mara', es: 'verbos y frases', items: [
+      { de: 'einkaufen', es: 'hacer las compras', nota: 'ich muss einkaufen' },
+      { de: 'kochen', es: 'cocinar', nota: 'er kocht' },
+      { de: 'die Hausaufgaben', gen: 'pl', es: 'las tareas' },
+      { de: 'lernen', es: 'estudiar (colegio, idiomas), aprender', nota: 'er lernt' },
+      { de: 'studieren', es: 'estudiar (en la universidad)', nota: 'er studiert' },
+      { de: 'treffen', es: 'encontrarse con', nota: 'er trifft' },
+      { de: 'Liebe Grüße', es: 'saludos cariñosos (al final de un mensaje)', tipo: 'saludo' } ]}
+  ],
+  ejercicios: [
+    ['Hannes ist ___ Sonntag bis Dienstag in Hamburg.', 'von', 'duración → von … bis'],
+    ['Lena hat ___ Montag Geigenunterricht.', 'am', 'día → am'],
+    ['Lena hat am Montag ___ siebzehn Uhr Geigenunterricht.', 'um', 'una hora → um'],
+    ['Mara arbeitet von neun ___ siebzehn Uhr.', 'bis', 'von … bis'],
+    ['Mara trifft am Dienstag um halb ___ Annalisa. (19:30)', 'acht', 'halb acht = 7:30'],
+    ['Das ist ___ Sohn Florian. (ich)', 'mein', 'der Sohn → mein'],
+    ['Das ist ___ Tochter Lena. (ich)', 'meine', 'die Tochter → meine'],
+    ['Am Wochenende besuche ich oft ___ Bruder. (ich)', 'meinen', 'der + Akkusativ → meinen'],
+    ['Unser Hund Otto liebt ___ Ball. (er)', 'seinen', 'der Ball + Akkusativ → seinen'],
+    ['Lena und ___ Geige (sie)', 'ihre', 'die Geige, de ella → ihre'],
+    ['Hallo Lena, ___ Hund ist süß! (ihr = ustedes)', 'euer', 'ihr → euer'],
+    ['Ich kann Fußball ___. (spielen)', 'spielen', 'el verbo va al final en infinitivo'],
+    ['Du ___ Fußball spielen. (können)', 'kannst', 'du → kannst'],
+    ['Ich ___ jeden Tag arbeiten. (müssen)', 'muss', 'ich → muss (sin -e)'],
+    ['Mara ___ nicht ins Kino gehen. (können)', 'kann', 'sie → kann (igual que ich)'],
+    ['___ ihr kommen? (wollen)', 'Wollt', 'pregunta: el modal adelante; ihr → wollt'],
+    ['Wir ___ ja morgen telefonieren. (können)', 'können', 'wir → können'],
+    ['Du ___ mehr Wasser trinken. (consejo)', 'sollst', 'consejo → sollen; du → sollst'],
+    ['Ich ___ für die Schule. (colegio)', 'lerne', 'colegio → lernen'],
+    ['Liebe ___! (saludos)', 'Grüße', 'Liebe Grüße']
+  ]
+});
+</script>
+</body>
+</html>

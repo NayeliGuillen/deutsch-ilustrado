@@ -83,7 +83,7 @@
             W('das Kino', 'el cine', 'das', 'KII-no', 'KI-no (i larga)', 'cine',
               ['Das ist ein Kino.', 'Eso es un cine.', 'das ist ain KII-no', 'das ist ain KI-no'], null, 'die Kinos'),
             W('der Turm', 'la torre', 'der', 'TURM', 'TURM (u corta; la r se vocaliza suave)', 'torre',
-              ['Der Turm ist 112 Meter hoch.', 'La torre mide 112 metros de alto.', 'dea TURM ist hun-dert-TSVOELF MEE-ta hoоj', 'der TURM ist hundert-TSVOELF ME-ta JOJ (z = ts; ö = oe)'],
+              ['Der Turm ist 112 Meter hoch.', 'La torre mide 112 metros de alto.', 'dea TURM ist hun-dert-TSVOELF MEE-ta hooj', 'der TURM ist hundert-TSVOELF ME-ta JOJ (z = ts; ö = oe)'],
               'Se usa "ist … hoch" (es alto): adjetivo con sein.', 'die Türme'),
             W('die Straße', 'la calle', 'die', 'SHTRAA-se', 'SHTRA-se (st- inicial = "sht"; ß = "s")', 'semaforo',
               ['Das ist eine Straße.', 'Eso es una calle.', 'das ist AI-ne SHTRAA-se', 'das ist AI-ne SHTRA-se'], null, 'die Straßen'),

@@ -10,7 +10,7 @@
    los navegadores seguirían sirviendo la versión antigua.
    ============================================================ */
 
-const VERSION = 'deutsch-ilustrado-v20';
+const VERSION = 'deutsch-ilustrado-v21';
 
 const RECURSOS = [
   './',
@@ -106,6 +106,15 @@ const RECURSOS = [
   'assets/js/data/conversaciones.js',
   'assets/js/data/slang.js',
   'assets/js/data/entrenamiento-slang.js',
+  'assets/js/data/examen14-banco.js',
+  'assets/js/data/examen14-guia.js',
+  'assets/js/data/examen14-oral.js',
+  'assets/js/data/examen14-entrenamientos.js',
+  'assets/js/data/vocabulario-freizeit.js',
+  'assets/js/data/verbos-clase.js',
+  'assets/js/data/gramatica-clase.js',
+  'assets/js/data/hora-fechas.js',
+  'assets/js/data/entrenamiento-vocab-clases.js',
 
   'assets/js/views/panel-voz.js',
   'assets/js/views/sincronizar.js',

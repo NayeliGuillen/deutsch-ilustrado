@@ -13,10 +13,12 @@
   var ORDEN_GRUPOS = [
     'Inicio',
     'Clases',
+    'Examen 14 dic',
     'Entrenamiento',
     'Primeros pasos',
     'Gramática esencial',
     'Verbos',
+    'Hora y fechas',
     'Hablar y escribir',
     'Libro · Kapitel 3',
     'Libro · Kapitel 4',

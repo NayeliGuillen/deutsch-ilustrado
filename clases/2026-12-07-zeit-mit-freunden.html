@@ -1,0 +1,1444 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeit mit Freunden · Clase 7 dic</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 dark:bg-stone-900 dark:text-stone-200 antialiased">
+
+<!-- Barra superior -->
+<header class="sticky top-0 z-20 border-b border-stone-200 dark:border-stone-700 bg-stone-50/95 dark:bg-stone-900/95 backdrop-blur">
+  <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+    <a href="../index.html" class="text-sm text-stone-500 hover:underline">← Deutsch Ilustrado</a>
+    <div class="font-bold">Alemán A1.2 · <span class="text-red-700 dark:text-red-400">Zeit mit Freunden</span></div>
+    <label class="flex items-center gap-2 text-sm text-stone-500" title="Velocidad de la voz">
+      <span>Voz</span>
+      <input type="range" id="velocidad-voz" min="0.5" max="1.2" step="0.05" value="0.9" class="w-24 accent-red-700">
+    </label>
+    <nav class="flex flex-wrap gap-1 text-sm">
+      <a href="#vocab" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Vocabulario</a>
+      <a href="#freizeit" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Tiempo libre</a>
+      <a href="#gern" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">… du gern?</a>
+      <a href="#sofia" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">La sorpresa de Sofia</a>
+      <a href="#trennbar" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Verbos separables</a>
+      <a href="#datum" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Fechas</a>
+      <a href="#errores" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Correcciones</a>
+      <a href="#practica" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Práctica</a>
+      <a href="#transcripcion" class="px-2 py-1 rounded hover:bg-stone-200 dark:hover:bg-stone-700">Transcripción</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Aviso de audio: solo aparece si falta la voz alemana -->
+<div id="aviso-voz" hidden class="max-w-5xl mx-auto px-4 pt-4">
+  <div class="p-4 rounded-lg border text-sm bg-red-50 border-red-200 text-red-900 dark:bg-red-900/20 dark:border-red-800 dark:text-red-200">
+    <b>No hay voz alemana en este equipo.</b> El audio sonaría con acento inglés, así que está pausado.
+    En Windows 11: <i>Configuración → Hora e idioma → Idioma y región → Agregar idioma → Deutsch (Deutschland)</i>, marcando <b>Voz</b>; después cerrá el navegador por completo y volvé a abrirlo.
+    En Chrome o Edge con internet también funciona sin instalar nada.
+    <button id="permitir-voz" class="mt-2 block underline">Oír igual (sonará en inglés)</button>
+  </div>
+</div>
+
+<main class="max-w-5xl mx-auto px-4 py-8 space-y-14">
+
+<!-- Resumen -->
+<section class="space-y-4">
+  <div class="flex flex-wrap items-center justify-between gap-2 text-sm text-stone-500">
+    <p>Clase del 7 dic 2026 · Zoom · 1 h 57 min · Libro: Netzwerk neu A1, Kapitel 6 "Zeit mit Freunden"</p>
+    <a href="2026-11-30-familie-und-termine.html" class="hover:underline">← Clase anterior: Familie und Termine</a>
+  </div>
+  <h1 class="text-3xl sm:text-4xl font-bold tracking-tight">Tiempo libre, "gern", la sorpresa para Sofia y los verbos separables</h1>
+  <div class="grid sm:grid-cols-3 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Vocabulario</b><br>Freizeitaktivitäten (actividades de tiempo libre), cumpleaños, invitación y regalo.</div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Gramática</b><br>Verbos separables: <i>Wir laden Sofia ein.</i> Con verbo modal van juntos al final. Fechas con números ordinales.</div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700"><b>Para hablar</b><br>Preguntar qué le gusta hacer a alguien: <i>Spielst du gern Fußball?</i> y decir tu cumpleaños: <i>Ich habe am … Geburtstag.</i></div>
+  </div>
+  <div class="flex flex-wrap items-center gap-2 text-sm">
+    <span class="text-stone-500">Colores de género (los mismos de la guía):</span>
+    <span class="px-2 py-0.5 rounded bg-red-100 text-red-800 dark:bg-red-900/50 dark:text-red-200">der · masculino</span>
+    <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-200">die · femenino</span>
+    <span class="px-2 py-0.5 rounded bg-green-100 text-green-800 dark:bg-green-900/50 dark:text-green-200">das · neutro</span>
+    <span class="px-2 py-0.5 rounded bg-purple-100 text-purple-800 dark:bg-purple-900/50 dark:text-purple-200">die · plural</span>
+  </div>
+
+  <details class="rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800">
+    <summary class="cursor-pointer px-4 py-3 font-medium">Avisos del curso (examen, vacaciones, tarea, plataforma)</summary>
+    <div class="px-4 pb-4 text-sm grid sm:grid-cols-2 gap-4">
+      <ul class="list-disc pl-5 space-y-1">
+        <li><b>Lunes 14 dic (semana 5): examen</b>, sin clase. Es la última sesión de 2026. Conectarse puntual a las 7, con <b>cámara encendida</b> (es obligatoria).</li>
+        <li><b>Examen oral:</b> cada uno habla de sí mismo frente a la clase, con un texto propio de <b>unas 35 palabras</b> que use todos los temas vistos: comidas (Guten Appetit), el día a día y la familia (Alltag und Familie), lugares, hobbies… Decirlo con fluidez, <b>no leerlo</b>.</li>
+        <li><b>Examen escrito:</b> en Google Forms, cuando terminen todos los orales. Va a tomar bastante tiempo.</li>
+        <li><b>Vacaciones:</b> 21 y 28 dic no hay clase. Se vuelve el <b>lunes 4 de enero</b>.</li>
+      </ul>
+      <ul class="list-disc pl-5 space-y-1">
+        <li><b>Tarea 1</b> (la de la semana pasada): se acepta hasta el lunes 14, porque algunos no tenían acceso.</li>
+        <li><b>Tarea nueva</b> (también para el lunes 14): la ficha de esta clase en la plataforma. Se hacen solo los ejercicios <b>sin el símbolo del parlante</b>: completar la conversación de Karina (<i>Karina hat Geburtstag</i>), escribir en palabras las fechas de cumpleaños del calendario y los verbos separables (<i>Eike … lädt seine Freunde ein</i>).</li>
+        <li><b>Plataforma:</b> si en Aula Virtual sale "no hay lecciones" o "no se encuentran datos", o no te deja entrar al A1.2, escribí al <b>número de soporte</b> con captura de pantalla. Las dudas para la profe van a su WhatsApp, no al chat de Zoom.</li>
+        <li>En la plataforma están Semana 1 (Guten Appetit), Semana 2 (Alltag und Familie) y Semana 3 (artículos posesivos); esta clase es la <b>semana 4</b>.</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<!-- VOCABULARIO -->
+<section id="vocab" class="space-y-5 scroll-mt-24">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <h2 class="text-2xl font-bold">1. Vocabulario de la clase</h2>
+      <p class="text-sm text-stone-500">Las actividades van como en el libro (verbo en infinitivo al final). Los verbos separables llevan el prefijo marcado en la nota.</p>
+    </div>
+    <button id="toggleEs" class="text-sm px-3 py-1.5 rounded border border-stone-300 dark:border-stone-600 hover:bg-stone-200 dark:hover:bg-stone-700">Ocultar español (modo repaso)</button>
+  </div>
+  <div id="leyendaPron" class="p-3 rounded-lg bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-xs text-stone-600 dark:text-stone-300 space-y-1"></div>
+  <div id="vocabGrid" class="grid md:grid-cols-2 gap-4"></div>
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Tip: ¿verbo o sustantivo?</b><br>
+      El <b>verbo</b> va en minúscula y casi siempre termina en <b>-en</b> (algunos en <b>-n</b>: <i>feiern, wandern</i>; o <b>-ln</b>: <i>angeln</i>, ir a pescar). El <b>sustantivo</b> va con <b>mayúscula</b>: <span class="font-mono" data-voz>das Fahrrad · Fahrrad fahren</span> · <span class="font-mono" data-voz>die Spiele · Spiele spielen</span>.
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Tip: fahren con máquinas</b><br>
+      En alemán todo lo que es una máquina "se maneja" con <i>fahren</i>: <span class="font-mono" data-voz>Fahrrad fahren</span>, <span class="font-mono" data-voz>Auto fahren</span>, <span class="font-mono" data-voz>Ski fahren</span>. En inglés es <i>riding a bicycle</i>, como <i>riding a horse</i>; con animales el alemán usa otra palabra (<i>reiten</i>).
+    </div>
+  </div>
+</section>
+
+<!-- TIEMPO LIBRE -->
+<section id="freizeit" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">2. Freizeitaktivitäten <span class="text-base font-normal text-stone-500">(actividades de tiempo libre)</span></h2>
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3">
+      <h3 class="font-bold">Las 12 fotos del libro: ¿qué actividad es?</h3>
+      <p>Para adivinar se usan estas frases hechas ("chunks"): <span class="font-mono" data-voz>Ich glaube, Bild 1 ist Fußball spielen.</span> <span class="es text-stone-500">Creo que la foto 1 es jugar al fútbol.</span> · <span class="font-mono" data-voz>Vielleicht ist Bild 2 Spiele spielen.</span> <span class="es text-stone-500">Tal vez la foto 2 es…</span></p>
+      <ol class="grid sm:grid-cols-2 gap-x-6 gap-y-1.5 font-mono">
+        <li><span class="font-sans text-stone-500">1</span> <span data-voz>Fußball spielen</span> <span class="es font-sans text-stone-500">el balón</span></li>
+        <li><span class="font-sans text-stone-500">2</span> <span data-voz>Spiele spielen</span> <span class="es font-sans text-stone-500">el dado de "Mensch ärgere dich nicht"</span></li>
+        <li><span class="font-sans text-stone-500">3</span> <span data-voz>klettern</span></li>
+        <li><span class="font-sans text-stone-500">4</span> <span data-voz>einen Film sehen</span></li>
+        <li><span class="font-sans text-stone-500">5</span> <span data-voz>feiern</span> <span class="es font-sans text-stone-500">los lentes de sol (se dudó con wandern)</span></li>
+        <li><span class="font-sans text-stone-500">6</span> <span data-voz>Fahrrad fahren</span></li>
+        <li><span class="font-sans text-stone-500">7</span> <span data-voz>ins Café gehen</span> <span class="es font-sans text-stone-500">la taza</span></li>
+        <li><span class="font-sans text-stone-500">8</span> <span data-voz>Computer spielen</span> <span class="es font-sans text-stone-500">los auriculares (die Kopfhörer)</span></li>
+        <li><span class="font-sans text-stone-500">9</span> <span data-voz>wandern</span> <span class="es font-sans text-stone-500">el zapato deportivo</span></li>
+        <li><span class="font-sans text-stone-500">10</span> <span data-voz>ins Fitnessstudio gehen</span> <span class="es font-sans text-stone-500">(la que quedaba)</span></li>
+        <li><span class="font-sans text-stone-500">11</span> <span data-voz>grillen</span></li>
+        <li><span class="font-sans text-stone-500">12</span> <span data-voz>Ski fahren</span></li>
+      </ol>
+      <p class="text-stone-500">Después cada uno tradujo una: <span class="font-mono" data-voz>Ins Fitnessstudio gehen heißt auf Spanisch "ir al gimnasio".</span></p>
+    </div>
+    <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3">
+      <h3 class="font-bold">Palabras que escribieron para cada actividad</h3>
+      <p class="text-stone-500">Cada uno eligió una actividad y escribió 3 palabras relacionadas (dónde, con quién, qué se necesita).</p>
+      <ul class="space-y-1.5">
+        <li><b>ins Fitnessstudio gehen:</b> <span class="font-mono" data-voz>die Hantel, das Handtuch, die Wasserflasche, die Sportkleidung, der Trainer, die Maschinen, die Gewichte, die Gesundheit</span></li>
+        <li><b>grillen:</b> <span class="font-mono" data-voz>das Fleisch, die Kohle, die Getränke, die Gewürze, die Familie, das Mittagessen</span></li>
+        <li><b>Computer spielen:</b> <span class="font-mono" data-voz>das Videospiel, die Maus, gewinnen, zu Hause, allein, mit Freunden, Snacks</span></li>
+        <li><b>Ski fahren:</b> <span class="font-mono" data-voz>der Schnee, die Berge, der Wintersport</span></li>
+        <li><b>wandern:</b> <span class="font-mono" data-voz>die Natur, die Musik, ruhig</span></li>
+        <li><b>Fußball spielen:</b> <span class="font-mono" data-voz>die Freunde, das Wochenende, die Arbeitskollegen, das Tor, die Fußballschuhe</span></li>
+        <li><b>Spiele spielen:</b> <span class="font-mono" data-voz>die Familie, die Freunde, der Spaß</span></li>
+        <li><b>einen Film sehen</b> (ejemplo del libro): <span class="font-mono" data-voz>zu Hause, allein, das Kino, Freunde</span></li>
+      </ul>
+      <p class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><b>Pronunciación:</b> la <b>r al final</b> suena casi como una "a": <span class="font-mono" data-voz>das Tor</span> = "TOA".</p>
+    </div>
+  </div>
+
+  <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3 text-sm">
+    <h3 class="font-bold">Audios: ¿de cuáles 4 actividades hablan?</h3>
+    <div class="grid md:grid-cols-2 gap-3">
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><div class="text-xs uppercase tracking-wide text-stone-500 mb-1">1 · Ski fahren</div>
+        <p class="font-mono" data-voz>Der Winter ist da. Der Spaß im Schnee geht los. Die Skiwelt Hochberg startet am 25. November. Es gibt gratis Ski und Snowboards zum Testen. DJ … ist auch dabei.</p>
+        <p class="es text-stone-500 mt-1">Llegó el invierno. Empieza la diversión en la nieve. "Skiwelt Hochberg" abre el 25 de noviembre. Hay esquís y snowboards gratis para probar. También va a estar el DJ … (el nombre no se entiende en la grabación).</p></div>
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><div class="text-xs uppercase tracking-wide text-stone-500 mb-1">2 · Spiele spielen</div>
+        <p class="font-mono" data-voz>– Zwei. Wer ist dran?<br>– Du.<br>– Ich brauche eine Vier … Eins. Nur eine Eins, keine Vier. Ich habe nie Glück.<br>– Fünf. Eins, zwei, drei, vier, fünf. Und tschüss!<br>– Ach, immer ich. Das ist so gemein. Kurz vor dem Ziel muss ich raus.</p>
+        <p class="es text-stone-500 mt-1">¿A quién le toca? · A vos. · Necesito un cuatro… Un uno. Nunca tengo suerte. · Cinco: uno, dos, tres, cuatro, cinco… ¡y chau! · ¡Siempre yo! Qué injusto. Justo antes de la meta me tengo que salir.</p></div>
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><div class="text-xs uppercase tracking-wide text-stone-500 mb-1">3 · ins Café gehen</div>
+        <p class="font-mono" data-voz>Pause machen, Freunde treffen, einen Kaffee trinken. Das Café Anna in der Keplerstraße ist der richtige Ort für Sie. Wir backen unsere Kuchen selbst. Im Café Anna bekommen Sie feine Sachen in bester Qualität.</p>
+        <p class="es text-stone-500 mt-1">Hacer una pausa, verse con amigos, tomar un café. El Café Anna, en la calle Kepler, es el lugar indicado. Hacemos nuestras tortas. En el Café Anna hay cosas ricas de la mejor calidad.</p></div>
+      <div class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><div class="text-xs uppercase tracking-wide text-stone-500 mb-1">4 · einen Film sehen</div>
+        <p class="font-mono" data-voz>– Was machst du heute Abend? Hast du schon was vor?<br>– Nein, nichts Besonderes.<br>– Ich möchte heute einen Film sehen. Hast du auch Lust? Kommst du zu mir?<br>– Oh ja, das ist eine gute Idee. Wann?<br>– In zwei Stunden.<br>– Um sieben?<br>– Ja, gut.<br>– Was möchtest du denn sehen? Und kann ich etwas mitbringen?</p>
+        <p class="es text-stone-500 mt-1">¿Qué hacés esta noche? ¿Ya tenés planes? · No, nada especial. · Hoy quiero ver una película. ¿Tenés ganas? ¿Venís a mi casa? · ¡Sí, buena idea! ¿Cuándo? · En dos horas. · ¿A las siete? · Sí. · ¿Y qué querés ver? ¿Llevo algo?</p></div>
+    </div>
+    <div class="grid sm:grid-cols-3 gap-3">
+      <div class="p-3 rounded border border-stone-200 dark:border-stone-600"><b>Frases útiles</b><br><span class="font-mono" data-voz>Hast du schon was vor?</span> <span class="es text-stone-500">¿Tenés planes?</span></div>
+      <div class="p-3 rounded border border-stone-200 dark:border-stone-600"><span class="font-mono" data-voz>Hast du auch Lust?</span> <span class="es text-stone-500">¿Tenés ganas?</span><br><span class="font-mono" data-voz>Das ist eine gute Idee.</span> <span class="es text-stone-500">Buena idea.</span></div>
+      <div class="p-3 rounded border border-stone-200 dark:border-stone-600"><span class="font-mono" data-voz>Wer ist dran?</span> <span class="es text-stone-500">¿A quién le toca?</span><br><span class="font-mono" data-voz>Ich habe nie Glück.</span> <span class="es text-stone-500">Nunca tengo suerte.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- GERN -->
+<section id="gern" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">3. Spielst du gern Fußball? <span class="text-base font-normal text-stone-500">(¿te gusta jugar al fútbol?)</span></h2>
+  <p><i>gern</i> después del verbo = "me gusta hacerlo". Para preguntar con <b>du</b>: el <b>verbo va primero</b>, se le quita <b>-en</b> (o solo <b>-n</b>) y se le pone <b>-st</b>; después <i>du gern</i>, y al final el resto tal cual. Si la actividad tiene varias palabras, buscá <b>el verbo</b> (la que termina en -en): en <i>ins Fitnessstudio gehen</i> es <i>gehen</i>. Para decir que no, <b>nicht</b> va antes de <i>gern</i>.</p>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[640px] text-sm bg-white dark:bg-stone-800 rounded-lg overflow-hidden">
+      <thead><tr class="text-left bg-stone-100 dark:bg-stone-700/50">
+        <th class="p-2">Actividad</th><th class="p-2 bg-amber-100 dark:bg-amber-900/40">Pregunta (du)</th><th class="p-2">Sí</th><th class="p-2">No</th>
+      </tr></thead>
+      <tbody class="font-mono">
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Fußball spielen</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20" data-voz><b>Spielst</b> du gern Fußball?</td><td class="p-2" data-voz>Ja, ich spiele gern Fußball.</td><td class="p-2" data-voz>Nein, ich spiele nicht gern Fußball.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">wandern</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20" data-voz><b>Wanderst</b> du gern?</td><td class="p-2" data-voz>Ja, ich wandere gern.</td><td class="p-2" data-voz>Nein, ich wandere nicht gern.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">feiern</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20" data-voz><b>Feierst</b> du gern?</td><td class="p-2" data-voz>Ja, ich feiere gern.</td><td class="p-2" data-voz>Nein, ich feiere nicht gern.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">grillen</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20" data-voz><b>Grillst</b> du gern?</td><td class="p-2" data-voz>Ja, ich grille gern.</td><td class="p-2" data-voz>Nein, ich grille nicht gern.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">ins Fitnessstudio gehen</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20" data-voz><b>Gehst</b> du gern ins Fitnessstudio?</td><td class="p-2" data-voz>Ja, ich gehe gern ins Fitnessstudio.</td><td class="p-2" data-voz>Nein, ich gehe nicht gern ins Fitnessstudio.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">ins Café gehen</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20" data-voz><b>Gehst</b> du gern ins Café?</td><td class="p-2" data-voz>Ja, ich gehe gern ins Café.</td><td class="p-2" data-voz>Nein, ich gehe nicht gern ins Café.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Computer spielen</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20" data-voz><b>Spielst</b> du gern Computer?</td><td class="p-2" data-voz>Ja, ich spiele gern Computer.</td><td class="p-2" data-voz>Nein, ich spiele nicht gern Computer.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Fahrrad fahren</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20" data-voz><b>Fährst</b> du gern Fahrrad?</td><td class="p-2" data-voz>Ja, ich fahre gern Fahrrad.</td><td class="p-2" data-voz>Nein, ich fahre nicht gern Fahrrad.</td></tr>
+        <tr><td class="p-2">einen Film sehen</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20" data-voz><b>Siehst</b> du gern Filme?</td><td class="p-2" data-voz>Ja, ich sehe gern Filme.</td><td class="p-2" data-voz>Nein, ich sehe nicht gern Filme.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="grid md:grid-cols-3 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>1. Buscá el verbo</b><br>
+      <i>ins Fitnessstudio <b>gehen</b></i> → el verbo es <i>gehen</i>. Va primero y conjugado: <span class="font-mono" data-voz>Gehst du gern ins Fitnessstudio?</span> El resto (<i>ins Fitnessstudio</i>) se escribe igual, al final.
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>2. -en o solo -n</b><br>
+      <i>spiel<b>en</b> → spiel<b>st</b></i>, <i>grill<b>en</b> → grill<b>st</b></i>. Si termina en <b>-ern</b> se quita solo la n: <i>wander<b>n</b> → wander<b>st</b></i>, <i>feier<b>n</b> → feier<b>st</b></i>. Con <b>ich</b>: <span class="font-mono" data-voz>ich wandere, ich feiere</span>.
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Tip: los que cambian la vocal</b><br>
+      Con <i>du</i> y <i>er</i> algunos verbos cambian: <span class="font-mono" data-voz>du fährst</span> (fahren), <span class="font-mono" data-voz>du siehst</span> (sehen), <span class="font-mono" data-voz>du liest</span> (lesen). Con <i>ich</i> no: <i>ich fahre, ich sehe</i>.
+    </div>
+  </div>
+</section>
+
+<!-- SOFIA -->
+<section id="sofia" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">4. Eine Überraschung für Sofia <span class="text-base font-normal text-stone-500">(una sorpresa para Sofia)</span></h2>
+  <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3 text-sm">
+    <h3 class="font-bold">Sofias Geburtstag: Mark y Anne planean</h3>
+    <p class="text-stone-500">Texto armado a partir de la lectura en clase y la traducción de la profe.</p>
+    <div class="grid md:grid-cols-2 gap-x-6 gap-y-2">
+      <div class="font-mono space-y-1.5" data-voz>
+        <p>– Hi Mark, alles klar?</p>
+        <p>– Ja, Anne. Bei dir auch?</p>
+        <p>– Ja. Sofia hat nächste Woche Geburtstag. Sie wird 30.</p>
+        <p>– Echt? Wann denn?</p>
+        <p>– Am 16.7. Das ist ein Donnerstag.</p>
+        <p>– Und was möchtest du ihr schenken?</p>
+        <p>– Einen Tag mit ihren Freunden.</p>
+        <p>– Ja klar, gute Idee. Wann wollen wir feiern? Am Sonntag, am 19.7.?</p>
+        <p>– Nein, das geht nicht. Sofia besucht ihre Eltern. Und am Freitag arbeitet sie. Dann feiern wir am Samstag.</p>
+        <p>– Okay, am Samstag, also am 18.7. Und was machen wir?</p>
+        <p>– Eine Fahrradtour und ein Picknick.</p>
+        <p>– Klingt gut. Wen wollen wir einladen?</p>
+      </div>
+      <div class="es text-stone-500 space-y-1.5">
+        <p>Hola Mark, ¿todo bien?</p>
+        <p>Sí, Anne. ¿Y vos?</p>
+        <p>Sí. Sofia cumple años la semana que viene. Cumple 30.</p>
+        <p>¿En serio? ¿Cuándo?</p>
+        <p>El 16 de julio. Es jueves.</p>
+        <p>¿Y qué le querés regalar?</p>
+        <p>Un día con sus amigos.</p>
+        <p>Claro, buena idea. ¿Cuándo lo festejamos? ¿El domingo 19?</p>
+        <p>No, no se puede. Sofia visita a sus padres. Y el viernes trabaja. Entonces lo festejamos el sábado.</p>
+        <p>Bueno, el sábado, o sea el 18. ¿Y qué hacemos?</p>
+        <p>Un paseo en bici y un picnic.</p>
+        <p>Suena bien. ¿A quién invitamos?</p>
+      </div>
+    </div>
+    <p class="p-3 rounded bg-stone-100 dark:bg-stone-700/50"><b>Ojo con la fecha:</b> <i>am 16.7.</i> se lee <span class="font-mono" data-voz>am sechzehnten siebten</span> (los dos con número ordinal), no "sechzehn Punkt sieben". Ver la sección 6.</p>
+  </div>
+
+  <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3 text-sm">
+    <h3 class="font-bold">Die Einladung (la invitación)</h3>
+    <div class="grid md:grid-cols-2 gap-x-6 gap-y-2">
+      <div class="font-mono space-y-1.5" data-voz>
+        <p>Hallo, liebe Freunde von Sofia,</p>
+        <p>Sofia hat Geburtstag. Unsere Idee für das Geschenk ist ein Tag mit Freunden. Macht ihr mit?</p>
+        <p>Wir laden Sofia ein. Unser Überraschungstag fängt am 18.7. um 10 Uhr an. Treffpunkt am Bahnhof.</p>
+        <p>Wir holen dann zusammen Sofia ab. Wir machen einen Ausflug mit dem Fahrrad und ein Picknick. Getränke und Essen bringen wir mit.</p>
+        <p>Der Tag ist das Geschenk für Sofia. Wir sammeln zehn Euro pro Person ein.</p>
+        <p>Bei Regen essen wir zusammen und gehen ins Kino. Wir rufen morgens an oder schicken eine Nachricht.</p>
+        <p>Hoffentlich könnt ihr alle mitkommen!</p>
+        <p>Achtung: Sofia weiß nichts!</p>
+        <p>Viele Grüße, Mark und Anne</p>
+      </div>
+      <div class="es text-stone-500 space-y-1.5">
+        <p>Hola, queridos amigos de Sofia:</p>
+        <p>Sofia cumple años. Nuestra idea para el regalo es un día con amigos. ¿Se suman?</p>
+        <p>Invitamos a Sofia. Nuestro día sorpresa empieza el 18 de julio a las 10. Punto de encuentro: la estación de tren.</p>
+        <p>Después pasamos todos juntos a buscar a Sofia. Hacemos un paseo en bicicleta y un picnic. Las bebidas y la comida las llevamos nosotros.</p>
+        <p>El día es el regalo para Sofia. Juntamos diez euros por persona.</p>
+        <p>Si llueve, comemos juntos y vamos al cine. Llamamos por la mañana o mandamos un mensaje.</p>
+        <p>¡Ojalá puedan venir todos!</p>
+        <p>¡Atención: Sofia no sabe nada!</p>
+        <p>Muchos saludos, Mark y Anne</p>
+      </div>
+    </div>
+    <div class="grid sm:grid-cols-3 gap-3">
+      <div class="p-3 rounded border border-stone-200 dark:border-stone-600"><span class="font-mono" data-voz>der Treffpunkt</span> <span class="es text-stone-500">el punto de encuentro</span><br><span class="font-mono" data-voz>der Bahnhof</span> <span class="es text-stone-500">la estación de tren</span></div>
+      <div class="p-3 rounded border border-stone-200 dark:border-stone-600"><span class="font-mono" data-voz>Bei Regen …</span> <span class="es text-stone-500">Si llueve…</span><br><span class="font-mono" data-voz>Hoffentlich!</span> <span class="es text-stone-500">¡Ojalá!</span></div>
+      <div class="p-3 rounded border border-stone-200 dark:border-stone-600"><span class="font-mono" data-voz>Macht ihr mit?</span> <span class="es text-stone-500">¿Participan? (mitmachen)</span><br><span class="font-mono" data-voz>Achtung!</span> <span class="es text-stone-500">¡Atención!</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- VERBOS SEPARABLES -->
+<section id="trennbar" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">5. Trennbare Verben: los verbos separables</h2>
+  <p>Tienen dos partes: un <b>prefijo</b> (<i>ein-, ab-, mit-, an-</i>) y el <b>verbo</b>. En presente se separan: el verbo conjugado va en la <b>posición 2</b> (como siempre) y el prefijo se va <b>al final de la oración</b>.</p>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[560px] text-sm bg-white dark:bg-stone-800 rounded-lg overflow-hidden">
+      <thead><tr class="text-left bg-stone-100 dark:bg-stone-700/50">
+        <th class="p-2">Posición 1</th><th class="p-2 bg-amber-100 dark:bg-amber-900/40">Posición 2 · verbo</th><th class="p-2">Resto</th><th class="p-2 bg-amber-100 dark:bg-amber-900/40">Final · prefijo</th><th class="p-2"></th>
+      </tr></thead>
+      <tbody class="font-mono">
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Sie</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">laden</td><td class="p-2">die Freunde</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">ein.</td><td class="p-2" data-voz="Sie laden die Freunde ein."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Sie</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">holen</td><td class="p-2">Sofia</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">ab.</td><td class="p-2" data-voz="Sie holen Sofia ab."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Der Tag</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">fängt</td><td class="p-2">um 10 Uhr</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">an.</td><td class="p-2" data-voz="Der Tag fängt um 10 Uhr an."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Getränke</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">bringen</td><td class="p-2">wir</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">mit.</td><td class="p-2" data-voz="Getränke bringen wir mit."></td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2">Wir</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">rufen</td><td class="p-2">morgens</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">an.</td><td class="p-2" data-voz="Wir rufen morgens an."></td></tr>
+        <tr><td class="p-2">Eike</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">lädt</td><td class="p-2">seine Freunde</td><td class="p-2 bg-amber-50 dark:bg-amber-900/20 font-bold">ein.</td><td class="p-2" data-voz="Eike lädt seine Freunde ein."></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-3 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Se conjuga solo la parte del verbo</b>
+      <table class="w-full font-mono mt-2">
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1" data-voz="ich lade die Freunde ein">ich lade … ein</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1" data-voz="du lädst die Freunde ein">du l<b>ä</b>dst … ein</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1" data-voz="er lädt die Freunde ein">er / sie l<b>ä</b>dt … ein</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="py-1" data-voz="wir laden die Freunde ein">wir laden … ein</td></tr>
+        <tr><td class="py-1" data-voz="du holst Sofia ab">du holst Sofia ab</td></tr>
+      </table>
+      <p class="mt-2 text-stone-500">El prefijo <b>no cambia nunca</b>. <i>laden</i> es irregular: a → ä con du/er.</p>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Con verbo modal: todo junto al final</b><br>
+      El modal (<i>wollen, möchten, können…</i>) ocupa la posición 2 y el separable va <b>al final, en infinitivo y sin separar</b>:
+      <ul class="font-mono mt-1 space-y-1">
+        <li data-voz>Wen wollen wir einladen?</li>
+        <li data-voz>Wir wollen Sofia abholen.</li>
+        <li data-voz>Hoffentlich könnt ihr alle mitkommen.</li>
+        <li data-voz>Kann ich etwas mitbringen?</li>
+      </ul>
+    </div>
+    <div class="p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+      <b>Tip de la profe: el jefe</b><br>
+      Es como una oficina: cuando llega el jefe (el <b>modal</b>), él hace todo el trabajo en la posición 2. El verbo normal "ya no trabaja ahí": se va al final, sin conjugar y sin separarse. Por eso <i>ich lade … ein</i> pero <i>ich will … einladen</i>.
+    </div>
+  </div>
+  <p class="text-sm text-stone-500">Esto es en <b>presente</b>. En pasado las reglas son otras (se ve en unas clases más).</p>
+</section>
+
+<!-- FECHAS -->
+<section id="datum" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">6. Das Datum: las fechas con números ordinales</h2>
+  <div class="grid md:grid-cols-2 gap-4 text-sm">
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 space-y-2">
+      <p>Cardinales = para contar (<i>eins, zwei, drei</i>). Ordinales = primero, segundo, tercero… Las <b>fechas</b> se dicen con ordinales: <b>el día y también el mes</b>, primero el día y después el mes (como en español).</p>
+      <p>Escrito, el <b>punto</b> indica que es ordinal: <i>15.11.</i> = el 15.º del 11.º. Como "1.º grado" en español o "1st grade" en inglés: en alemán <i>1. Klasse</i>.</p>
+      <p><span class="font-mono" data-voz>Ich habe am fünfzehnten elften Geburtstag.</span> = <span class="font-mono" data-voz>Ich habe am fünfzehnten November Geburtstag.</span> <span class="es text-stone-500">Mi cumpleaños es el 15 de noviembre.</span> Las dos formas están bien; con el nombre del mes es más fácil.</p>
+      <p>Para fechas se usa <b>am</b>: <span class="font-mono" data-voz>Wann hast du Geburtstag? – Am neunzehnten siebten.</span></p>
+    </div>
+    <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700">
+      <b>Número + -ten (hasta 19) · número + -sten (desde 20)</b>
+      <table class="w-full mt-2">
+        <tbody class="font-mono tabular-nums">
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">1.</td><td data-voz>am ersten</td><td class="font-sans text-stone-500">no "einsten"</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">2.</td><td data-voz>am zweiten</td><td class="font-sans text-stone-500"></td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">3.</td><td data-voz>am dritten</td><td class="font-sans text-stone-500">no "dreiten"</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">4. · 5. · 6.</td><td data-voz>am vierten, am fünften, am sechsten</td><td class="font-sans text-stone-500"></td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">7.</td><td data-voz>am siebten</td><td class="font-sans text-stone-500">sieben pierde el -en</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">8.</td><td data-voz>am achten</td><td class="font-sans text-stone-500">acht ya tiene t: no "achtten"</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">9. · 10. · 16.</td><td data-voz>am neunten, am zehnten, am sechzehnten</td><td class="font-sans text-stone-500"></td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">20.</td><td data-voz>am zwanzigsten</td><td class="font-sans text-stone-500">desde 20: -sten</td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">24.</td><td data-voz>am vierundzwanzigsten</td><td class="font-sans text-stone-500"></td></tr>
+          <tr class="border-t border-stone-100 dark:border-stone-700"><td class="py-1">30. · 31.</td><td data-voz>am dreißigsten, am einunddreißigsten</td><td class="font-sans text-stone-500"></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Fecha interactiva -->
+  <div class="rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 p-5 space-y-3">
+    <div class="flex flex-wrap items-center gap-3">
+      <label for="fecha" class="font-bold">Probá una fecha (tu cumpleaños):</label>
+      <input id="fecha" type="date" value="2026-07-18" class="px-2 py-1 rounded border border-stone-300 dark:border-stone-600 bg-stone-50 dark:bg-stone-900 font-mono">
+      <button id="fechaAzar" type="button" class="text-sm px-3 py-1 rounded border border-stone-300 dark:border-stone-600 hover:bg-stone-200 dark:hover:bg-stone-700">Fecha al azar</button>
+    </div>
+    <p><span class="text-xs uppercase tracking-wide text-stone-500">Con dos ordinales</span><br><span id="fechaOrd" class="font-mono text-lg" data-voz=""></span></p>
+    <p><span class="text-xs uppercase tracking-wide text-stone-500">Con el nombre del mes</span><br><span id="fechaMes" class="font-mono text-lg" data-voz=""></span></p>
+    <p id="fechaNota" class="text-sm text-stone-500"></p>
+  </div>
+</section>
+
+<!-- CORRECCIONES -->
+<section id="errores" class="space-y-4 scroll-mt-24">
+  <h2 class="text-2xl font-bold">7. Correcciones <span class="text-base font-normal text-stone-500">errores que aparecieron en clase</span></h2>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[640px] text-sm bg-white dark:bg-stone-800 rounded-lg overflow-hidden">
+      <thead><tr class="text-left bg-stone-100 dark:bg-stone-700/50"><th class="p-2">Se dijo</th><th class="p-2">Correcto</th><th class="p-2">Por qué</th></tr></thead>
+      <tbody>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Ich glaube, Bild 2 ist Spiele</td><td class="p-2 font-mono font-bold" data-voz>Ich glaube, Bild 2 ist Spiele spielen.</td><td class="p-2">Hay que decir la <b>actividad</b> completa, no solo la cosa.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Wander du gern?</td><td class="p-2 font-mono font-bold" data-voz>Wanderst du gern?</td><td class="p-2">Con du: -n → <b>-st</b>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Computerspielen du gern?</td><td class="p-2 font-mono font-bold" data-voz>Spielst du gern Computer?</td><td class="p-2">El verbo es <i>spielen</i>: va primero y conjugado; <i>Computer</i> va al final.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Spiel du gern Fußball?</td><td class="p-2 font-mono font-bold" data-voz>Spielst du gern Fußball?</td><td class="p-2">Falta la terminación <b>-st</b>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Grillest du gern?</td><td class="p-2 font-mono font-bold" data-voz>Grillst du gern?</td><td class="p-2"><i>grillen</i> es normal: se quita -en y se pone -st.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Gens du gern ins Café?</td><td class="p-2 font-mono font-bold" data-voz>Gehst du gern ins Café?</td><td class="p-2">gehen → du <b>gehst</b>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Gehst du gehen ins Kaffee?</td><td class="p-2 font-mono font-bold" data-voz>Gehst du gern ins Café?</td><td class="p-2">El verbo va una sola vez. <i>das Café</i> es el lugar; <i>der Kaffee</i>, la bebida.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Nein, ich gehe ins Café.</td><td class="p-2 font-mono font-bold" data-voz>Nein, ich gehe nicht gern ins Café.</td><td class="p-2">Para decir que no te gusta: <b>nicht gern</b>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Ja, ich fahra …</td><td class="p-2 font-mono font-bold" data-voz>Ja, ich fahre gern Fahrrad.</td><td class="p-2">ich → <b>-e</b>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Ja, ich grill gern.</td><td class="p-2 font-mono font-bold" data-voz>Ja, ich grille gern.</td><td class="p-2">ich → <b>-e</b>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Ja, ich gern sehen Films.</td><td class="p-2 font-mono font-bold" data-voz>Ja, ich sehe gern Filme.</td><td class="p-2">Verbo conjugado en posición 2, <i>gern</i> después. Plural de der Film = <b>die Filme</b>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">ich feier gern</td><td class="p-2 font-mono font-bold" data-voz>Ich feiere gern.</td><td class="p-2">Así quedó en el pizarrón; se oye al hablar, pero la forma escrita es <i>ich feiere</i>, como <i>ich wandere</i>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">am sechzehn Punkt sieben</td><td class="p-2 font-mono font-bold" data-voz>am sechzehnten siebten</td><td class="p-2">En una fecha el punto no se lee: día y mes van en ordinal.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">am zwanzigsten vierten (= 24)</td><td class="p-2 font-mono font-bold" data-voz>am vierundzwanzigsten</td><td class="p-2">24 = vier<b>und</b>zwanzig + <b>-sten</b>.</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">Kletan / Kleptan</td><td class="p-2 font-mono font-bold" data-voz>klettern</td><td class="p-2">Doble t y -ern al final (la r final casi no suena).</td></tr>
+        <tr class="border-b border-stone-100 dark:border-stone-700"><td class="p-2 font-mono line-through decoration-red-500">ruig = tranquilidad</td><td class="p-2 font-mono font-bold" data-voz>ruhig · die Ruhe</td><td class="p-2"><i>ruhig</i> = tranquilo (adjetivo); <i>die Ruhe</i> = la tranquilidad.</td></tr>
+        <tr><td class="p-2 font-mono line-through decoration-red-500">Wir salen zehn Euro</td><td class="p-2 font-mono font-bold" data-voz>Wir sammeln zehn Euro pro Person ein.</td><td class="p-2"><i>einsammeln</i> = juntar (dinero); es separable.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- PRÁCTICA -->
+<section id="practica" class="space-y-4 scroll-mt-24">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <h2 class="text-2xl font-bold">8. Práctica</h2>
+      <p class="text-sm text-stone-500">Escribí la palabra que falta y presioná Enter o "Revisar". Sin teclado alemán podés escribir ae, oe, ue.</p>
+    </div>
+    <div class="text-sm">Aciertos: <b id="score" class="tabular-nums">0</b> / <span id="total" class="tabular-nums">0</span></div>
+  </div>
+  <div id="ejercicios" class="grid md:grid-cols-2 gap-3"></div>
+  <div class="p-4 rounded-lg bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-sm">
+    <b>Para el examen oral (lunes 14)</b>
+    <ul class="list-disc pl-5 mt-1 space-y-1">
+      <li>Escribí unas 35 palabras sobre vos con todos los temas: <span class="font-mono">Ich heiße … Ich wohne in … Mein Lieblingsessen ist … Morgens … Dann … Am Wochenende spiele ich gern … Ich habe am … Geburtstag.</span></li>
+      <li>Practicalo en voz alta hasta poder decirlo <b>sin leer</b>.</li>
+      <li>Hacé 3 preguntas con <i>gern</i> a alguien de tu familia: <span class="font-mono">Gehst du gern …? Spielst du gern …?</span></li>
+      <li>Escribí la invitación para un cumpleaños tuyo con 3 verbos separables: <span class="font-mono">Ich lade … ein. Wir fangen um … an. Bringt … mit!</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- TRANSCRIPCIÓN -->
+<section id="transcripcion" class="space-y-3 scroll-mt-24">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <h2 class="text-2xl font-bold">Transcripción completa</h2>
+      <p class="text-sm text-stone-500">Automática (Whisper). Las líneas marcadas <span class="text-teal-700 dark:text-teal-300">AUDIO</span> son los audios del libro, transcritos en alemán. Puede tener errores. Llega hasta 1:49:37; faltan los últimos minutos (la despedida).</p>
+    </div>
+    <input id="buscar" type="search" placeholder="Buscar (ej. gern, Sofia, Examen)…" class="w-full sm:w-72 px-3 py-2 rounded border border-stone-300 dark:border-stone-600 bg-white dark:bg-stone-800 text-sm">
+  </div>
+  <p id="conteo" class="text-xs text-stone-500"></p>
+  <div id="tx" class="max-h-[70vh] overflow-y-auto rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 divide-y divide-stone-100 dark:divide-stone-700 text-sm"></div>
+</section>
+
+</main>
+
+<footer class="max-w-5xl mx-auto px-4 py-8 text-xs text-stone-500 flex flex-wrap justify-between gap-2">
+  <span>Resumen hecho a partir de la grabación y la transcripción de la clase del 7 dic 2026.</span>
+  <a href="2026-11-30-familie-und-termine.html" class="hover:underline">← Clase anterior: Familie und Termine</a>
+</footer>
+
+<script type="text/plain" id="txData">
+Transcripción — clase de alemán (2026-12-07)
+Generada automáticamente con Whisper large-v3; puede tener errores.
+
+[00:00:45] Guten Abend.
+[00:00:49] Guten Abend.
+[00:01:02] Ok, pronto vamos a comenzar. Vamos a esperar que todos los compañeros se terminen de conectar y ya comenzamos.
+[00:03:19] Ok, entonces parece que ya están todos. Guten Abend. Vamos a comenzar.
+[00:03:25] Bien, encendemos todas nuestras cámaras por favor.
+[00:03:31] Antes de comenzar, ¿tienen todos acceso a la plataforma?
+[00:03:39] En la última vez algunos no tenían acceso, pero ahora sí ya tienen todos acceso a la plataforma.
+[00:03:46] Sí maestra, buenas noches. Escribí, yo tenía problemas, escribí al número que nos dejaron y
+[00:03:51] Y sí, resolvieron. Ok.
+[00:03:56] Igual yo ya tengo acceso.
+[00:04:01] Ajá. Igualmente.
+[00:04:03] Y me agregaron a la lista de asistencia porque anteriormente no salían los listados.
+[00:04:07] Pero me dijeron que yo también. Ok, muy bien.
+[00:04:11] Gracias. Ok, muy bien. Entonces vamos a comenzar.
+[00:04:16] Yo también había tenido problemas, pero
+[00:04:19] Pero, ya puedo entrar. Lo que pasa ahora es que cuando intento ingresar a donde dice aula virtual para poder ver si es a tareas o algo, me tira como un error o algo así.
+[00:04:34] Si quiere le puedo enviar una captura de cómo me sale.
+[00:04:40] Sí, envíela, no en el chat, envíela a mi WhatsApp.
+[00:04:47] Ok.
+[00:04:53] Ok, vamos a comenzar entonces.
+[00:05:21] Ok, comenzamos. Ok, vamos a ver. ¿Dónde lo envió? Ok, ya lo recibí.
+[00:05:49] No hay lecciones. Pero esto fue hoy.
+[00:05:57] Pues lo vengo intentando día a día y me sigue saliendo lo mismo.
+[00:06:03] Pero esta foto que me envió es de hoy.
+[00:06:07] Sí, es de hace poco, antes de ingresar a la clase.
+[00:06:14] ¿Eso es cuando hace clic en aula virtual? Sí.
+[00:06:25] Y ahí donde dice curso, ¿puede intentar hacer clic en esa flecha para abajo a ver qué opciones tiene?
+[00:06:37] Ahorita no. Ok.
+[00:06:43] Dice que no se encuentran datos para mostrar, y lo mismo me sale en el nivel.
+[00:06:54] En el nivel. Sí, entonces no sé, eso tiene que enviarlo otra vez al teléfono.
+[00:07:04] Ahorita lo estaba enviando al número para la plataforma.
+[00:07:12] Envíele la otra foto también, que usted dice que no hay nivel. Esa también, porque no sé qué problema puede ser.
+[00:07:19] Pero ellos sí saben, ellos lo saben de la plataforma. Ok, de nada. Guten Abend.
+[00:07:29] Ok, bueno, entonces comenzamos.
+[00:07:32] Encendemos las cámaras, por favor, y vamos a comenzar con la clase de hoy.
+[00:07:36] Entonces, aquí el tema es Zeit mit Freunden, tiempo con amigos.
+[00:07:46] Ok, entonces vamos a ver aquí, hay varias fotos.
+[00:07:55] Tenemos Freizeitaktivitäten. Vamos a hablar sobre Freizeitaktivitäten, que significa actividades de tiempo libre.
+[00:08:03] Freizeit es tiempo libre, Aktivitäten, actividades. Freizeitaktivität es el singular, Freizeitaktivitäten es el plural.
+[00:08:14] Entonces tenemos, por ejemplo, vamos primero a ver qué significa cada uno de estos y después los vamos a identificar en las fotos.
+[00:08:25] Ins Fitnessstudio gehen es ir al gimnasio. El gimnasio en alemán se llama Fitnessstudio.
+[00:08:35] Después Fußball spielen, este ya lo debemos conocer. ¿Alguien sabe? ¿Alguien puede decir?
+[00:08:40] ¿Qué quiere decir? Jugar fútbol.
+[00:08:45] Grillen es asar carne.
+[00:08:54] Spielen jugar juegos.
+[00:09:00] Aquí es un poco confuso porque es casi la misma palabra, pero cuando termina en EN es un verbo.
+[00:09:10] y está con letra mayúscula, es un sustantivo. Entonces, por ejemplo, die Spiele, los juegos,
+[00:09:22] en este caso, der Spiel es el singular, die Spiele es el plural. Aquí die Spiele, juegos,
+[00:09:32] plural, jugar, juegos. También como en español que es casi lo mismo las dos palabras.
+[00:09:40] Ok, skifahren, ä, skiar.
+[00:09:46] Kletan es escalar. Así como ustedes ven, por ejemplo, estas paredes que tienen estas como cosas que uno sostiene para escalarlas, o también un árbol se puede escalar, entonces eso significa kletan.
+[00:10:04] Después, feiern. Esta palabra aquí significa celebrar. Por ejemplo, celebrar un cumpleaños de alguien, celebrar una festividad, como por ejemplo el día de la madre o algún tipo que se celebra.
+[00:10:30] Fallen. Fallen aquí es el verbo falla es el sustantivo. Fahrradfahren. Fahrrad es bicicleta, fahren es manejar entonces manejar bicicleta en alemán no sé cómo en inglés por ejemplo que se dice riding a bicycle y también se puede decir riding a horse.
+[00:11:01] Pero en el alemán todo lo que es una máquina se maneja. Bicicleta, motocicleta, carro, taxi, todo eso se maneja.
+[00:11:13] Cuando es animales ya es otra palabra.
+[00:11:19] Vandern, es ir, es, como cuando voy, ¿cómo puedo decirlo en español?
+[00:11:33] Caminatas.
+[00:11:34] Sí, una caminata, exacto. Eso es en español.
+[00:11:40] Un film sehen, ver una película, ins café gehen, ir a un café, computer spielen, jugar en la computadora.
+[00:11:50] ¿Tenemos alguna pregunta con uno de estos?
+[00:11:55] ¿Fahren, cuál era bicicleta y cuál era manejar?
+[00:12:00] Faren es el verbo, este es el verbo y este es bicicleta, este es el sustantivo. Es bien fácil reconocerlo porque ustedes van a ver que el verbo siempre termina en EN o la mayoría de las veces, el 99% de las veces el verbo va a terminar en EN, así como lo ve aquí EN, aquí está EN.
+[00:12:31] N, verbos. Y el sustantivo va a tener una letra mayúscula. No va a terminar en N y va a tener una letra mayúscula.
+[00:12:43] Por ejemplo, Fahrrad es bicicleta, entonces es el sustantivo. Aquí Spiele, juegos, sustantivo.
+[00:12:58] Aquí falla, perdón. Film es sustantivo, ¿verdad?
+[00:13:02] ¿Cuál? ¿Cuál?
+[00:13:03] Film.
+[00:13:06] Film, sí. ¿Este de spiele?
+[00:13:09] No, film, de película.
+[00:13:12] Ah, film, sí. Film es un sustantivo.
+[00:13:17] Este es el artículo indefinido, el sustantivo y el verbo que tiene.
+[00:13:23] Entonces, les digo el 99% de los verbos porque también, por ejemplo, fallan. Aquí hay este que no termina en "-en", pero sí termina en "-n", ¿ok?
+[00:13:34] Y está, por ejemplo, angeln, que es ir a pescar, que termina en "-ln", pero eso es como el 1% de los verbos, no son muchos. Pero el 99% de los verbos sí terminan en "-en".
+[00:13:47] Entonces así, cuando usted ve dos palabras que puede ser que se puede confundir porque se ven igual,
+[00:13:55] usted tiene que recordar, busque siempre dónde está el EN y ese va a ser el... y el que no tiene
+[00:14:00] la letra mayúscula es el que es el verbo y el que está con mayúscula y no termina en EN es
+[00:14:06] Es el sustantivo.
+[00:14:09] ¿Tenemos alguna pregunta?
+[00:14:12] ¿No? Ok.
+[00:14:15] Entonces...
+[00:14:20] Ahora...
+[00:14:26] Vamos a ver...
+[00:14:29] Vamos a decir, ok, vamos a usar estos...
+[00:14:31] Estos nosotros le llamamos como chunks, como textos que solamente se les agrega como el final, entonces vamos a decir ich glaube, yo creo, ich glaube significa yo creo, bild, estas fotos se llaman bilder, uno se llama bild, dos o más bilder, y el número
+[00:15:01] Ist, y cuál de estos es, ok? O también podemos decir vielleicht, tal vez, vielleicht significa tal vez, ist bild a fünf, por ejemplo, entonces, yo creo que foto uno es, o tal vez es la foto uno y qué es, ok, entonces vamos a decir, yo voy a nombrar a cada uno de ustedes,
+[00:15:29] Y vamos a ver. Entonces, el Bild 1. Un momento para verlos a todos.
+[00:15:41] Ok. Ani Torres, Bild 1. Este aquí.
+[00:15:47] ¿Qué crees?
+[00:15:51] Ich glaube, will, ein, ist...
+[00:15:59] Yo honestamente no veo forma en esto, pero...
+[00:16:03] Ah, sí, ya lo vi. Es un objeto.
+[00:16:09] Es verme.
+[00:16:12] Sí, no es fácil de reconocer al comienzo, pero parece un... para...
+[00:16:19] Es como un balón. Ah, entonces es feier, feier. No, feier no, celebrar no, es un balón de fútbol, ¿no?
+[00:16:36] Ah, bueno, entonces. No sé si puede verla. Fussball, Fussball, otra vez.
+[00:16:44] Is Glaupe bild ein, ist Fussball spielen? Genau. Ok, el número dos, ese es el punto,
+[00:16:55] que todas estas están como bien cerca para adivinar qué, qué es. Entonces,
+[00:16:59] Entonces, el Bild 2, José Castañeda.
+[00:17:07] Uh, ich glaube Bild 2, um.
+[00:17:18] Lo voy a hacer más cerca para ver.
+[00:17:21] Ok, así tal vez lo vemos mejor.
+[00:17:30] Te spiele? No sé, como board games, juego de mesa, como spiele, no.
+[00:17:38] Te spiele, pero ¿por qué? No veo la forma en esto. ¿Qué ve usted aquí?
+[00:17:42] El dado, un dedo.
+[00:17:45] Ah, el dado. Yo pensaba que esta era como la cámara de un teléfono.
+[00:17:51] Sí, tiene razón, es un dado. Y aquí está el de... es el de Mensch ärge dich nicht, no?
+[00:17:58] Sí. Entonces, diga la oración.
+[00:18:04] Ich glaube, wir zwei Tisch spielen?
+[00:18:10] Ist. Diga qué actividad es. No es qué, pero qué actividad es.
+[00:18:21] Spiele, spielen.
+[00:18:55] Escalar.
+[00:18:56] Escalar?
+[00:18:57] Ah, sí, ya, ya, ya le... Tienes razón. Entonces, vamos a ver.
+[00:19:04] Miss, me ayuda con la palabra porque es que no puedo pronunciarla bien, no sé cómo es.
+[00:19:10] Ah, Kletan.
+[00:19:12] Kletan, ok. Entonces...
+[00:19:14] Ich glaube, ehm...
+[00:19:16] Play, kleptan. Bild zwei, sorry, bild drei ist?
+[00:19:23] Ok, bild drei ist kleptan, así se... Ajá, kleptan.
+[00:19:29] Gracias compañeros por ayudarme. Ok, vamos a ver...
+[00:19:39] Ángel, ángel will fia. Este sí está fácil.
+[00:19:44] Sí, eh, cómo es la palabra, disculpe.
+[00:19:53] Ok, ya sabe qué es, ¿no? Entonces ahora va a ver las palabras.
+[00:19:58] De aquí seleccione.
+[00:20:01] ¿Qué es lo que quieres ver?
+[00:20:02] Creo que quiero ver un filme.
+[00:20:06] Quieres ver un filme.
+[00:20:08] Ok, correcto.
+[00:20:12] Ok, Dilsun, ¿qué es lo siguiente?
+[00:20:15] El cinco.
+[00:20:17] Ok, Dilsun, ¿qué puede ser eso?
+[00:20:21] ¿Qué actividad está aquí?
+[00:20:31] Hmm...
+[00:20:35] Ich glaube, Bill,
+[00:20:38] fünf is feiern.
+[00:20:42] Wandern!
+[00:20:44] Ah, feiern!
+[00:20:46] Feiern.
+[00:20:47] No, creo que es más...
+[00:20:50] Eh...
+[00:20:52] Se ve como más...
+[00:20:54] como...
+[00:20:56] Son lentes de sol,
+[00:21:00] Está más... Ah, pero sí está como dentro, ¿no?
+[00:21:05] Puede, sí, puede ser. Ok, good.
+[00:21:09] Ok.
+[00:21:13] Alessandra Bildseggs.
+[00:21:15] ¿Dónde está el Bildseggs?
+[00:21:18] Creo que es... Sí.
+[00:21:20] En la derecha está.
+[00:21:22] Ich glaube, Bildsegg ist...
+[00:21:32] Espera, que no sé dónde lo anoté.
+[00:21:35] Ahorita se los muestro.
+[00:21:38] Mejor.
+[00:21:44] Ok.
+[00:21:45] Ich glaube, Bild 6 ist fahrradfahren.
+[00:21:49] Good.
+[00:21:51] Ok.
+[00:21:55] Entonces, ahora...
+[00:21:57] Kristel, Bild 7.
+[00:22:01] Okay. Este. ¿Qué piensa que es este?
+[00:22:09] Is Robert Beer 7? Is... Está como bebiendo, creo va.
+[00:22:24] Se ve como en algo de... como una taza, ¿no?
+[00:22:30] Creo que sería grillen, quizás. No, porque es asar carne.
+[00:22:41] Grillen es asar carne.
+[00:22:43] Ins café gehen.
+[00:22:45] Ins café gehen, bebé, sehr gut.
+[00:22:50] Ok, Francia, Bild 8.
+[00:22:56] Ich glaube, Bill 8 ist Computer spielen.
+[00:23:03] Ah, sí, estos son los Kopfhörer, ¿no? Los para escuchar.
+[00:23:11] Cierto, cierto. Ok, super.
+[00:23:16] Nayeli, Bill 9.
+[00:23:20] Ich glaube, Bill, ist, Wander.
+[00:23:36] Wander era caminata, ¿verdad?
+[00:23:39] Sí. ¿Pero qué ve usted aquí?
+[00:23:43] Yo veo zapatos.
+[00:23:45] Ah, es como un tenis, ¿no?
+[00:23:47] Como para el feminismo.
+[00:23:48] Sí, cierto, cierto, cierto, se ve como un tenis. Ok, Jensi, Bild, Zehn.
+[00:24:05] Es Klaube, Bild, Neu, no, Zehn, es, ahorita lo muestro.
+[00:24:20] En fin, se estudió bien.
+[00:24:22] En fin, se estudió bien.
+[00:24:26] José Joaquín.
+[00:24:29] Bild elf.
+[00:24:31] Bild elf.
+[00:24:32] Ese sí es fácil.
+[00:24:34] Ese sí es fácil.
+[00:24:36] Ich glaube, Bild...
+[00:24:40] Ich glaube, Bild...
+[00:24:40] ¿Cómo se decía asado?
+[00:24:43] Grillen.
+[00:24:44] Ich glaube, Bild grillen ist...
+[00:24:47] Ich glaube, Bild grillen ist...
+[00:24:48] Creo que el 11 es gritar.
+[00:24:53] Creo que el 11 es gritar.
+[00:24:56] Bien.
+[00:25:00] Amy, el siguiente.
+[00:25:06] El 12.
+[00:25:15] Ich glaube, wer soll, es, skifahren.
+[00:25:24] Skifahren. Ok. Muy bien. Ok.
+[00:25:31] Ok, entonces, vamos a ver, ahora, vamos a continuar con este otro, ahora, cuáles son, cuáles de esas, vamos a hacer, vamos a traducir estas palabras, ok, entonces vamos a decir, por ejemplo, café, o vamos a usar todo, no solamente café, todo,
+[00:26:01] las tres palabras. Ins Café gehen heißt auf Spanisch y entonces este
+[00:26:10] auch no porque es también este es cuando las palabras son similares entonces esto
+[00:26:15] lo vamos a eliminar y entonces sólo vamos a decir la palabra en alemán aquí
+[00:26:22] heißt auf Spanisch y como se llama en español ok entonces Santiago
+[00:26:29] ¿Qué hago? ¿Ins fitness studio gehen?
+[00:26:36] Okay, so, ins fitness studio gehen heißt auf Spanisch...
+[00:26:43] Estoy en el gimnasio.
+[00:26:45] Ir al gimnasio.
+[00:26:48] Ah, ir al gimnasio. Entschuldigung.
+[00:26:51] Kein Problem. Okay.
+[00:26:56] Ok, vamos a ver. Anais, eh, anais, eh, fahrradfahren.
+[00:27:11] Heiz auf Spanisch, o primero tenía que decir la palabra, verdad?
+[00:27:17] Sí, sí, primero en alemán.
+[00:27:18] Fahrradfahren heißt auf Spanisch Conducir una bicicleta.
+[00:27:25] Aha, muy bien.
+[00:27:28] Ehm, Isaac?
+[00:27:32] Einen Film sehen?
+[00:27:53] ¿Cómo se llama en español?
+[00:27:59] Equipo de estudio de audio.
+[00:28:05] Está haciendo el escucho. Einen Film, ¿saben qué significa en español?
+[00:28:12] Ver una película.
+[00:28:14] Ah, ver una película. Entonces, Isaac, dígalo completo.
+[00:28:22] Ver una película.
+[00:28:23] Sí, pero einen Film sehen heißt auf Spanisch? Einen Film sehen heißt auf Spanisch wäre eine Pelicula.
+[00:28:35] Aha, gut. Douglas, Ski fahren? Ski fahren heißt auf Spanisch skier.
+[00:28:51] Muy bien. Sebastián, ¿Fallan?
+[00:28:59] Está, ¿Fallan?
+[00:29:02] Fallan, Hypes auf Spanisch, celebrar.
+[00:29:05] Muy bien. Kenzi, ¿Klettern?
+[00:29:19] Letan, High House, Spanish, Escalar, Ajá, muy bien. Annette.
+[00:29:33] Wandan. Wandan Hayes House, Spanish, hacer senderismo.
+[00:29:43] Ok.
+[00:29:51] Kenzie, Kenzie, ¿me escucha?
+[00:30:04] Ok, creo que no nos escucha. Momento.
+[00:30:31] Muy bien, tenemos alguna pregunta.
+[00:30:39] No, aquí continuamos entonces.
+[00:30:54] Ok.
+[00:31:02] Ok, entonces, aquí lo que vamos a hacer es, ok, para cada una, van a seleccionar una foto, ok, entonces básicamente ya lo voy a mostrar, solo aquí voy a, van a seleccionar una foto, por ejemplo,
+[00:31:24] Seleccionen Filmsien. Esa es la foto que en este caso se seleccionó.
+[00:31:30] Van a escribir palabras que tienen relación con eso. Por ejemplo, con ver una película a su hause, en casa.
+[00:31:41] Allein, solo, das Kino, el cine, Freund, de amigos, que tienen relación con esa actividad.
+[00:31:52] Entonces, seleccionen una foto.
+[00:31:56] Voy a colocar, creo que sería más importante ver esto en lugar de las
+[00:32:02] fotos. Esto, seleccionen uno y escriban por lo menos tres palabras que tienen
+[00:32:11] relación a alguna de estas actividades en alemán.
+[00:32:16] Ok, entonces les voy a dar unos minutos para escribir tres palabras que tienen
+[00:32:23] relación con esa actividad. ¿Entienden lo que van a hacer?
+[00:32:28] ¿Sí? Ok. Así que pueden ser como los ingredientes o cosas que lleva el
+[00:32:37] juego. Puede ser, sí, puede ser así como por
+[00:32:42] Por ejemplo, el de la película, en casa, por ejemplo, dónde ve películas, con quién ve películas, ese tipo de cosas, ¿no?
+[00:33:23] ¿Ya terminamos todos? Vamos a hacer algo. Si ya terminaron, levanten la mano en Zoom y cuando
+[00:33:33] Vamos a comenzar a decirlas.
+[00:33:37] Solo son tres palabras, ¿verdad?
+[00:33:40] Sí. No incluye la palabra que ya está aquí.
+[00:33:44] La palabra, el vocabulario, más tres otras.
+[00:33:51] ¿Qué esperamos entonces por los compañeros?
+[00:35:17] Ok, entonces vamos a esperar.
+[00:35:22] Ya casi terminan todos.
+[00:35:51] Ok, creo que todos ya terminaron, ya veo, no, faltan como cuatro manos.
+[00:36:00] Nervin, con respecto a cómo se pronuncia la portería, ¿es Thor o Toa?
+[00:36:09] Toa.
+[00:36:10] Toa.
+[00:36:11] Sí, cuando está en el final la R es más como una A.
+[00:36:23] Ok.
+[00:37:44] Vocabulario de listado.
+[00:37:54] Ok, veo que la mayoría ya terminaron, entonces vamos a comenzar. Comience Sebastián, ¿qué escribió usted?
+[00:38:08] ¿Qué escribiste?
+[00:38:10] Escribí fitness studio, puse fronding de amigo,
+[00:38:15] fagas de bicicleta y hantel de mancuerna.
+[00:38:19] Ajá, ajá, ins fitness studio gehen, ¿no? Muy bien.
+[00:38:24] Sí.
+[00:38:26] Ok. ¿Y Dilson qué escribió usted?
+[00:38:31] Vandar.
+[00:38:32] Vandar, ok.
+[00:38:33] Nativ, lustig, macht mein Müge.
+[00:38:37] Ok, muy bien. Ángel?
+[00:38:43] Computerspielen, Zuhause, Zeit mit Freuden, und Allein.
+[00:38:50] Zuhause, muy bien. Santiago?
+[00:38:54] Thiago?
+[00:38:58] Yo puse Computerspielen, Suhause, Mitfreunde und Snacks.
+[00:39:07] Muy bien.
+[00:39:13] José?
+[00:39:16] Perdón.
+[00:39:19] Grillen, Fleisch, Mesa, Kohle, Sto.
+[00:39:28] Kohle, o sea, Kohle.
+[00:39:30] Kohle, ya. Solo Kohle le decimos.
+[00:39:33] Ah, ok.
+[00:39:35] Sí, muy bien. Voy a bajar la mano para no confundir con las que yo pregunté. Ok, Francia.
+[00:39:45] Yo coloqué insfitnessstudiogen, hantuch, flashe mit wasa, un sportkleidung.
+[00:39:58] Sportkleidung, muy bien. Yo voy a bajar su mano, perfecto. José Joaquín.
+[00:40:05] Solo para combinar. Mittagessen es almuerzo, ¿verdad? Mittagessen es almuerzo, sí.
+[00:40:10] Yo puse Grillen, die Familie, mit Frühen, Mittagessen.
+[00:40:27] Yo también puse grillen, grillen, grillen, getränke, fleisch und gewurz.
+[00:40:39] Getränke, fleisch und gewurz, muy bien.
+[00:40:44] Kristel?
+[00:40:48] Yo escogí Wander, y puse Sony, Music, Routime, y Ruig es tranquilidad, ¿verdad?
+[00:41:02] Ruig es tranquilidad, Ruen es como estar tranquilo. Pero sí, combina Ruen.
+[00:41:12] Ok, Alessandra? Yo tengo ins Café again. Las partes son rock, Freunden, Lernen y Morgens.
+[00:41:24] Muy bien. Nayeli? Yo escogí Computer Spielen, Videospiel, Maus y Gewinnen.
+[00:41:39] Ajá, ok, muy bien. Amy Castro?
+[00:41:45] Yo elegí Skifahren, Schnee, Berger, Wintersport.
+[00:41:51] Muy bien.
+[00:41:54] Ok.
+[00:42:00] Douglas?
+[00:42:01] ¿Douglas?
+[00:42:03] Eh, futbolspielen, Freunde, Wochenende, Arbeitskollegen.
+[00:42:10] Muy bien.
+[00:42:14] ¿Ani Torres?
+[00:42:16] Eh, yo elegí en FISNESS, Estudio de Hens, eh, Freundin, Freundin, Gesundheit,
+[00:42:24] y no sé si pesa se pronuncia Gewichte.
+[00:42:29] O no sé si significa eso o hace alusión a otra cosa.
+[00:42:35] Ah, qué bien.
+[00:42:38] Muy bien. Hazel.
+[00:42:45] Bien, yo elegí Spiele Spielen y lo asocié con family, fraude y no sé cómo se dice
+[00:42:58] Spaß, Spaß, diversión, Spaß, Spaß, ok, gracias Miss.
+[00:43:06] Muy bien, de nada. Ok, Anais.
+[00:43:13] Yo escogí en Fitness Studio GEN, tengo der Trainer, el entrenador, Blasio Bazar, bote con agua y Maschinen, máquina.
+[00:43:25] Maschinen, ja, gut.
+[00:43:28] Muy bien.
+[00:43:31] Genzy?
+[00:43:36] Fußballspiele.
+[00:43:38] Brandon.
+[00:43:42] Fußballschule.
+[00:43:45] Tastoa.
+[00:43:48] Tastoa, muy bien.
+[00:43:51] Hazel?
+[00:43:56] Ok, entonces tenemos alguna duda con esto? No. Ok, vamos a escuchar un audio y vamos a decir
+[00:44:14] ¿De cuáles 4 Freizeitaktiviten están hablando?
+[00:44:20] Voy a compartir el audio un momento
+[00:44:56] [audio del libro] Der Winter ist da. Der Spaß im Schnee geht los.
+[00:45:16] [audio del libro] Die Skiwelt Hochberg startet am 25. November. Es gibt gratis Ski und Snowboards zum Testen.
+[00:45:23] [audio del libro] DJ Mudasi ist auch dabei.
+[00:45:26] Ok, ¿qué actividad es?
+[00:45:39] Puedes ponerlo otra vez, por favor.
+[00:45:44] [audio del libro] Der Winter ist da. Der Spaß im Schnee geht los.
+[00:45:53] [audio del libro] Die Skiwelt Hochberg startet am 25. November. Es gibt gratis Ski und Snowboards zum Testen.
+[00:46:00] [audio del libro] DJ Mudase ist auch dabei.
+[00:46:08] Con quinto, spielen, gira, el esquí, chifar, muy bien. Ahora el otro.
+[00:46:19] [audio del libro] 2. Wer ist dran? Du. Ich brauche eine 4. 1. Nur eine 1, keine 4. Ich habe nie Glück.
+[00:46:36] [audio del libro] Fünf. Eins, zwei, drei, vier, fünf. Und tschüss.
+[00:46:48] [audio del libro] Ach, immer ich. Das ist so gemein. Kurz vor dem Ziel muss ich raus.
+[00:46:52] Ok, ¿qué es?
+[00:46:54] Jugar, jugar, jugar.
+[00:46:56] Jugar, jugar, sí. Ahora el otro.
+[00:47:00] [audio del libro] 3. Pause machen, Freunde treffen, einen Kaffee trinken. Das Café Anna in der Keplerstraße ist der richtige Ort für Sie. Wir backen unsere Kuchen selbst. Im Café Anna bekommen Sie feine Sachen in bester Qualität.
+[00:47:19] [audio del libro] Was machst du heute Abend? Hast du schon was vor?
+[00:47:36] [audio del libro] Nein, nichts Besonderes.
+[00:47:38] [audio del libro] Ich möchte heute einen Film sehen. Hast du auch Lust? Kommst du zu mir?
+[00:47:44] [audio del libro] Oh ja, das ist eine gute Idee. Wann?
+[00:47:47] [audio del libro] In zwei Stunden.
+[00:47:49] [audio del libro] Um sieben?
+[00:47:50] [audio del libro] Ja, gut. Was möchtest du denn sehen? Und kann ich etwas mitbringen?
+[00:47:56] Ok, ¿cuál es?
+[00:47:57] Ver un filme.
+[00:47:59] Ver un filme. Muy bien.
+[00:48:13] Muy bien, ahora nos vamos a preguntar
+[00:48:25] Entonces, vamos a preguntarnos cuál actividad nos gusta.
+[00:48:31] Entonces, por ejemplo, Hörst du gern Musik?
+[00:48:35] Que vamos aquí para explicarles cómo hacer cuando están varias palabras.
+[00:48:41] Entonces, vamos a preguntar si nos gusta o si a la otra persona le gusta hacer estas actividades.
+[00:48:50] ¿Cómo hacemos para hacer esto? Las que sólo tienen una palabra es fácil porque
+[00:48:56] por ejemplo si es sólo una palabra van der ast, du gern, ¿ok?
+[00:49:03] Ahorita lo escribo.
+[00:49:07] Estas puede ser un poco confuso porque no terminan en en pero es la misma regla
+[00:49:15] Se le quita el... ahorita les explico. Podemos usar bandan.
+[00:49:22] Se le quita entonces en ese caso solamente la N porque no hay E, entonces solo se le quita la N y a esto se le agrega el ST porque vamos a hacer con du, okay?
+[00:49:35] Wanders du gern.
+[00:49:40] Te gusta ir a hacer caminatas, okay?
+[00:49:44] Igual con esto, Fallast du gern.
+[00:50:02] Du gehen, igual, solo se le quita la N y se le
+[00:50:08] sustituye por ST en el caso de du, no? Lergen, ¿ya? ¿Cómo sería con las palabras
+[00:50:17] largas, así como inskafe gehen? Ajá, sí, ya las voy a explicar, solo voy a comenzar
+[00:50:23] con las fáciles primero y después nos vamos a éstas, ok. Entonces, wandes du
+[00:50:31] ¿Feierst du gern? Entonces, ja, ich, en esta sí con ich es un poco diferente, porque es,
+[00:50:43] aquí voy a escribir cómo tengo feiern, en el caso de ja, ich feier,
+[00:50:55] Feier, ich feier, ich feier, gern, oh no, nein, ich feier nicht gern, nicht gern.
+[00:51:24] Ok, entonces este es que sí y este es que no. Con no hay que agregar NICHT. No me gusta.
+[00:51:31] Ok, está aquí con f pequeño. Ok, igual con WANDERN. Wanderst du gern? Ja, ich wandere gern.
+[00:51:42] Oh nein, ich wandere nicht gern. Ok, básicamente como les digo la conjugación solo se le quita la
+[00:51:51] agrega el final que sea no el el st así normal ahora qué pasa con las palabras
+[00:51:57] que tienen varias palabras muy fácil identificamos cuál es vamos a usar una
+[00:52:05] larga por ejemplo esta que es la más larga ins fitness studio game ok
+[00:52:10] entonces para esta vamos a identificar cuál de todas estas
+[00:52:18] Y en este caso, de esto, ¿cuál es el verbo de estas cuatro palabras?
+[00:52:26] Gen.
+[00:52:27] Gen, sí, es la que termina en N. Entonces, gen.
+[00:52:33] Y esa es la que va a ir primero. Entonces, lo voy a escribir aquí.
+[00:52:42] Gehst du gern?
+[00:52:50] Entonces aquí, Gehst du gern? Igual como esta, wanderst du gern? Fallerst du gern?
+[00:52:56] Y después aquí, después de esto se le agrega ¿dónde? Ins Fitnessstudio.
+[00:53:08] ins Fitnessstudio
+[00:53:12] ok
+[00:53:16] entonces por ejemplo
+[00:53:20] einen Film sehen igual. Cuál es el verbo? Sehen, no?
+[00:53:27] Siehst du gern? Y después qué? Einen Film. ¿Entienden?
+[00:53:36] No los estoy viendo, entonces no sé si están entendiendo. Ok, entonces así es. Se
+[00:53:42] toma el verbo, se coloca el verbo conjugado, porque vamos a hacer preguntas
+[00:53:47] con du, conjugado con du, entonces el verbo Gehst du gern? Y después
+[00:53:53] Y después el resto, ins Fitnessstudio, einen Film sehen, ins Café, entonces el resto solo se escribe así como está.
+[00:54:04] Y la respuesta entonces, del caso de este ins Fitnessstudio, ja, ich gehe,
+[00:54:38] ¿Entienden? Así como la misma, básicamente lo mismo que
+[00:54:45] Ok. Entonces, ahora vamos a hacernos preguntas. Quiero ver un momento, voy a mover todo esto para verlos a todos. Ok, entonces, José Castañeda, usted lo veo primero. Vamos a comenzar con usted. Usted le va a preguntar a Ángel el que usted quiera.
+[00:55:14] Ok, ¿Fährst du gern Fahrrad?
+[00:55:22] Mm-hmm, ¿Fährst du gern Fahrrad?
+[00:55:26] Ja, ich fahra...
+[00:55:33] No, perdón. Ich fahre...
+[00:55:38] ¿Gern?
+[00:55:40] Gern fahre.
+[00:55:41] Muy bien. Ahora, Ángel, usted le va a preguntar a Alessandra.
+[00:56:12] Sería...
+[00:56:13] Ich sehe...
+[00:56:16] Sehen, gehen...
+[00:56:19] Einen Film.
+[00:56:21] Einen Film.
+[00:56:22] Muy bien.
+[00:56:25] Sí, sí, estaba bien.
+[00:56:27] Estaba bien.
+[00:56:28] Alessandra, pregúntele a Santiago.
+[00:56:31] Ok, Santiago.
+[00:56:33] Spielst du gern Fußball?
+[00:56:38] Ja, ich spiele gern Fußball. Muy bien. Santiago, pregúntele a Amy.
+[00:56:48] A quién, perdón? A Amy Castro.
+[00:56:52] Ok, ok, ok. So, Amy, ¿computerspielen tú gern?
+[00:57:01] En ese caso, de computer spielen, ¿cuál es el verbo?
+[00:57:09] Spielen.
+[00:57:11] Spielen, que se conjuga con du. ¿Cómo sería Spielen conjugado con du?
+[00:57:18] Spielst du gern?
+[00:57:27] Ami, ¿te gusta jugar a la computadora?
+[00:57:30] Sí, sí, está bien, ¿te gusta jugar a la computadora? Ah, sí, perfecto.
+[00:57:35] Sí, me gusta jugar a la computadora.
+[00:57:39] Me gusta jugar a la computadora, muy bien. Ami, pregúntale a Douglas.
+[00:58:06] Douglas, entonces usted pregúntele a Anaís.
+[00:58:15] Anaís, ¿espielst du gerne Spiele?
+[00:58:23] Ja, ich spiele gern.
+[00:58:30] Ja, i spiele. Geran? Geran spiele. Muy bien. Spiele gern.
+[00:58:38] I spiele gern, spiele. Muy bien.
+[00:58:44] Pregúntele a Naís, pregúntele a Jensi.
+[00:58:48] Jensi. Gens, du gern ins café?
+[00:58:57] Nein, ich gehe ins Café.
+[00:59:08] Ich gehe, el verbo ich gehe.
+[00:59:11] Ich gehe.
+[00:59:11] Nicht gern.
+[00:59:14] Ich gehe nicht gern ins Café.
+[00:59:20] Muy bien.
+[00:59:22] Bien. Pregúntele, Jensi, a Isaac. Isaac, Wander du kennt? Wanderst du kennt?
+[00:59:40] No, no me gusta viajar.
+[00:59:48] Muy bien, ahora Isaac pregúntele a Dillson.
+[00:59:56] Dillson, acá después de esto, grillest.
+[01:00:02] Grillst. Ese sí es normal porque termina en en, grillst.
+[01:00:13] Muy bien, Dilsun, pregúntele a Francia.
+[01:00:21] Francia.
+[01:00:24] Spiel du Fußball?
+[01:00:26] Spielst du gern Fußball?
+[01:00:29] Spiel du gern Fußball?
+[01:00:32] Ja, ich spiele gern Fußball.
+[01:00:35] Muy bien. Francia, pregúntele a José Joaquín. José, grills du gea. Ja. Ich wille. Ich grille. Ich grille.
+[01:00:55] Grille, Grille, José, creo que se congeló, ok, o soy yo, me escuchan estudiantes, ya,
+[01:01:15] Sí, ok, ya. Ahora ya los veo moverse. Ok. José Joaquín, pregúntele a Hazel.
+[01:01:25] Hazel.
+[01:01:28] Gehrst du, gehr...
+[01:01:36] ¿Cuál es la palabra?
+[01:01:39] Inskafe.
+[01:01:40] Ah, Gehrst du.
+[01:01:47] Gehst du gern ins Café?
+[01:01:59] Ja, ins Café gern.
+[01:02:10] Ok, muy bien. Hazel, pregúntele usted entonces a, un momento, pregúntele a Christel.
+[01:02:25] Christel, ¿me escuchas?
+[01:02:27] Sí.
+[01:02:29] Ok, aquí voy.
+[01:02:30] Gens, du gehen ins Kaffee?
+[01:02:34] Ja, is, is, gehen ins Kaffee.
+[01:02:41] Gehen ins Kaffee.
+[01:02:43] Kaffee, ja.
+[01:02:46] Muy bien, Kristel, pregúntele a Nayeli.
+[01:02:50] Nayeli.
+[01:02:56] Ehm, gril, gril, grist, gristugan.
+[01:03:02] ¿Cuál?
+[01:03:03] La del ría.
+[01:03:04] Ah, grilstugania, ajá.
+[01:03:07] Gril.
+[01:03:09] Ja, ich, eh, grill, gern.
+[01:03:14] Grille.
+[01:03:15] Grille gern.
+[01:03:16] Muy bien. Pregúntele, Nayeli, a Sebastián.
+[01:03:26] Sebastián expulsó el computador.
+[01:03:34] Sí, expulsó el computador.
+[01:03:39] Pregúntele, Sebastián, a Ani Torres.
+[01:03:44] I mean, wonders do GERN.
+[01:03:52] Ja, ja, isch.
+[01:03:57] Wanderer.
+[01:03:59] Wanderer.
+[01:04:03] GERN.
+[01:04:07] GERN.
+[01:04:08] Muy bien. Ani, pregúntele a Kenzie. Ah, ya se desconectó. Ok, pregúnteme a mí.
+[01:04:17] Eh, um, ¿espieres, tú, gern, fútbol?
+[01:04:32] No, no quiero jugar al fútbol.
+[01:04:37] Y la pregunta también nos faltó para José Castañeda.
+[01:04:46] ¿Quieres ver un filme?
+[01:04:52] Ja, ich gern sehen Films.
+[01:05:00] Filme, ok, muy bien.
+[01:05:04] Tenemos preguntas? Nein? Ok, muy bien, entonces continuamos.
+[01:05:34] Ok, entonces
+[01:05:41] vamos a continuar aquí. Eine Überraschung für Sofia. Überraschung es sorpresa.
+[01:05:48] Una sorpresa para Sofia. Sofias Geburtstag. El cumpleaños de Sofia.
+[01:05:55] La filosofía. Vamos a ver qué están planeando Mark, un Anne, ¿ok? Entonces, José Castañeda, lea esta, un momento, vamos a comenzar, Alessandra, lea esta, usted va a leer ahorita con lo de Anne, lea aquí.
+[01:06:21] Hi, Mark. Alles klar? José Castañeda, lea la respuesta.
+[01:06:29] Ja, Anne. Bei dir auch. Ok.
+[01:06:43] Sofía tiene la semana pasada, el domingo, el cumpleaños. Se vuelve treinta.
+[01:06:56] ¿Cuándo?
+[01:07:01] Sechzehn...
+[01:07:04] Poinc? Punto? ¿Cómo sería?
+[01:07:06] No decimos punto porque esa es una fecha, entonces am sechzehnten siebten, recuerden como el dieciséis...
+[01:07:14] No sé cómo se dice dieciséis, el número ordinal y el séptimo.
+[01:07:23] Sechzehnten siebten, como en números ordinales.
+[01:07:28] Sechzehnten, siebten.
+[01:07:34] Das ist Donnerstag.
+[01:07:39] Und was möchtest du ihr schenken?
+[01:07:46] Einen Tag mit ihren Freunden.
+[01:08:00] Seguimos.
+[01:08:01] Ok, un momento. Hasta aquí, ¿qué están hablando ellos?
+[01:08:07] Que Sofía tiene un cumpleaños en la semana y que será el 16 de julio, que cae el domingo,
+[01:08:30] No. Jueves. Ah, jueves. Donner's. Ah, sonntag de Donner's. Ok, muy bien. Entonces, vamos a, vamos a ver. Vamos a esta parte y después vamos a escoger otras dos personas para leer esto. Entonces, hi, Mark, alles klar? Hola, Mark, todo bien? Ja, Anne, bei dir auch? Si, Anne, también contigo?
+[01:08:57] Ya, Sofía hat nächste Woche Geburtstag. Sí, Sofía tiene la otra semana cumpleaños.
+[01:09:02] Sie wird 30. Ella va a tener 30 años.
+[01:09:07] Echt? Wann denn? En serio? Cuando?
+[01:09:12] Am 6.7. el 16. Julio. Das ist ein Donnerstag. Eso es un Jueves.
+[01:09:20] ¿Y qué quieres regalarle? ¿Un día con sus amigos? ¿Puedes ayudar?
+[01:09:33] Ok, entonces ahora necesito dos personas. ¿Quién quiere leer?
+[01:09:43] Ok, Sebastián. ¿Quién dijo? ¿Quién dijo yo? Jensi, ok. Jensi usted va a leer lo blanco y Sebastián usted va a leer el gris porque usted es Mark y Jensi es Anne.
+[01:10:02] Sí, claro, buena idea. ¿Cuándo queremos celebrar? ¿El sábado?
+[01:10:11] El 16 de noviembre.
+[01:10:14] ¿El 19 de noviembre?
+[01:10:17] No, eso no funciona. Sofía visita a sus padres.
+[01:10:22] Y el viernes trabaja, entonces celebramos el sábado.
+[01:10:33] Ok, el sábado.
+[01:10:35] Entonces, ocho, veinte y siete.
+[01:10:39] ¿Y qué hacemos?
+[01:10:46] ¿Y qué hacemos?
+[01:11:09] ¿Cuándo queremos celebrar? ¿El domingo? ¿El 19 de julio? ¿No?
+[01:11:18] No, no se puede, eso no funciona. Sofía va a visitar a sus padres y el viernes va a trabajar.
+[01:11:27] Entonces vamos a celebrar el sábado. Ok, el sábado, entonces el 18 de julio.
+[01:11:36] ¿Y qué vamos a hacer? Un faratour y un picnic. Un tour en bicicleta y un picnic.
+[01:11:43] Klinkut, suena bien. Wen wollen wir einladen? ¿A quién queremos invitar?
+[01:11:52] Ok, entonces aquí vamos a ver lo que les decía de los números
+[01:11:59] ordinales en las fechas. Esto lo aprendimos en el pasado, pero aquí otra
+[01:12:05] vez lo vamos a ver. Entonces, cuando decimos números ordinales, recuerden que
+[01:12:10] Los cardinales son los que se cuentan, uno, dos, tres, cuatro, y los ordinales son primero, segundo, tercero, cuarto, y así, ¿ok?
+[01:12:19] Entonces, los ordinales, las fechas las decimos en números ordinales.
+[01:12:27] Aquí están, por ejemplo, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30.
+[01:12:37] Isaacson. Entonces básicamente se toma el número, como por ejemplo el FIA, y se agrega TEN.
+[01:12:47] Se agrega el FIA, el 4,
+[01:12:54] 4 y se agrega TEN. 5, 5, se agrega TEN. 6, se agrega TEN. Los que cambian un
+[01:13:03] Un poco, no se dice siebenten, se dice siebten, el sieben se le quita el en para decir diecisiete, setenta y el séptimo, ¿ok?
+[01:13:16] Achten, porque aquí acht termina en una t y no se coloca doble t, entonces se le quita la t.
+[01:13:23] Neunten, normal, nueve, se le agrega ten, pero después del veinte, aquí se puede ver que se va agregando una s.
+[01:13:33] STN después del 20, 20, 21, 22 y así hasta los todos los números que siguen después es STN ya
+[01:13:44] no es solamente TEN ok entonces cuando uno dice yo tengo entonces una fecha los dos el día y el
+[01:13:54] Los dos se dicen el número ordinal. Por ejemplo, ich habe am 15. Elften Geburtstag.
+[01:14:02] Mi cumpleaños es el 15 de noviembre. Y recuerden que en alemania o en alemán
+[01:14:08] primero va el día, es igual como en español. Primero el día, después el mes.
+[01:14:14] Y aquí tienen puntos porque eso significa el número ordinal. En español
+[01:14:21] en inglés creo que sería serían así no que se hace el símbolo para representar que este es un
+[01:14:29] número ordinal pero en alemán se le coloca un punto solamente que cuando tiene un punto esto
+[01:14:37] significa ordinal ok así como decimos por ejemplo primer grado que en inglés o en español sería así
+[01:14:46] First grade o primer grado en alemán es así y la palabra clase ok entonces es un punto
+[01:14:57] entonces significa y habe am fünfzehnten november o am fünfzehnten elften geburtstag
+[01:15:07] Podemos decir o el fünfzehnte novemba, el quince y el mes, o el quince y el once, los dos está
+[01:15:18] bien. ¿Tenemos alguna pregunta con esto? No? Entonces yo lo leí, no sé si estaría bien,
+[01:15:32] Neunzehnzehn, ajá, y después creo que era el siebte, ¿no? El siete.
+[01:15:36] Sí, el siete.
+[01:15:38] Ajá, sí, así es.
+[01:15:41] Veinticuarto, sería vierundzwanzigsten, ahí sí sería...
+[01:15:47] Veinticuatro, sí, vierundzwanzigsten. Veinticuatro, ¿no? O cuatro, me dice usted.
+[01:15:53] Veinticuatro, ajá.
+[01:15:54] Sí, vier und zwanzigsten. Y así sigue. Usted solo el número y le agrega STN después del veinte.
+[01:16:03] Por ejemplo, podemos decir neuneneunzigsten en el noventa y nueve. Neuneneunzigsten. Y así, ¿no?
+[01:16:12] Ok.
+[01:16:12] El noventa y nueve no sería para una fecha, pero sí, así es.
+[01:16:16] Ok. Danke.
+[01:16:18] como por ejemplo el lugar alguien llegó en lugar 99 no no no en 16 plats por ejemplo
+[01:16:26] recuerde que siempre el 1 el 2 y el 3 generalmente son las excepciones aquí el
+[01:16:31] 2 si se dice igual zweiten el primero no es einste es erzten y el tercero dritten
+[01:16:38] no es dreiten dritten ok entonces vamos a decir nuestras fechas de cumpleaños
+[01:16:45] Vamos a decir ich habe am, se lo voy a hacer aquí una línea para que ustedes, así, ich habe am, recuerden que para fechas es am, un momento, salió feo esa línea, ok, ich habe am, y después los números, aquí obviamente el cuándo sería el cumpleaños de ustedes, y después gebotstag, yo tengo el y la fecha,
+[01:17:15] Cumpleaños. Ok. Comience José Castañeda. Recuerden primero día, después mes. Ok, ahora sí comience.
+[01:17:24] Ok. Ich habe am 25.03. Geburtstag.
+[01:17:36] Muy bien. Ángel?
+[01:17:46] ¿Me escucha Ángel? Está en mute, no lo escuchamos, está con el micrófono apagado.
+[01:17:53] Sí, disculpe.
+[01:17:54] Eh, ich habe am zehnten, zehnten, sechsten Geburtstag.
+[01:18:03] Muy bien. ¿Alessandra?
+[01:18:06] Ich habe am zwanzigsten, achten Geburtstag.
+[01:18:13] Muy bien. Amy?
+[01:18:17] Ich habe am 29ten, 14ten Geburtstag.
+[01:18:25] Muy bien. Douglas?
+[01:18:30] Habe am akumsvansiksten ersten geburtsdag.
+[01:18:41] Muy bien. Anais?
+[01:18:45] Ik habe am nointen funften geburtsdag.
+[01:18:50] Muy bien. Isaac?
+[01:19:00] Sexten, sechsten, und, zehnten.
+[01:19:07] Sexten, zehnten?
+[01:19:10] Geburtstag.
+[01:19:13] Geburtstag.
+[01:19:14] Muy bien.
+[01:19:15] ¿Dilson?
+[01:19:18] Ich habe am vierzehnten, dritten Geburtstag.
+[01:19:23] Muy bien.
+[01:19:25] ¿Francia?
+[01:19:28] Casualmente es el del ejercicio.
+[01:19:31] Ich habe am fünfzehnten elften geburtstag.
+[01:19:37] Fünfzehnten elften, muy bien. José Joaquín?
+[01:19:43] Ich habe am zehnzehnten neunten geburtstag.
+[01:19:49] Zehnten neunten, ok. Christel?
+[01:19:55] Ich habe am 16.15 Geburtstag.
+[01:20:07] Ajá. Nayeli?
+[01:20:10] Ich habe am 16.15 Geburtstag.
+[01:20:18] Muy bien. Ani Torres?
+[01:20:21] A ver si entendí. Ich habe an zwanzigsten vierten, veinticuatro, veinticuatro es así, zwanzigsten?
+[01:20:40] No, sería vierundzwanzigsten.
+[01:20:42] Ah, ok. Ich habe am vierundzwanzigsten zweiten Geburtstag. Muy bien.
+[01:20:57] Hazel?
+[01:21:02] Ich habe am vierten, achten Geburtstag.
+[01:21:09] Geburtstag. Geburtstag, muy bien.
+[01:21:15] Ok, Santiago.
+[01:21:20] Ich habe am neunzehnten, siebten Geburtstag.
+[01:21:26] Muy bien.
+[01:21:26] ¿Bien?
+[01:21:28] ¿Jensi?
+[01:21:39] No la escuchamos, Jensi.
+[01:21:44] No sé si está hablando, no lo puedo ver mucho.
+[01:21:48] Pero no está, no está en... tiene el micrófono encendido.
+[01:21:54] Tiene problemas con el audio, dicen.
+[01:21:56] Sí, verdad, porque parece que sí se está moviendo, pero no, no, no, no estamos escuchando. Ok.
+[01:22:07] Vamos a ver. Tengo problemas. Ah, ok. Ah, bueno, está. Pero sí nos escucha o no?
+[01:22:17] Sí, ok. Entonces, escribe en el chat.
+[01:22:26] ¿En qué fecha tiene cumpleaños usted? Así como este ejemplo.
+[01:22:40] Ok, entonces ¿Douglas? ¿Douglas ya me dijo, no? ¿O no?
+[01:22:47] Ya.
+[01:22:47] Sí, ok. Nayeli ya me dijo... Annette.
+[01:22:58] Ich habe am Debsenjuni gerstatt.
+[01:23:03] Muy bien. Kenzie, nos escucha.
+[01:23:10] Kenzie?
+[01:23:15] Kenzie?
+[01:23:18] No, no, no se escucha. Ok. Vamos a ver. Ich habe neunten, siebten Geburtstag, dice Jensi. Ok, muy bien.
+[01:23:29] Oh, ¿qué pasó? Miss, entonces abajo miré que decía el número y el mes en letras. ¿También es válido entonces?
+[01:23:40] Sí, el número y el nombre del mes, también se puede. Pero para más corto generalmente se dice el número ordinal, pero para usted más fácil con el mes está bien también.
+[01:23:54] también. Ok, vamos a ver.
+[01:24:05] Bueno, entonces continuamos.
+[01:24:30] Ok, entonces ahorita comparto la pantalla otra vez, muy bien, entonces aquí die Einladung,
+[01:24:42] entonces ellos están haciendo un Einladung, ¿recuerdan qué era Einladung? Una invitación.
+[01:24:51] Entonces, vamos a leer y a decir que entendemos. Es el momento de hacer esto más grande que hacen los amigos. Ok, entonces, ¿quién quiere leer esto? Levante la mano, por favor. Vamos a ver, ¿alguien que quiera leer?
+[01:25:16] Yo podría intentar.
+[01:25:20] ¿Quién dijo eso?
+[01:25:21] Alessandra.
+[01:25:22] Pero usted, Sebastián, tiene la mano levantada.
+[01:25:26] Ajá.
+[01:25:28] No leemos.
+[01:25:30] Ok. Alessandra, lea usted.
+[01:25:32] Voy a intentar.
+[01:25:33] Hola queridos amigos, soy Sofía. Es el cumpleaños de Sofía. Nuestro día de regalos es un día con amigos. ¿Ven con nosotros? Ladamos a Sofía. Nuestro día de sorpresas comienza.
+[01:26:03] Fängt. Fängt. Am achten, achzehnten, siebten. Um zehnt Uhr. Um zehnt Uhr an. Treffpunkt am Bankhof.
+[01:26:20] Wir holen dann zusammen. Sofia, wir machen einen Ausflug mit dem Fahrrad und ein Picknick.
+[01:26:39] ¡Geschenk!
+[01:26:40] ¡Geschenk! Siempre se me ocurre.
+[01:26:42] Geschenk für Sophia.
+[01:26:44] Wir salen zehn Euro, verdad?
+[01:26:48] Euro.
+[01:26:49] Euro pro Person ein.
+[01:26:52] Bei Regen essen wir zusammen und gehen ins Kino.
+[01:26:56] Wir rufen morgens an oder schicken eine Nachricht.
+[01:27:18] Ok, entonces vamos a ver, me puede decir José Joaquín qué entendió usted de lo que de lo que leo
+[01:27:42] ¿Alguna palabra que usted entienda? No tiene que ser todo el texto, pero algunas palabras que usted entiende de este texto.
+[01:27:48] ¿Cuál es el texto? Nada.
+[01:27:53] Va a salir el 18 de agosto, creo. Julio, ajá.
+[01:27:58] Julio, sí. A las 10 de la mañana. Ajá. Ok. Muy bien.
+[01:28:07] Y... Crystal, ¿qué entendió usted? ¿O cuáles palabras entendió usted?
+[01:28:17] Como que le querían hacer una sorpresa, la supía como por su cumpleaños creo yo.
+[01:28:25] Ajá, muy bien. Nayeli, ¿qué entiende usted?
+[01:28:36] ¿Douglas qué tiene? ¿Así diga? Perdón, me dice que no lo he escuchado en el micrófono.
+[01:28:40] Ajá.
+[01:28:43] Que te van a hacer un picnic y que, para, si no soy malo, es en bicicleta, ¿verdad? Entonces será como ir en bicicleta.
+[01:28:53] Ajá, muy bien. ¿Douglas qué entendió usted?
+[01:29:02] Sofía está cumpliendo años y empiezan a hacer una reunión con los amigos y hacer un picnic y un andar en bicicleta y está ocupan 10 dólares por persona
+[01:29:28] Ok. Básicamente eso. Sí, muy bien. Ok. Entonces, hallo liebe Freunde von, dígame.
+[01:29:37] Ah, eso es lo que digo. Sí. Sí, agregar un poco más sobre, que dice que van a llevar, van a, tienen que llevar regalos y comida.
+[01:29:49] Ajá. Y que, para Sofía. Ok. Sí. Ok.
+[01:29:55] Ok. Entonces, hallo, liebe Freunde von Sophia. Hola, queridos amigos de Sophia.
+[01:30:03] Sophia hat Geburtstag. Sophia tiene cumpleaños.
+[01:30:05] Unsere Idee für das Geschenk ist ein Tag mit Freunden.
+[01:30:09] Nuestra Idee para el regalo es un día con amigos.
+[01:30:13] Macht ihr mit? Van a participar? Mitmachen es participar.
+[01:30:20] Ok. Wir laden Sophia ein. Vamos a invitar a Sophia.
+[01:30:31] Nuestro día de sorpresa comienza el 18 de julio a las 10. Treffpunkt am Bahnhof. Treffpunkt es como el punto donde se van a encontrar. Am Bahnhof, ¿quién recuerda qué es un Bahnhof?
+[01:30:45] ¿Cuántos? Tres pacientes.
+[01:30:47] Muy bien.
+[01:30:50] Vamos a traer todos juntos a Sofía.
+[01:30:57] Abholen es ir a traer.
+[01:30:59] Vamos a hacer un viaje con la bicicleta y un picnic.
+[01:31:08] Ge tränken und essen bringen wir mit. Vamos a traer bebidas y comida. Der Tag ist das Geschenk
+[01:31:17] für Sofia. El día es el regalo para Sofia. Wir sammeln zehn Euro pro Person. Vamos a juntar
+[01:31:24] vamos a juntar diez euros por persona. Bei Regen essen wir zusammen und gehen ins Kino. Si llueve
+[01:31:36] Entonces, vamos a comer y vamos a ir juntos al cine.
+[01:31:42] Wir rufen morgens an oder schicken eine Nachricht.
+[01:31:47] Vamos a llamar en la mañana o vamos a enviar, schicken es enviar,
+[01:31:52] un mensaje, Nachricht ist mensage.
+[01:31:56] Hoffentlich könnt ihr alle mitkommen.
+[01:31:59] Esperamos, hoffentlich es esperamos, que todos puedan venir.
+[01:32:06] Achtung! Es como como precaución, como notar esto.
+[01:32:14] Sofía Weissnig, Sofía no sabe nada. Viele Grüße, muchos saludos, Mark y Anne.
+[01:32:21] Ok, sí, entonces estábamos, estaban cerca del de esto.
+[01:32:28] Ok, ahora
+[01:32:34] Vamos a ver aquí. Estos son verbos separables, ok? Trennbare Verben. ¿Qué son verbos separables?
+[01:32:42] Son verbos que se pueden separar y estos verbos tienen dos partes.
+[01:32:50] Tienen...
+[01:32:53] Tienen el verbo y el prefijo, que en alemán se llama prefix.
+[01:33:08] Préfix y el verbo. ¿Ok? Entonces, ¿cómo pasa con estos verbos separables? Los verbos separables en el tiempo presente se separan, ¿ok?
+[01:33:26] Por ejemplo, sie einladen, sie laden, se coloca el verbo en la segunda posición como normalmente se hace.
+[01:33:36] Entonces aquí después, recuerden que una oración tiene las tres partes,
+[01:33:42] subject, verb y object. Entonces este es el subject, este es el verb y este es el object.
+[01:33:49] Y entonces después va el prefixo. El prefijo va hasta el final de la oración. Siempre va al final de la oración.
+[01:34:01] Entonces aquí también, abholen, ir a traer. Holen, sie holen, verbo en segunda posición porque son oraciones.
+[01:34:11] Sofía, ab. Entonces aquí el prefix va al final siempre de la oración. ¿Qué pasa aquí? ¿Por qué
+[01:34:22] está junto? Porque aquí estamos usando un modalverb. Recordamos hace unos días aprendimos
+[01:34:28] sobre modalverben. Entonces en el caso que se usa un modalverb cambia la regla. En el caso de un
+[01:34:35] Modalverb, recuerden que normalmente aunque tengamos un verbo normal que no se separa siempre cuando tenemos un modal verb el verbo va al final ok y entonces aquí igual el verbo va al final pero se queda junto con el prefix no se separa piénsenlo de esta manera con los modal verben cuando el verbo está en la segunda posición es como que usted está en una oficina trabajando y viene su jefe
+[01:35:16] Obviamente usted se retira y se va y entonces el que queda es el que tiene que hacer todo el trabajo.
+[01:35:24] Entonces si usted ya le dicen, pero usted tiene que hacer, no, yo ya no trabajo para ustedes,
+[01:35:29] entonces ya no hago ningún trabajo. Entonces así es, cuando uno tiene un modal verb, el verbo
+[01:35:36] normal ya no se cambia, queda en infinitivo o queda junto, ya no se hace nada de lo que normalmente se
+[01:35:47] Porque el modal verb le quita el verbo, lo envía al final, entonces como que el verbo se tiene que ir y este es el que queda en lugar del verbo, entonces cuando conjugamos, igual, la conjugación de esto se hace según el pronombre personal, por ejemplo aquí sie laden, pero si aquí sería por ejemplo ich lade, entonces hay que conjugar esta parte
+[01:36:15] Sin la N. Ich lade die Freunde ein. Esto queda igual siempre. Ich hole Sofía ab. Si es du con ST,
+[01:36:28] du leest die Freunde ein. Du holst Sofía ab. Entonces igual. El único en el que no se conjuga
+[01:36:38] Es cuando hay un modal verbo. En ese caso no. En ese caso el verbo va al final en infinitivo y junto y no se hace nada porque él ya no trabaja aquí entonces ya no tiene que hacer nada y el que hace todo es el verbo modal. ¿Tenemos alguna pregunta con esto?
+[01:36:58] ¿No? Eso solo, eso pasa solo en tiempo presente. Sí, esto es en tiempo presente. En el pasado es
+[01:37:06] Otras reglas entonces eso ahorita no no vamos en unas clases más vamos a aprender sobre eso
+[01:37:13] pero ahorita no no no no se preocupa por otros tiempos siempre es el presente
+[01:37:20] ok entonces qué vamos a hacer en la tarea vamos a ya les voy a explicar de la tarea
+[01:37:29] Y antes que lo olvide, la otra semana, estamos ahorita en semana 4, la otra semana es semana 5, que es la semana de, ya les digo las fechas.
+[01:37:44] La otra semana es la fecha del 14 al 18. Esa semana, el lunes 14, vamos a tener examen.
+[01:37:56] Y el 21 no vamos a tener clase porque vamos a tener vacaciones.
+[01:38:04] Entonces el 21 tenemos vacaciones, el 28 tenemos vacaciones y regresamos hasta el 4 de enero.
+[01:38:14] Entonces mañana es la última clase del 2026.
+[01:38:20] No, mañana no, perdón, la otra semana. El 14, la otra semana, el 14 es la última clase del 2026.
+[01:38:29] Entonces vamos a hacer el examen. Vamos a hacer un examen y esto va a ser dos partes. Va a ser
+[01:38:35] examen verbal y va a ser examen escrito. El examen escrito va a ser en el Google Forms,
+[01:38:50] Y el examen oral, ahorita les voy a decir qué vamos a hacer de examen
+[01:38:55] oral.
+[01:38:57] Entonces,
+[01:39:04] voy a quitar esto, voy a ir a la plataforma,
+[01:39:10] un momento.
+[01:39:17] Todos tienen acceso a la plataforma, ¿no? No hay nadie que no tiene acceso.
+[01:39:24] Yo antes tenía, pero ya no me deja entrar a la 1.2.
+[01:39:33] ¿Pero escribió el número de soporte?
+[01:39:39] Hay que escribir al número de soporte para que le solucionen ese problema
+[01:39:44] porque hay tarea. Había la tarea de la semana pasada que esa la voy a aceptar
+[01:39:50] todavía la otra semana, porque algunos todavía no tenían acceso y entonces
+[01:39:56] ahora sí ya les voy a mostrar que van a hacer de tarea porque hay la tarea de la
+[01:40:00] Semana pasada y la de esta semana y también tenemos el examen entonces
+[01:40:08] ahorita les voy a mostrar un momento lo que vamos a ir a la plataforma ahorita
+[01:40:13] para decirles que van a estudiar es todo lo que aprendemos hasta el momento
+[01:40:18] entonces en la plataforma ustedes tienen semana 1 guten appetit que es sobre
+[01:40:24] Sobre comidas y bebidas, ¿no? En la semana 2 es Altagundfamilie.
+[01:40:31] La semana 3 es los pronombres posesivos, los artículos posesivos, perdón, y
+[01:40:42] abajo está Tarea 1, ¿ok? Entonces esa tienen hasta el lunes de la otra semana
+[01:40:50] para entregarla y
+[01:41:01] Un momento, y adicional a esa vamos a agregar
+[01:41:27] Comparto pantalla otra vez. Adicional a esa voy a agregar esta, no, no es esta, perdón.
+[01:41:54] Aquí está, es ésta, ok. Ésta es la tarea que es básicamente lo que hicimos hoy, pero
+[01:42:05] Pero aquí tienen que llenar con el documento que les voy a subir de hoy, llenan lo que hace falta, ¿no?, de la conversación.
+[01:42:18] Entonces, aquí, por ejemplo, en el dos, en el B, perdón, Karina hat Geburtstag.
+[01:42:24] Sie spricht mit B in Ordnung zu. Entonces, was machst du am Geburtstag, Karina?
+[01:42:32] Pero para este...
+[01:42:36] cuál cuál de ésta sería la aquí está una parte de la conversación entonces cuál de éste es lo que
+[01:42:44] sigue no por ejemplo van hast du geburtstag karina entonces ella en a ich möchte feiern
+[01:42:51] was machst du zum geburtstag perdón ich möchte feiern y así entonces cuál sería la la la
+[01:42:59] Respuesta a estas preguntas. En el 4a
+[01:43:07] vamos a escribir los datos de estas personas. Aquí está el calendario
+[01:43:14] cuando estas personas tienen Geburtstag y ustedes lo van a escribir en palabras.
+[01:43:19] Palabras. Por ejemplo, aquí el 4D1, Angélica, Amphietten, Aston, Amphietten, Jana. Ustedes seleccionan cuál de esos dos y lo escriben en palabras.
+[01:43:35] En el B no lo van a hacer porque hay que escuchar, entonces ese no, este tampoco, este sí.
+[01:43:50] ¿Cinco no, maestra? No, todos los que usted vea que tienen este símbolo, lo va a hacer.
+[01:43:56] Ah, ok. Entonces, este aquí, el seis, lo que va a hacer es con los verbos separables. Aquí están,
+[01:44:05] básicamente lo que hicimos ahorita. Aquí coloca el verbo y el prefijo al final, ok.
+[01:44:15] Ok? Después, el de, igual, Aike Goran macht eine Party und lädt seine Freunde an.
+[01:44:33] Entonces, Aike, aquí está la palabra, la frase que es igual, usted identifica dónde
+[01:44:45] que es el que va a terminar en en y como todos son separables hay que separarlo
+[01:44:51] entonces laden, lid, este es irregular, lid seine Freund ein.
+[01:44:58] Entonces en este caso se toma solamente la parte del verbo
+[01:45:03] und seine Freunde y al final se le coloca el prefijo.
+[01:45:11] ¿Tenemos alguna pregunta con esto?
+[01:45:17] Hay que conjugarlo, ¿no?, según el verbo. Bueno, entonces, y, bueno, esta es información.
+[01:45:30] Y sí, esa es la tarea, entonces, que es para el siguiente lunes también. Recuerden, los que tienen el símbolo del parlante no lo hacen, ¿ok?
+[01:45:40] Y entonces tenemos el examen verbal y el escrito. ¿Qué vamos a hacer en el examen
+[01:45:47] verbal? Escuchen, escuchen con atención y traten de no desconectarse, porque en el
+[01:45:55] examen verbal usted lo que va a hacer es, vamos a hacer una exposición en frente
+[01:46:02] de la clase. Básicamente usted tiene que hablar sobre usted, ok, sobre cuáles son
+[01:46:08] Usando todos los temas, por ejemplo, tenemos Guten Appetit, que era sobre comidas, sus comidas favoritas, o las comidas que usted generalmente, y así, entonces, las comidas, el Alltag, que era, vamos a ver, tenemos en Alltag, un familie,
+[01:46:45] Ah, de los lugares, biblioteca, cafetería, hobby, sí, lange schlafen, dormir. Ustedes vean las páginas, entonces básicamente usted usando esos títulos, esos temas, usted va a hablar sobre usted.
+[01:47:07] Tiene que ser, no algo corto como hola en alemán o como heisse vanessa, mein Lieblingsessen ist Kartoffeln, mein Hobby ist Musiker, no, así no, tiene que ser, escriban mínimo algo como de unas 30, 35 palabras hablando sobre ustedes, que use todos estos temas que aprendemos hasta el momento y entonces lo vamos a decir.
+[01:47:39] Intenten decirlo fluido, sin estar leyendo, así que no tan obvio si solo venir a leerlo, pero si venir a como hablar sobre eso, ok, ese va a ser el examen verbal, y el examen después de que todos ya pasan, vamos a hacerlo en grupo, que una persona, vamos a comenzar con una persona, va a decir todo sobre todas las 30 palabras, 35, vamos a dejar 35,
+[01:48:08] 35 palabras como párrafo de 35 palabras que escribió sobre ustedes usando todos esos temas entonces la otra persona y así hasta que pasan todos ya después comenzamos con el examen escrito que va a ser el google forms hay alguna pregunta
+[01:48:34] ¿No? Solo vamos a tener el examen, no vamos a tener clases. No, no vamos a tener clases,
+[01:48:41] solamente nos vamos a conectar, vamos a porque también tener ese dos tipos de examen va
+[01:48:46] a tomar bastante tiempo, entonces no vamos a tener clase. Nos vamos a conectar a las
+[01:48:52] 7, traten de ser puntuales, nos conectamos a las 7, entonces vamos a comenzar a cada
+[01:48:59] Sobre ustedes y después cuando ya pasan ustedes son como como 20 no una lista
+[01:49:11] grande entonces ya después cuando pasan todos
+[01:49:15] ya
+[01:49:18] hacemos el examen escrito ya cuando terminan el examen escrito ya terminamos
+[01:49:25] Pero sí, eso va a tomar bastante tiempo, no va a ser nada corto, por eso no vamos a tener clases, pero sí vamos a tener examen.
+[01:49:32] Entonces recuerde que es necesario tener la cámara encendida para esto.
+[01:49:37] Ok, ¿alguna pregunta?
+
+</script>
+
+<!-- Guía: voz y pronunciaciones (Kap. 5, 4 y 3; Kap. 6 todavía no tiene archivo propio) + piezas comunes de las clases -->
+<script src="../assets/js/core/app.js"></script>
+<script src="../assets/js/core/store.js"></script>
+<script src="../assets/js/core/voz.js"></script>
+<script src="../assets/js/data/libro-kap5-vocabulario.js"></script>
+<script src="../assets/js/data/libro-kap4-vocabulario.js"></script>
+<script src="../assets/js/data/libro-kap3-vocabulario.js"></script>
+<script src="clase.js"></script>
+<script>
+// ---------- Fechas: número ordinal ----------
+const Z = ['null','eins','zwei','drei','vier','fünf','sechs','sieben','acht','neun','zehn','elf','zwölf','dreizehn','vierzehn','fünfzehn','sechzehn','siebzehn','achtzehn','neunzehn'];
+const DEC = { 20: 'zwanzig', 30: 'dreißig' };
+const zahl = n => n < 20 ? Z[n] : (n % 10 ? (n % 10 === 1 ? 'ein' : Z[n % 10]) + 'und' : '') + DEC[n - n % 10];
+const ESPECIAL = { 1: 'ersten', 3: 'dritten', 7: 'siebten', 8: 'achten' };
+const ordinal = n => ESPECIAL[n] || (n < 20 ? zahl(n) + 'ten' : zahl(n) + 'sten');
+const MONATE = ['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+function notaFecha(d) {
+  if (ESPECIAL[d]) return `El ${d} es una excepción: ${ESPECIAL[d]}.`;
+  return d < 20 ? `Hasta el 19: número + -ten (${zahl(d)} + ten).` : `Desde el 20: número + -sten (${zahl(d)} + sten).`;
+}
+function actualizarFecha() {
+  const v = document.getElementById('fecha').value || '2026-07-18';
+  const [, m, d] = v.split('-').map(Number);
+  const ord = `Ich habe am ${ordinal(d)} ${ordinal(m)} Geburtstag.`;
+  const mes = `Ich habe am ${ordinal(d)} ${MONATE[m - 1]} Geburtstag.`;
+  const a = document.getElementById('fechaOrd'), b = document.getElementById('fechaMes');
+  a.textContent = `${d}.${m}. → ${ord}`; a.dataset.voz = ord;
+  b.textContent = mes; b.dataset.voz = mes;
+  document.getElementById('fechaNota').textContent = notaFecha(d);
+}
+document.getElementById('fecha').addEventListener('input', actualizarFecha);
+document.getElementById('fechaAzar').addEventListener('click', () => {
+  const f = new Date(2026, 0, 1 + Math.floor(Math.random() * 365));
+  document.getElementById('fecha').value = `2026-${String(f.getMonth() + 1).padStart(2, '0')}-${String(f.getDate()).padStart(2, '0')}`;
+  actualizarFecha();
+});
+actualizarFecha();
+
+// ---------- Datos de la clase ----------
+Clase.iniciar({
+  lecciones: ['k5-vocabulario', 'k4-vocabulario', 'k3-vocabulario'],
+  leyenda: 'k5-vocabulario',
+  pronExtra: {
+    'die Freizeitaktivitäten': { fon: 'FRAI-tsait-ak-ti-vi-TEE-ten', fonFacil: 'FRAI-tsait-ak-ti-vi-TE-ten (z = "ts"; ä = "e")' },
+    'die Freizeit':     { fon: 'FRAI-tsait', fonFacil: 'FRAI-tsait (ei = "ai"; z = "ts")' },
+    'ins Fitnessstudio gehen': { fon: 'ins FIT-nes-shtuu-di-o GEE-en', fonFacil: 'ins FIT-nes-SHTU-dio GUE-en (st = "sht")' },
+    'grillen':          { fon: 'GRI-len', fonFacil: 'GRI-len' },
+    'Spiele spielen':   { fon: 'SHPII-le SHPII-len', fonFacil: 'SHPI-le SHPI-len (sp = "shp"; ie = i larga)' },
+    'Ski fahren':       { fon: 'SHII FAA-ren', fonFacil: 'SHI FA-ren (sk = "sh")' },
+    'klettern':         { fon: 'KLE-tan', fonFacil: 'KLE-tern (er final casi "a")' },
+    'feiern':           { fon: 'FAI-an', fonFacil: 'FAI-ern (ei = "ai")' },
+    'wandern':          { fon: 'VAN-dan', fonFacil: 'VAN-dern (w = "v")' },
+    'einen Film sehen': { fon: 'AI-nen FILM ZEE-en', fonFacil: 'AI-nen FILM SE-en (s = "z")' },
+    'ins Café gehen':   { fon: 'ins ka-FEE GEE-en', fonFacil: 'ins ka-FE GUE-en (acento al final de Café)' },
+    'Computer spielen': { fon: 'kom-PJUU-ta SHPII-len', fonFacil: 'kom-PIU-ter SHPI-len (sp = "shp")' },
+    'Ich glaube, …':    { fon: 'ij GLAU-be', fonFacil: 'ich GLAU-be (ch suave)' },
+    'vielleicht':       { fon: 'fi-LAIJT', fonFacil: 'fi-LAICHT (v = "f"; ei = "ai")' },
+    'das Bild':         { fon: 'BILT', fonFacil: 'BILT (d final = "t")' },
+    'gern':             { fon: 'GERN', fonFacil: 'GUERN (g = "gu")' },
+    'nicht gern':       { fon: 'NIJT GERN', fonFacil: 'NICHT GUERN (ch suave)' },
+    'der Geburtstag':   { fon: 'gue-BUURTS-taak', fonFacil: 'gue-BURTS-tak (g final = "k")' },
+    'die Überraschung': { fon: 'iu-ba-RA-shung', fonFacil: 'iu-ber-RA-shung (ü = "iu"; sch = "sh")' },
+    'die Einladung':    { fon: 'AIN-laa-dung', fonFacil: 'AIN-la-dung (ei = "ai")' },
+    'das Geschenk':     { fon: 'gue-SHENK', fonFacil: 'gue-SHENK (sch = "sh")' },
+    'schenken':         { fon: 'SHEN-ken', fonFacil: 'SHEN-ken (sch = "sh")' },
+    'das Picknick':     { fon: 'PIK-nik', fonFacil: 'PIK-nik' },
+    'die Fahrradtour':  { fon: 'FAAR-raat-tuua', fonFacil: 'FAR-rat-TUR (a larga; d final = "t")' },
+    'der Treffpunkt':   { fon: 'TREF-punkt', fonFacil: 'TREF-punkt' },
+    'die Nachricht':    { fon: 'NAAJ-rijt', fonFacil: 'NAJ-richt (ach áspera + ich suave)' },
+    'hoffentlich':      { fon: 'JO-fent-lij', fonFacil: 'JO-fent-lich (h aspirada; ch suave)' },
+    'Achtung!':         { fon: 'AJ-tung', fonFacil: 'ACH-tung (ch áspera tras a)' },
+    'einladen':         { fon: 'AIN-laa-den', fonFacil: 'AIN-la-den (acento en el prefijo)' },
+    'abholen':          { fon: 'AP-hoo-len', fonFacil: 'AP-jo-len (b final = "p"; h aspirada)' },
+    'mitbringen':       { fon: 'MIT-brin-gen', fonFacil: 'MIT-brin-guen (ng nasal)' },
+    'anfangen':         { fon: 'AN-fan-gen', fonFacil: 'AN-fan-guen (ng nasal)' },
+    'anrufen':          { fon: 'AN-ruu-fen', fonFacil: 'AN-ru-fen (u larga)' },
+    'mitmachen':        { fon: 'MIT-ma-jen', fonFacil: 'MIT-ma-chen (ch áspera tras a)' },
+    'mitkommen':        { fon: 'MIT-ko-men', fonFacil: 'MIT-ko-men' },
+    'einsammeln':       { fon: 'AIN-za-meln', fonFacil: 'AIN-sa-meln (s = "z")' },
+    'die Hantel':       { fon: 'JAN-tel', fonFacil: 'JAN-tel (h aspirada)' },
+    'das Handtuch':     { fon: 'JANT-tuuj', fonFacil: 'JANT-tuch (ch áspera tras u)' },
+    'die Sportkleidung': { fon: 'SHPORT-klai-dung', fonFacil: 'SHPORT-klai-dung (sp = "shp"; ei = "ai")' },
+    'die Kohle':        { fon: 'KOO-le', fonFacil: 'KO-le (o larga; h muda)' },
+    'die Getränke':     { fon: 'gue-TREN-ke', fonFacil: 'gue-TREN-ke (ä = "e")' },
+    'die Gewürze':      { fon: 'gue-VIUR-tse', fonFacil: 'gue-VIUR-tse (w = "v"; ü = "iu"; z = "ts")' },
+    'der Schnee':       { fon: 'SHNEE', fonFacil: 'SHNE (e larga)' },
+    'der Spaß':         { fon: 'SHPAAS', fonFacil: 'SHPAS (sp = "shp"; ß = "s")' },
+    'gewinnen':         { fon: 'gue-VI-nen', fonFacil: 'gue-VI-nen (w = "v")' },
+    'das Tor':          { fon: 'TOOA', fonFacil: 'TOA (r final = "a")' },
+    'ruhig':            { fon: 'RUU-ij', fonFacil: 'RU-ich (h muda; ig final = "ich")' },
+    'zu Hause':         { fon: 'tsu JAU-ze', fonFacil: 'tsu JAU-se (z = "ts"; h aspirada)' },
+    'die Spiele':       { fon: 'SHPII-le', fonFacil: 'SHPI-le (sp = "shp"; ie = i larga)' },
+    'Spielst du gern Fußball?': { fon: 'SHPIILST du GERN FUUS-bal', fonFacil: 'SHPILST du GUERN FUS-bal (sp = "shp")' }
+  },
+  vocab: [
+    { titulo: 'Freizeitaktivitäten', es: 'las 12 actividades del libro', items: [
+      { de: 'ins Fitnessstudio gehen', es: 'ir al gimnasio', tipo: 'frase', nota: 'du gehst' },
+      { de: 'Fußball spielen', es: 'jugar al fútbol', tipo: 'frase' },
+      { de: 'grillen', es: 'asar carne, hacer parrillada', nota: 'du grillst' },
+      { de: 'Spiele spielen', es: 'jugar juegos (de mesa)', tipo: 'frase' },
+      { de: 'Ski fahren', es: 'esquiar', tipo: 'frase', nota: 'du fährst' },
+      { de: 'klettern', es: 'escalar', nota: 'du kletterst' },
+      { de: 'feiern', es: 'celebrar, festejar', nota: 'ich feiere, du feierst' },
+      { de: 'Fahrrad fahren', es: 'andar en bicicleta', tipo: 'frase', nota: 'du fährst' },
+      { de: 'wandern', es: 'hacer senderismo, caminatas', nota: 'ich wandere, du wanderst' },
+      { de: 'einen Film sehen', es: 'ver una película', tipo: 'frase', nota: 'du siehst' },
+      { de: 'ins Café gehen', es: 'ir a un café', tipo: 'frase' },
+      { de: 'Computer spielen', es: 'jugar en la computadora', tipo: 'frase' } ]},
+    { titulo: 'Para hablar de gustos', es: 'adivinar y preguntar', items: [
+      { de: 'die Freizeit', gen: 'die', es: 'el tiempo libre' },
+      { de: 'die Freizeitaktivitäten', gen: 'pl', es: 'las actividades de tiempo libre' },
+      { de: 'das Bild', gen: 'das', es: 'la foto, la imagen', nota: 'pl. die Bilder' },
+      { de: 'die Spiele', gen: 'pl', es: 'los juegos', nota: 'sing. das Spiel' },
+      { de: 'Ich glaube, …', es: 'creo que…', tipo: 'frase' },
+      { de: 'vielleicht', es: 'tal vez', tipo: 'adv.' },
+      { de: 'gern', es: 'con gusto (me gusta…)', tipo: 'adv.' },
+      { de: 'nicht gern', es: 'no me gusta…', tipo: 'adv.' },
+      { de: 'Spielst du gern Fußball?', es: '¿Te gusta jugar al fútbol?', tipo: 'pregunta' } ]},
+    { titulo: 'Sofias Geburtstag', es: 'cumpleaños e invitación', items: [
+      { de: 'der Geburtstag', gen: 'der', es: 'el cumpleaños' },
+      { de: 'die Überraschung', gen: 'die', es: 'la sorpresa' },
+      { de: 'die Einladung', gen: 'die', es: 'la invitación' },
+      { de: 'das Geschenk', gen: 'das', es: 'el regalo' },
+      { de: 'schenken', es: 'regalar', nota: 'du schenkst' },
+      { de: 'das Picknick', gen: 'das', es: 'el picnic' },
+      { de: 'die Fahrradtour', gen: 'die', es: 'el paseo en bicicleta' },
+      { de: 'der Treffpunkt', gen: 'der', es: 'el punto de encuentro' },
+      { de: 'der Bahnhof', gen: 'der', es: 'la estación de tren' },
+      { de: 'die Nachricht', gen: 'die', es: 'el mensaje', nota: 'schicken = enviar' },
+      { de: 'hoffentlich', es: 'ojalá, esperemos que', tipo: 'adv.' },
+      { de: 'Achtung!', es: '¡atención!', tipo: 'frase' } ]},
+    { titulo: 'Trennbare Verben', es: 'verbos separables de la clase', items: [
+      { de: 'einladen', es: 'invitar', nota: 'ich lade … ein · er lädt … ein' },
+      { de: 'abholen', es: 'pasar a buscar', nota: 'wir holen … ab' },
+      { de: 'mitbringen', es: 'traer, llevar (algo)', nota: 'wir bringen … mit' },
+      { de: 'anfangen', es: 'empezar', nota: 'der Tag fängt … an' },
+      { de: 'anrufen', es: 'llamar por teléfono', nota: 'wir rufen … an' },
+      { de: 'mitmachen', es: 'participar, sumarse', nota: 'macht ihr mit?' },
+      { de: 'mitkommen', es: 'venir (con alguien)', nota: 'kommst du mit?' },
+      { de: 'einsammeln', es: 'juntar, recolectar', nota: 'wir sammeln … ein' } ]},
+    { titulo: 'Palabras de los ejercicios', es: 'lo que escribieron en clase', items: [
+      { de: 'die Hantel', gen: 'die', es: 'la mancuerna' },
+      { de: 'das Handtuch', gen: 'das', es: 'la toalla' },
+      { de: 'die Sportkleidung', gen: 'die', es: 'la ropa deportiva' },
+      { de: 'die Kohle', gen: 'die', es: 'el carbón' },
+      { de: 'die Getränke', gen: 'pl', es: 'las bebidas' },
+      { de: 'die Gewürze', gen: 'pl', es: 'los condimentos' },
+      { de: 'der Schnee', gen: 'der', es: 'la nieve' },
+      { de: 'der Spaß', gen: 'der', es: 'la diversión' },
+      { de: 'gewinnen', es: 'ganar' },
+      { de: 'das Tor', gen: 'das', es: 'el arco, la portería; el gol' },
+      { de: 'ruhig', es: 'tranquilo', tipo: 'adj.' },
+      { de: 'zu Hause', es: 'en casa', tipo: 'frase' },
+      { de: 'allein', es: 'solo/a', tipo: 'adv.' } ]}
+  ],
+  ejercicios: [
+    ['___ du gern Fußball? (spielen)', 'Spielst', 'verbo primero, -en → -st'],
+    ['___ du gern? (wandern)', 'Wanderst', '-ern: se quita solo la n'],
+    ['___ du gern ins Fitnessstudio? (gehen)', 'Gehst', 'el verbo de la frase es gehen'],
+    ['___ du gern Fahrrad? (fahren)', 'Fährst', 'a → ä con du'],
+    ['___ du gern Filme? (sehen)', 'Siehst', 'e → ie con du'],
+    ['Ja, ich ___ gern. (grillen)', 'grille', 'ich → -e'],
+    ['Ja, ich ___ gern. (feiern)', 'feiere', 'como ich wandere'],
+    ['Nein, ich gehe ___ gern ins Café.', 'nicht', 'no me gusta = nicht gern'],
+    ['Wir laden Sofia ___. (einladen)', 'ein', 'el prefijo va al final'],
+    ['Wir holen Sofia ___. (abholen)', 'ab', 'el prefijo va al final'],
+    ['Der Tag fängt um 10 Uhr ___. (anfangen)', 'an', 'el prefijo va al final'],
+    ['Er ___ seine Freunde ein. (einladen)', 'lädt', 'laden: a → ä con er'],
+    ['Wen wollen wir ___? (einladen)', 'einladen', 'con modal: junto y al final'],
+    ['Kann ich etwas ___? (mitbringen)', 'mitbringen', 'con modal: junto y al final'],
+    ['15.11. → am fünfzehnten ___', 'elften', 'el mes también en ordinal'],
+    ['7.7. → am siebten ___', 'siebten', 'sieben pierde el -en'],
+    ['3.5. → am ___ fünften', 'dritten', 'excepción: dritten'],
+    ['24.2. → am ___ zweiten', 'vierundzwanzigsten', 'desde 20: -sten'],
+    ['Ich habe ___ 19.7. Geburtstag.', 'am', 'fechas con am']
+  ]
+});
+</script>
+</body>
+</html>

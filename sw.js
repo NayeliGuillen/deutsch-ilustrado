@@ -10,7 +10,7 @@
    los navegadores seguirían sirviendo la versión antigua.
    ============================================================ */
 
-const VERSION = 'deutsch-ilustrado-v19';
+const VERSION = 'deutsch-ilustrado-v20';
 
 const RECURSOS = [
   './',

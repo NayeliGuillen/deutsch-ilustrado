@@ -30,7 +30,7 @@
         return caja(b, b.items.map(function (i) { return d.ejemplo(i); }).join(''));
 
       case 'tabla':
-        return caja(b, d.tablaInfo(b.encabezados, normalizarFilas(b.filas)));
+        return caja(b, d.tablaInfo(b.encabezados, normalizarFilas(b.filas, b.encabezados)));
 
       case 'aviso':
         return '<div class="info-aviso"><span class="icono">' +
@@ -58,7 +58,7 @@
       case 'texto':    return '<p>' + d.esc(b.texto) + '</p>';
       case 'lista':    return lista(b);
       case 'ejemplos': return b.items.map(function (i) { return d.ejemplo(i); }).join('');
-      case 'tabla':    return d.tablaInfo(b.encabezados, normalizarFilas(b.filas));
+      case 'tabla':    return d.tablaInfo(b.encabezados, normalizarFilas(b.filas, b.encabezados));
       default:         return bloque(b);
     }
   }
@@ -103,6 +103,7 @@
         '<div class="lec-texto">' +
           ((dialogo && l.q && l.mostrarQ !== false && b.nombres) ? '<span class="lec-q">' + d.esc(l.q) + '</span>' : '') +
           '<p class="lec-de">' + d.de(l.de) + '</p>' +
+          (d.pron(l.de) ? '<p class="fonetica lec-fon">' + d.esc(d.pron(l.de).f) + '</p>' : '') +
           '<p class="lec-es">' + d.esc(l.es) + '</p>' +
         '</div>' +
         '<button type="button" class="lec-uno" aria-label="Ver la traducción de esta línea" aria-pressed="false">ES</button>' +
@@ -122,7 +123,7 @@
       '<div class="lec-lineas">' + lineas + '</div>' +
       (b.glosario && b.glosario.length
         ? '<details class="lec-glosario"><summary>Palabras del texto</summary><ul>' +
-          b.glosario.map(function (g) { return '<li>' + d.de(g.de) + ' <span class="es">— ' + d.esc(g.es) + '</span></li>'; }).join('') +
+          b.glosario.map(function (g) { return '<li>' + d.de(g.de) + ' <span class="es">— ' + d.esc(g.es) + '</span>' + (d.pron(g.de) ? '<span class="fonetica bloque">' + d.esc(d.pron(g.de).f) + '</span>' : '') + '</li>'; }).join('') +
           '</ul></details>' : '') +
     '</div>';
   }
@@ -139,19 +140,25 @@
     var items = b.items.map(function (item) {
       if (typeof item === 'string') return '<li>' + d.esc(item) + '</li>';
       // {de, es} → palabra alemana con audio + traducción
+      var p = d.pron(item.de) || {}, es = item.es || p.e;
       return '<li>' + d.de(item.de) +
-        (item.es ? ' <span class="es">— ' + d.esc(item.es) + '</span>' : '') + '</li>';
+        (es ? ' <span class="es">— ' + d.esc(es) + '</span>' : '') +
+        (p.f ? '<span class="fonetica bloque">' + d.esc(p.f) + '</span>' : '') + '</li>';
     }).join('');
     return '<ul class="' + clase + '">' + items + '</ul>';
   }
 
   /** Las celdas {de:'…'} se convierten en palabra alemana con audio. */
-  function normalizarFilas(filas) {
+  function normalizarFilas(filas, encabezados) {
+    // Si la tabla ya tiene una columna de significado, no se añade la traducción del diccionario.
+    var conSignificado = (encabezados || []).some(function (h) { return /signific|español/i.test(h); });
     return filas.map(function (fila) {
       return fila.map(function (celda) {
         if (celda && typeof celda === 'object' && celda.de) {
           // nowrap: en una celda estrecha el altavoz no debe caer solo a otra línea.
-          return { html: '<span class="nowrap">' + d.de(celda.de) + '</span>' };
+          return { html: '<span class="nowrap">' + d.de(celda.de) + '</span>' +
+            (celda.es ? '<span class="es bloque">' + d.esc(celda.es) + '</span>' : '') +
+            d.debajo(celda.de, !!celda.es || conSignificado) };
         }
         return celda;
       });

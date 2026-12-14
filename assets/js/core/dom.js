@@ -45,10 +45,25 @@ DE.dom = (function () {
 
     /** Línea "alemán — (español)" con audio, el formato de las láminas. */
     ejemplo: function (item) {
+      var p = this.pron(item.de) || {};
+      var fon = item.fon || p.f, es = item.es || p.e;
       var html = '<div class="info-ejemplo">' + this.de(item.de);
-      if (item.fon) html += ' <span class="fonetica">(' + esc(item.fon) + ')</span>';
-      if (item.es) html += '<span class="es">' + esc(item.es) + '</span>';
+      if (fon) html += '<span class="fonetica bloque">' + esc(fon) + '</span>';
+      if (es) html += '<span class="es">' + esc(es) + '</span>';
       return html + '</div>';
+    },
+
+    /** Pronunciación (y traducción faltante) de data/pronunciacion.js. */
+    pron: function (texto) {
+      return (DE.pronunciacion && DE.pronunciacion[texto]) || null;
+    },
+
+    /** Pronunciación y, si falta, traducción debajo de un texto alemán. */
+    debajo: function (texto, esPropio) {
+      var p = this.pron(texto);
+      if (!p) return '';
+      return '<span class="fonetica bloque">' + esc(p.f) + '</span>' +
+        (!esPropio && p.e ? '<span class="es bloque">' + esc(p.e) + '</span>' : '');
     },
 
     /** Tabla compacta para el interior de una tarjeta de infografía. */

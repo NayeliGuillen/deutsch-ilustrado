@@ -92,6 +92,11 @@
   color: var(--c-turquesa);
   font-style: italic;
 }
+.fonetica.bloque,
+.es.bloque { display: block; line-height: 1.35; margin-top: 2px; }
+.fonetica.bloque { font-style: normal; letter-spacing: .01em; }
+.lec-fon { margin: 2px 0 0; font-style: normal; }
+td .es.bloque { font-size: .9em; }
 
 /* ---- Tarjetas genéricas ----------------------------------- */
 .tarjeta {

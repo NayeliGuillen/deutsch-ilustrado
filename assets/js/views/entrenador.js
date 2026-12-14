@@ -201,7 +201,14 @@
     return lista.filter(function (x) { if (v[x]) return false; v[x] = true; return true; });
   }
 
+  /** Genera ejercicios y marca cada uno con su tipo (lo usa la glosa). */
   function generar(auto) {
+    var lista = generarHoja(auto);
+    if (auto.tipo !== 'mixto') lista.forEach(function (e) { if (e && typeof e === 'object' && !e._tipo) e._tipo = auto.tipo; });
+    return lista;
+  }
+
+  function generarHoja(auto) {
     if (auto.tipo === 'mixto') {
       var todos = [];
       (auto.mezcla || []).forEach(function (m) { todos = todos.concat(generar(m)); });
@@ -455,6 +462,54 @@
       window.scrollTo(0, 0);
     }
 
+    /* ---- Glosa: significado de las palabras alemanas de la pregunta ---- */
+    // Tipos donde mostrar el significado daría la respuesta.
+    var SIN_GLOSA = /^(v-traducir|de-es|v-frase-es|num-|hora-|ordinal|fecha-leer|v-escuchar|mes-|dia-|es-de|escribir-de|articulo|v-articulo|v-plural|conj-tabla|clasificar)/;
+    // Palabras que también son español o artículos: no se glosan.
+    var NO_GLOSAR = { wer: 1, wen: 1, wem: 1, was: 1, es: 1, so: 1, da: 1, usa: 1, pro: 1, mal: 1, der: 1, die: 1, das: 1, den: 1, dem: 1, des: 1, ein: 1, eine: 1, einen: 1, einem: 1, einer: 1, sol: 1, un: 1, una: 1, el: 1, la: 1, de: 1, a: 1, o: 1, y: 1, e: 1, no: 1, se: 1, me: 1, te: 1, lo: 1, le: 1, en: 1, con: 1, mi: 1, tu: 1, su: 1 };
+    var GLOSA = null;
+    if (!DE._glosaToggle) {
+      DE._glosaToggle = true;
+      document.addEventListener('toggle', function (e) {
+        if (e.target && e.target.classList && e.target.classList.contains('ent-glosa')) {
+          try { localStorage.setItem('de-glosa', e.target.open ? '1' : '0'); } catch (x) {}
+        }
+      }, true);
+    }
+    function diccionarioGlosa() {
+      if (GLOSA) return GLOSA;
+      GLOSA = Object.create(null);
+      var poner = function (k, v) { k = String(k).toLowerCase(); if (k && !/\s/.test(k) && !GLOSA[k]) GLOSA[k] = v; };
+      Object.keys(DE.glosario || {}).forEach(function (k) { poner(k, DE.glosario[k]); });
+      ((DE.gen && DE.gen.lexico && DE.gen.lexico()) || []).forEach(function (p) {
+        if (!p.de || !p.es) return;
+        var es = String(p.es).replace(/(^|\/|, )(el|la|los|las) /g, '$1');
+        poner(String(p.de).replace(/^(der|die|das) /, ''), es);
+        if (p.plural) poner(String(p.plural).replace(/^die /, ''), es + ' (pl.)');
+        if (Array.isArray(p.conj)) p.conj.forEach(function (f) {
+          String(f).split(/\s*\/\s*/).forEach(function (x) { poner(x, es + ' (' + p.de + ')'); });
+        });
+      });
+      return GLOSA;
+    }
+    function glosa(ex) {
+      if (!ex || !ex.p || ex.sinGlosa) return '';
+      if (ex._tipo && SIN_GLOSA.test(ex._tipo)) return '';
+      if (/signific|traduc|quiere decir|c[oó]mo se dice/i.test(ex.p)) return '';
+      var G = diccionarioGlosa(), vistos = {}, items = [];
+      (String(ex.p).match(/[A-Za-zÄÖÜäöüß]+/g) || []).forEach(function (w) {
+        var k = w.toLowerCase();
+        if (NO_GLOSAR[k] || vistos[k] || !G[k]) return;
+        vistos[k] = 1;
+        items.push('<span class="glosa-par"><b lang="de">' + d.esc(w) + '</b> ' + d.esc(G[k]) + '</span>');
+      });
+      if (!items.length) return '';
+      var abierta = true;
+      try { abierta = localStorage.getItem('de-glosa') !== '0'; } catch (e) {}
+      return '<details class="ent-glosa"' + (abierta ? ' open' : '') + '><summary>Significado de las palabras</summary>' +
+        '<p>' + items.join('') + '</p></details>';
+    }
+
     function enunciado(ex, texto) {
       var dib = ex.visual && DE.pic ? DE.pic(ex.visual) : '';
       if (ex.reloj) dib = '<div class="ent-reloj">' + DE.reloj.svg(ex.reloj[0], ex.reloj[1], { tam: 150 }) + '</div>';
@@ -464,6 +519,7 @@
       var oir = ex.audio ? ' ' + d.audio(ex.audio) : '';
       return textoLectura(ex) +
         '<div class="ent-enunciado">' + v + '<p class="quiz-pregunta">' + texto + oir + '</p></div>' +
+        glosa(ex) +
         (ex.pista ? '<details class="ent-pista"><summary>Pista</summary><p>' + d.esc(ex.pista) + '</p></details>' : '');
     }
 

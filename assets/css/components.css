@@ -828,3 +828,10 @@ details.conj > summary { cursor: pointer; font-weight: 600; font-size: .85rem; c
 .ent-lista-rev { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: .92rem; }
 .ent-lista-rev li.ok { color: var(--ok); font-weight: 700; }
 .ent-lista-rev li.no { color: var(--c-rojo); font-weight: 700; }
+
+/* ---- Glosa del entrenador: significado de las palabras de la pregunta ---- */
+.ent-glosa { margin: -4px 0 14px; font-size: .92rem; }
+.ent-glosa summary { cursor: pointer; color: var(--txt-suave); font-weight: 600; font-size: .85rem; }
+.ent-glosa p { margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.glosa-par { background: var(--bg-elev); border: 1px solid var(--linea); border-radius: 8px; padding: 3px 8px; color: var(--txt-suave); }
+.glosa-par b { color: var(--txt); margin-right: 4px; }
